@@ -17,7 +17,7 @@
 <meta name="twitter:image" content="https://alexnemankov.github.io/my-day/assets/preview.jpg">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0d0f12">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-7dWyc2pnVKJzJ84NCLZfx/vtg7KGHxGgJS7yhMbfN14='; style-src 'unsafe-inline'; img-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://player.vimeo.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-ZsdAiG5NruITfusuOcvYwZ1QyKYXzq0ab4I3yPJ58bE='; style-src 'unsafe-inline'; img-src 'self'; connect-src 'self'; media-src 'self' https:; frame-src https://www.youtube-nocookie.com https://player.vimeo.com; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Мой день</title>
 <style>
 :root{color-scheme:dark;--bg:#0d0f12;--deep:#080a0b;--paper:#f6f0e4;--sub:#b9b5ad;--gold:#fae06a;--line:#f6f0e438;--rule:#f6f0e478;--pad:clamp(24px,2.85vw,55px);--edge:clamp(15px,1.52vw,28px);--nav:clamp(19px,1.57vw,25px);--gap:clamp(18px,2.2vw,40px);font:clamp(18px,1.5vw,24px)/1.34 Georgia,'Times New Roman',serif;color:var(--paper);background:var(--bg);font-variant-numeric:lining-nums tabular-nums}
@@ -48,7 +48,6 @@ header{border-bottom:1px solid var(--line);font-size:var(--nav)}
 .brand,.tools,nav,.row,.pill,.bare,.tabs,.between,.cluster,.icon{display:flex;align-items:center}
 .brand{font-weight:700;gap:18px;justify-self:start;margin-left:6px;letter-spacing:-.02em}
 .brand svg{width:39px;fill:var(--gold);height:39px;color:var(--gold);stroke-width:1.2}
-.demo{color:var(--sub);font:12px/1.1 Georgia,serif;text-transform:uppercase;letter-spacing:.1em;border:1px solid var(--line);border-radius:4px;padding:4px 6px}
 nav{height:100%;gap:clamp(12px,1.52vw,32px);padding-left:22px}
 nav a,.tabs>*{position:relative;flex:none;display:grid;place-items:center;min-height:44px;padding-inline:.52em;white-space:nowrap}
 nav a{height:100%;padding-bottom:4px}
@@ -129,25 +128,11 @@ summary::-webkit-details-marker{display:none}
 .answer{border-left:2px solid var(--gold);padding-left:1em}
 #outlet:focus{outline:none}
 
-.greet{padding-block:24px}
-.greet h1{font-size:clamp(50px,4.4vw,82px);margin-top:5px}
-.greet .muted{margin-top:6px}
-.glance{max-width:38%;font-size:.93em;display:grid;grid-template-columns:auto 1fr;gap:7px 18px;align-items:baseline}
-.morning{background:linear-gradient(90deg,#0a0d10 30%,#192631)}
 .city{left:auto;width:74%;overflow:hidden}
 .city img,.city canvas{object-fit:cover;object-position:50% center}
 #city:after{background:linear-gradient(90deg,#0a0d10 0%,rgba(9,11,13,.86) 9%,transparent 35%),linear-gradient(0deg,#0d1318aa,transparent 15%)}
-.weather{position:relative;max-width:43%;padding:32px 0 34px clamp(24px,3.2vw,60px);min-height:clamp(355px,25vw,476px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:14px}
 .temperature{margin:0;display:flex;gap:.28em;align-items:center}
 .temperature svg{width:.82em;height:.82em;stroke-width:1.3}
-.weather p{max-width:19em;text-wrap:pretty}
-.weather .pill{font-size:.89em}
-.scene-btn{position:absolute;bottom:14px;right:14px;background:#080a0b9e;font-size:17px}
-.forecast{display:flex;overflow:auto;scrollbar-width:thin;padding-block:22px;border-bottom:1px solid var(--rule)}
-.hour{flex:1;min-width:135px;text-align:center;border-right:1px solid var(--line);display:grid;gap:5px}
-.hour:last-child{border:0}
-.hour .row{justify-content:center}
-.hour .muted{font-size:max(14px,.71rem)}
 .planning.columns>section{padding-right:2.6vw}
 .planning.columns>section+section{padding-right:0;padding-left:2.6vw}
 .planning .line{padding-block:12px}
@@ -161,13 +146,11 @@ summary::-webkit-details-marker{display:none}
 .calendar details{padding-block:9px}
 .quote{text-align:center;padding:32px 12px}
 .quote blockquote{font-size:1.5em;margin:10px auto;max-width:36em;font-style:italic}
-.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
-.tiles a{border-top:1px solid var(--rule);padding-block:20px;display:grid;align-content:start;gap:12px;color:inherit;font-size:1.28rem}
 @media(min-width:1700px){.hero .synopsis{max-width:21em}}
 @media(max-width:1120px){
  .brand{gap:9px;margin:0}.tools{gap:5px}.brand svg{width:32px}.bar{height:64px}nav{gap:6px;padding:0}
  .copy{max-width:66%;padding:40px 30px}.hero .synopsis{max-width:18em}
- .tabs{gap:1.3vw}.pill{padding:.52em 1em}.city{width:70%}.glance{max-width:44%}.weather p{max-width:17em}
+ .tabs{gap:1.3vw}.pill{padding:.52em 1em}
  .columns>section+section{padding-left:3vw;padding-right:0}.columns>section{padding-right:3vw}
 }
 @media(max-width:900px){
@@ -175,8 +158,8 @@ summary::-webkit-details-marker{display:none}
  .tabs{margin-inline:0;gap:12px}.hero{min-height:374px}.copy{padding:30px 24px;max-width:65%}
  .hero .cluster{gap:10px}.hero picture:after{background:linear-gradient(90deg,#080a0bfc,#080a0bab 41%,transparent 68%)}
  .columns.planning{grid-template-columns:1fr}.planning.columns>section+section{padding:24px 0 0;margin-top:24px;border:0;border-top:1px solid var(--rule)}
- .planning.columns>section{padding:0}.weather{min-height:327px;font-size:17px}.story summary{grid-template-columns:22% 1fr auto auto;gap:10px}
- .temperature{font-size:48px}.weather .row{gap:7px}.greet h1{font-size:43px}.glance{font-size:.87em;gap:5px 10px}
+ .planning.columns>section{padding:0}.story summary{grid-template-columns:22% 1fr auto auto;gap:10px}
+
  .tools svg{width:26px;height:26px}
 }
 @media(max-width:680px){
@@ -188,16 +171,13 @@ summary::-webkit-details-marker{display:none}
  .hero{display:block;min-height:0;background:#080a0b}.hero picture{position:relative;height:clamp(203px,55vw,315px)}.hero picture:after{background:linear-gradient(0deg,#080a0b,transparent 36%)}.hero img{object-position:80% center}
  .copy{padding:25px 17px;max-width:none}.hero picture+.copy{margin-top:-55px}.hero h2{font-size:clamp(43px,11vw,56px);margin:.21em 0}.hero.long h2{font-size:35px}
  .hero .synopsis{margin:17px 0 21px;max-width:none}.hero .cluster{gap:9px;font-size:16px}.pill{min-height:44px;padding:.55em .78em;border-radius:8px}.pill.icon{min-width:44px}
- .columns,.tiles{grid-template-columns:1fr}.columns>section{padding:0}.columns>section+section{border:0;border-top:1px solid var(--rule);margin-top:22px;padding:21px 0 0}.tiles{gap:0}
- .greet{display:block;padding:18px 0 16px}.greet h1{font-size:clamp(35px,8.85vw,51px)}.greet .muted{font-size:14px}.glance{max-width:100%;margin-top:12px;font-size:.95em}
- .weather{max-width:100%;min-height:0;padding:0 17px 17px;gap:9px;margin-top:-42px}.weather p{max-width:none}
- .city{position:relative;width:100%;height:auto;aspect-ratio:1.95}#city:after{background:linear-gradient(0deg,#090c0f,transparent 36%)}.morning{background:#090c0f}.scene-btn{top:6px;right:6px;bottom:auto}
- .forecast{padding-block:15px}.hour{min-width:110px}.hour .muted{font-size:13px}.hour .row{gap:5px}
+ .columns{grid-template-columns:1fr}.columns>section{padding:0}.columns>section+section{border:0;border-top:1px solid var(--rule);margin-top:22px;padding:21px 0 0}
+ .city{position:relative;width:100%;height:auto;aspect-ratio:1.95}#city:after{background:linear-gradient(0deg,#090c0f,transparent 36%)}
  .story summary{grid-template-columns:1fr auto auto;row-gap:6px}.story summary .headline{grid-area:2/1/3/3}.story summary>svg{grid-area:2/3}
  .story summary time{grid-area:1/2/2/4;text-align:right}.setting{gap:10px}.cluster{gap:10px}
  .small,.compact{font-size:15px}.quote{padding:19px 0}.quote blockquote{font-size:1.24em}.line{gap:8px}.line .icon{min-width:36px}
 }
-@media(max-width:370px){nav{font-size:16px}.hero .cluster{font-size:15px}.hero .pill{padding-inline:10px}.copy{padding-inline:12px}.picker{font-size:15px}.page-head h1{font-size:35px}.demo{font-size:10px}.weather .row{flex-wrap:wrap}}
+@media(max-width:370px){nav{font-size:16px}.hero .cluster{font-size:15px}.hero .pill{padding-inline:10px}.copy{padding-inline:12px}.picker{font-size:15px}.page-head h1{font-size:35px}.weather .row{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 #fresh:not(:empty){font-size:max(15px,.73rem);padding-block:7px;line-height:1.2}
 #fresh .between{gap:.65em}
@@ -209,8 +189,234 @@ summary::-webkit-details-marker{display:none}
 .local-info{margin-top:1em}
 @media(max-width:680px){
  #fresh .between{gap:4px}#fresh .row{gap:.6em}
- .greet{padding-top:12px}
  .calendar .row{gap:6px}
+}
+/* Editorial layout */
+:root {
+ --bg:#111214;--deep:#171a1d;--surface:#191d21;--strip:#1d2125;
+ --line:#f6f0e423;--rule:#f6f0e44a;--pad:clamp(16px,5vw,72px);--edge:var(--pad);
+ --serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif;
+ --nav:.9375rem;font:100%/1.5 var(--sans)
+}
+.bar,main,.notice {max-width:1440px}
+h1,h2,h3,.brand,blockquote,.headline,.highlight-title {font-family:var(--serif);font-weight:400}
+h1 {font-size:clamp(2.375rem,4.2vw,4.25rem)}
+h2 {font-size:clamp(1.625rem,2.5vw,2.25rem)}
+h3 {font-size:clamp(1.22rem,1.8vw,1.55rem)}
+small,.small,.muted,time,.compact {font-size:.875rem}
+a,.link,.share-story {text-decoration:underline;text-underline-offset:.2em}
+a.icon,.button-link,.bar a {text-decoration:none}
+button:active:not(:disabled),.highlight:active {opacity:.78}
+button:disabled {opacity:.6}
+.bar {height:78px}
+.brand {font-weight:700;font-size:1.625rem;gap:12px;margin:0}
+.brand svg {width:32px;height:32px}
+nav {gap:clamp(12px,2.4vw,36px);padding:0}
+nav a {color:var(--sub)!important;padding:0}
+nav a[aria-current] {color:var(--gold)!important}
+nav [aria-current]::after {bottom:0;height:2px}
+.tools {gap:2px;margin-right:-11px}
+.tools svg {width:20px;height:20px}
+.tools button:disabled {visibility:hidden}
+.page-head {padding-block:26px 18px}
+.picker {margin-right:0}
+.picker select {min-height:44px}
+.tabs {margin-inline:0;gap:clamp(12px,2.2vw,30px)}
+.tabs button {padding-inline:7px}
+.tabs [aria-pressed=true] {color:var(--gold)}
+.tabs [aria-pressed=true]::after {height:2px}
+.kicker {font-size:.875rem;text-transform:none;letter-spacing:0;font-weight:500}
+.prose {max-width:65ch;line-height:1.5}
+.columns p {max-width:65ch;font-size:1rem}
+.columns>section+section {border:0}
+.rule {border-color:var(--line)}
+#fresh:not(:empty) {border:0;padding-block:8px 0}
+#fresh .row {gap:.6em}
+.loading {display:block;padding-block:30px}
+#toast {border-color:var(--line)}
+
+/* Today */
+.weather-card {margin-top:30px;border-radius:20px;overflow:hidden;background:var(--surface)}
+.morning {min-height:0;border-radius:0;background:var(--surface)}
+.city {width:76%;left:auto;overflow:hidden}
+#city:after {background:linear-gradient(90deg,var(--surface),#191d21c0 11%,transparent 38%)}
+.weather {position:relative;display:flex;flex-direction:column;align-items:flex-start;max-width:46%;min-height:clamp(310px,24.7vw,388px);padding:34px clamp(20px,3vw,40px);margin:0;gap:12px;justify-content:center}
+.weather h1 {font-size:clamp(2.75rem,4vw,3.5rem);line-height:1.03}
+.weather p {max-width:31ch;line-height:1.45}
+.weather .temperature {font-family:var(--sans);font-size:clamp(2rem,4vw,3.25rem);gap:.32em}
+.temperature svg {width:.8em;height:.8em}
+.weather-reading {gap:16px;flex-wrap:wrap}
+.weather-reading small {display:block;color:#bbc1c8}
+.weather-status {color:var(--gold);font-size:.875rem}
+.scene-btn {position:absolute;top:auto;bottom:12px;right:14px;min-width:44px;height:44px;background:#0b0d12be;border-radius:50%}
+.forecast {margin:0;padding:0;border:0;display:block;background:var(--strip)}
+.forecast summary {position:relative;display:block;padding:18px 24px;min-height:56px;list-style:none;color:var(--paper)}
+.forecast summary:focus-visible {outline-offset:-3px}
+.forecast-strip {display:grid;grid-template-columns:repeat(6,minmax(0,1fr)) minmax(0,1.32fr);align-items:center}
+.hour {display:flex;align-items:center;justify-content:center;gap:10px;min-width:0;font-size:.9375rem;border-right:1px solid var(--line);font-variant-numeric:tabular-nums}
+.hour time,.hour svg {color:#bfc7cf}
+.hour:last-child {border:0}
+.forecast .sunset,.sunset time,.sunset svg {color:#ffdc81}
+.forecast-strip:has(.hour:only-child) {display:block}
+.forecast-caret {position:absolute;top:50%;right:7px;transform:translateY(-50%);color:var(--sub)}
+.forecast[open] .forecast-caret {transform:translateY(-50%) rotate(180deg)}
+.forecast-detail {padding:2px 24px 18px}
+.forecast-detail summary {padding:0}
+.forecast-detail dl {margin:.75em 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:8px 20px}
+.forecast-detail dl div {display:flex;justify-content:space-between;gap:6px;border-bottom:1px solid var(--line);padding:4px 0}
+.forecast-detail dd {margin:0;color:var(--sub);font-size:.8125rem}
+.issue-highlights {margin-top:30px}
+.issue-highlights h2 {margin-bottom:0}
+.issue-highlights .section-top {margin-bottom:19px}
+.highlight-list {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.highlight {display:grid;align-content:start;gap:11px;color:var(--paper);border-radius:8px;text-decoration:none}
+.highlight-copy {min-width:0;display:grid;gap:3px}
+.highlight-title {font-size:clamp(1.25rem,1.85vw,1.625rem);line-height:1.18}
+.highlight:hover .highlight-title,.highlight:focus-visible .highlight-title {text-decoration:underline;text-underline-offset:.2em}
+.highlight-meta {color:var(--sub);font-size:.875rem}
+.highlight-summary {color:var(--sub);font-size:.9375rem;line-height:1.4;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+.highlight-art {position:relative;aspect-ratio:2.44;overflow:hidden;border-radius:12px;display:grid;place-items:center;background:radial-gradient(ellipse at 70% 22%,#374044,#20262a 48%,#15191c);color:#eacf80}
+.highlight-art picture,.highlight-art .illustration {position:absolute;inset:0;width:100%;height:100%}
+.highlight-art picture img {object-position:center}
+.highlight-art>.fallback-icon {font-size:1.7rem;opacity:.73}
+.highlight-art:has(picture,canvas)>.fallback-icon {display:none}
+.highlight-art .poster-frame.embedded-art {top:-68%}
+.preview-play {display:grid;place-items:center;position:absolute;right:10px;bottom:10px;width:38px;height:38px;border-radius:50%;background:#090c15bd;color:var(--paper)}
+.personal-glance {margin-top:18px;padding:12px 0;border-bottom:1px solid var(--line);gap:10px 24px}
+.personal-glance:empty {display:none}
+.personal-glance .row time {margin-right:4px}
+.personal-start {margin-top:26px}
+.personal-start summary,.disclosure>summary {list-style:none;color:var(--paper);min-height:44px;display:flex;gap:.55em;align-items:center;text-decoration:underline;text-underline-offset:.18em}
+.personal-start[open]>summary svg,.disclosure[open]>summary svg:last-child {transform:rotate(180deg)}
+.planning.columns {margin-top:12px;gap:32px}
+.planning.columns>section,.planning.columns>section+section {margin:0;padding:0;border:0}
+.planning .line {border-color:var(--line)}
+.day-advice .line {display:grid;gap:6px}
+.day-advice .line:target {scroll-margin-top:16px}
+
+/* News, learning and evening */
+.lead-story {background:var(--surface);border:0;border-radius:14px;padding:clamp(16px,3vw,30px);margin-bottom:26px}
+.story summary {grid-template-columns:minmax(0,1fr) auto;gap:6px 12px}
+.story summary .headline {grid-area:2/1/3/2;font-size:1.25rem;line-height:1.25}
+.story summary .story-meta {grid-area:1/1}
+.story summary>svg {grid-area:1/2/3/3}
+.story .story-dates {display:flex;gap:12px;flex-wrap:wrap}
+.lead-story summary .headline {font-size:clamp(1.625rem,3vw,2.25rem)}
+.lead-story summary .lead-summary {grid-column:1/-1;color:var(--sub);max-width:65ch;margin-top:3px}
+.story[open] summary .lead-summary {display:none}
+.story .prose {margin:18px 0 0}
+.news-group {margin-top:24px;gap:10px}
+.news-group .story {padding-block:12px}
+.learn-grid {display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,60px)}
+.learn-grid .tabs {margin-bottom:12px}
+.learn-grid>div {min-width:0}
+.learn-grid p {max-width:65ch}
+.course-card .illustration {width:100%;height:auto;max-height:160px;object-fit:cover;border-radius:10px}
+.lesson-art {margin:0}
+.course-outcome {font-size:1.1rem}
+.code-sample {margin:0;max-width:100%;overflow:auto;background:var(--surface);padding:10px;border-radius:8px;font-size:.875rem}
+.hero-portrait .poster-frame img:focus-visible {outline-offset:-3px}
+.learn-mobile-tabs {display:none}
+.lesson-heading {scroll-margin-top:16px}
+.course-card .lesson-heading:focus,.lesson-card .lesson-heading:focus {outline:0}
+.hero {min-height:clamp(320px,32vw,495px);border-radius:18px}
+.hero .copy {max-width:min(63%,640px);padding:clamp(23px,4vw,58px)}
+.hero h2,.hero.long h2 {font-size:clamp(2.3rem,4.4vw,4.4rem)}
+.hero .synopsis {font-size:1.02rem;max-width:48ch;line-height:1.5}
+.hero .cluster {font-size:.94rem}
+.hero-portrait,.hero-text {display:grid;align-items:center;min-height:0;background:var(--surface);padding:clamp(17px,3vw,36px);gap:12px 24px}
+.hero-portrait {grid-template-columns:clamp(126px,19vw,250px) minmax(0,1fr);grid-template-areas:'poster title' 'poster body'}
+.hero-portrait>.poster-frame {grid-area:poster;align-self:start}
+.hero-portrait>.hero-title {grid-area:title}
+.hero-portrait>.hero-body {grid-area:body}
+.hero-portrait .poster-frame {width:100%;aspect-ratio:var(--poster-ratio);max-width:100%;border-radius:10px;position:relative;overflow:hidden}
+.hero-portrait .poster-frame picture,.highlight-art .poster-frame picture {position:absolute;inset:0;width:100%;height:100%}
+.poster-frame img {display:block;width:100%;height:100%;object-fit:contain}
+.poster-frame picture:after {display:none}
+.poster-frame.embedded-art img {position:absolute;width:462.094%;height:auto;max-width:none;left:-282.31%;top:-18.878%;object-fit:fill}
+.highlight-art .poster-frame {position:absolute;top:-30%;left:0;width:100%;aspect-ratio:var(--poster-ratio)}
+.hero-text h2,.hero-portrait h2 {font-size:clamp(2rem,4vw,3.75rem);margin:.12em 0}
+.hero-text .synopsis,.hero-portrait .synopsis {margin:0 0 1em}
+.hero-text .hero-body,.hero-portrait .hero-body {max-width:65ch}
+.evening-secondary {margin-top:22px}
+.filter-result {margin-top:20px}
+.disclosure>summary {max-width:max-content}
+.evening-options {margin-top:14px}
+.sole-why {grid-template-columns:1fr}
+
+/* Compact layouts leave the content free to grow with text size. */
+@media(max-width:900px){
+ .bar {height:68px;grid-template-columns:1fr auto;grid-template-rows:auto auto}
+ .brand {min-height:52px;font-size:1.375rem}
+ .brand svg {width:28px;height:28px}
+ nav {grid-area:2/1/3/3;padding:0;gap:8px}
+ nav a {min-height:42px}
+ .bar {height:auto}
+ .tools {grid-area:1/2;margin-right:-11px}
+ .tools svg {width:19px;height:19px}
+ .weather-card {margin-top:16px}
+ .highlight-list {gap:16px}
+ .forecast summary {padding-inline:10px 18px}
+ .hour {gap:4px}
+}
+@media(max-width:680px){
+ :root {--pad:16px;--nav:.875rem;font:100%/1.45 var(--sans)}
+ .bar {padding-inline:var(--pad)}
+ .bar nav a {padding-inline:0}
+ .brand {gap:10px}
+ .brand svg {width:26px;height:26px}
+ .tools {gap:0}
+ .weather-card {border-radius:15px}
+ .city {aspect-ratio:2.12;width:100%}
+ #city:after {background:linear-gradient(0deg,var(--surface),#191d21b8 18%,transparent 54%)}
+ .weather {max-width:none;min-height:0;margin-top:-44px;padding:0 18px 15px;gap:7px}
+ .weather h1 {font-size:2.125rem}
+ .weather p {max-width:none;font-size:.9375rem}
+ .weather .temperature {font-size:2rem}
+ .weather-reading {gap:10px}
+ .weather-reading .muted,.weather-reading small {font-size:.8125rem}
+ .weather .kicker {font-size:.8125rem}
+ .scene-btn {top:5px;bottom:auto;right:6px}
+ .forecast summary {padding-block:10px 12px;padding-inline:5px 8px;min-height:71px}
+ .forecast-strip {grid-template-columns:repeat(5,minmax(0,1fr)) minmax(0,1.12fr)}
+ .forecast-strip:has(.sunset) .hour:nth-child(6):not(.sunset) {display:none}
+ .forecast-caret {top:auto;bottom:4px;right:3px;font-size:.68rem}
+ .hour {display:grid;justify-items:center;gap:3px;border:0;font-size:.875rem}
+ .hour time,.hour .sun-label {font-size:.68rem}
+ .forecast-detail {padding-inline:14px}
+ .issue-highlights {margin-top:23px}
+ .issue-highlights .section-top {margin-bottom:12px}
+ .issue-highlights .section-top a {font-size:.8125rem;min-height:44px;display:flex;align-items:center;gap:4px}
+ .highlight-list {grid-template-columns:1fr;gap:12px}
+ .highlight {grid-template-columns:min(28%,100px) minmax(0,1fr);gap:14px;align-items:center}
+ .highlight-art {aspect-ratio:1.2;border-radius:10px}
+ .highlight-title {font-size:1.125rem}
+ .highlight-meta {font-size:.8125rem}
+ .highlight-summary {display:none}
+ .preview-play {right:5px;bottom:5px;width:26px;height:26px;font-size:.83rem}
+ .highlight-art .poster-frame,.highlight-art .poster-frame.embedded-art {top:-14%}
+ .personal-glance {margin-top:12px;font-size:.875rem}
+ .personal-start {margin-top:18px}
+ .personal-start .columns.planning {gap:24px}
+ .learn-grid,.learn-mobile-tabs {display:block}
+ .learn-grid .learn-desktop-tabs {display:none}
+ .learn-grid[data-panel="course"] .lesson-area,.learn-grid:not([data-panel="course"]) .course-area {display:none}
+ .learn-mobile-tabs.tabs {display:flex;gap:6px}
+ .learn-mobile-tabs button {font-size:.875rem}
+ .hero .copy {max-width:none;padding:17px}
+ .hero-portrait {grid-template-columns:minmax(76px,29%) minmax(0,1fr);grid-template-areas:'poster title' 'body body';gap:14px}
+ .hero-portrait>.poster-frame {align-self:center}
+ .hero-text,.hero-portrait {padding:14px}
+ .hero-portrait h2 {font-size:clamp(1.55rem,6.3vw,2.45rem)}
+ .hero .cluster {gap:8px}
+ .hero .pill {min-height:44px;padding-inline:12px}
+}
+@media(max-width:360px) {
+ .bar nav {gap:4px;font-size:.8125rem}
+ .brand {font-size:1.25rem}
+ .learn-mobile-tabs button {padding-inline:5px}
+ .weather p {font-size:.875rem}
+ .highlight {grid-template-columns:25% minmax(0,1fr);gap:10px}
 }
 </style>
 </head>
@@ -317,7 +523,7 @@ const slots={film:'Фильм',animation:'Мультфильм',anime:'Аним�
 const topics={wroclaw:'Вроцлав',poland:'Польша',world:'Мир',ai:'ИИ','3d':'3D',motion:'Моушн',stock_video:'Стоковое видео',games:'Игры',anime:'Аниме',cinema:'Кино',series:'Сериалы'}
 const tracks={pl:'Польский',en:'Английский',discovery:'Открытие'}
 let active, latest, section='',item='',data, run=0, controller, offline=false,oldDay=localDay(),lastCheck=Date.now(),session=0
-let preferredDay,calDate,calMode='day',filter='120',category='film',track='pl',month,collection='save'
+let preferredDay,calDate,calMode='day',filter='all',category='film',track='pl',learnPanel='course',month,collection='save'
 const publicSections=['today','news','learn','evening','extras']
 const site=new URL('.',location.href)
 function relative(s,ptr,id){
@@ -330,6 +536,7 @@ function relative(s,ptr,id){
 }
 function route(){
  const hash=location.hash.slice(1)
+ if(hash==='archive')return ['saved']
  if(!hash||Object.hasOwn(titles,hash))return [hash||'today']
  try{
   const [,prefix,d,r,s='today',id,...rest]=hash.split('/').map(decodeURIComponent)
@@ -342,19 +549,20 @@ function newest(){
  history.pushState({},'','#today')
  navigate(false,true)
 }
-function shareButton(card){
+function shareButton(card,onlyIcon=false){
  const ptr={date:active.date,revision:active.revision},s=card?section:'today'
  const name=card?'Поделиться материалом':'Поделиться выпуском'
  const url=new URL(relative(s,ptr,card?.id),site).href
  const title=card?card.title:'Мой день · '+(active.demo?'демовыпуск ':'')+ptr.date
- return button(name,async()=>{
+ const control=button(onlyIcon?'':name,async()=>{
   if(navigator.share)try{await navigator.share({title,url});return}catch(e){if(e.name==='AbortError')return}
   try{await navigator.clipboard.writeText(url);toast('Ссылка скопирована')}
   catch{
    const input=field('Публичная ссылка','text',url);input.readOnly=true
    modal(name,stack(p('Скопируй выделенную ссылку.'),input));input.select()
   }
- },'bare share-story','share')
+ },onlyIcon?'icon':'bare share-story','share')
+ return onlyIcon?label(control,name):control
 }
 const cache=new Map(),pending=new Map()
 function valid(raw,path){
@@ -461,11 +669,11 @@ function refs(x,first){
 }
 // Images and click-to-play media
 const media=(s,ext)=>typeof s==='string'&&/^assets\/media\/[a-f0-9]{64}\/[A-Za-z0-9_-]+\.[a-z0-9]+$/.test(s)&&ext.includes(s.split('.').pop())
-function picture(img,hero=false,scene=false){
+function picture(img,hero=false,scene=false,displaySizes){
  if(!img||!Array.isArray(img.variants))return null
  const vs=img.variants.filter(v=>Number.isInteger(v.width)&&v.width>0&&v.width<=8192&&(scene||media(v.src,['jpg','webp','avif']))&&v.type==='image/'+v.src.split('.').pop().replace('jpg','jpeg'))
  if(!vs.length)return null
- const pic=el('picture'),image=el('img'),sizes=prefs.lite?'360px':scene?'(max-width:680px) 100vw, 74vw':hero?'(max-width:680px) 170vw, 100vw':'(max-width:600px) 92vw, 520px'
+ const pic=el('picture'),image=el('img'),sizes=prefs.lite?'360px':scene?'(max-width:680px) calc(100vw - 32px), 74vw':displaySizes|| (hero?'(max-width:680px) 170vw, 100vw':'(max-width:600px) 92vw, 520px')
  for(const type of ['image/avif','image/webp','image/jpeg']){
   const a=vs.filter(v=>v.type===type)
   if(!a.length)continue
@@ -498,40 +706,87 @@ function videoButton(x,title='Смотреть'){
   modal(x.title,stack(player,!own&&external('Открыть на сайте',v.url)),'player')
  },'pill','play')
 }
-// Evening view
-function evening(){
- const pick=select('Сколько есть времени',{'30':'До 30 минут','60':'До часа','90':'До 1,5 часов','120':'До 2 часов','180':'До 3 часов',all:'Любое время'},filter,v=>{filter=v;repaint('.picker select')})
- const choose=k=>{category=k;saveSelection(data.items.find(y=>y.category===k)?.id);repaint('.tabs [aria-pressed=true]')}
- const out=[head('На вечер',box('picker',ico('clock'),pick,ico('down'))),tabs('Вид материала',slots,category,choose)]
- const x=data.items.find(x=>x.category===category),read=['book','comic','manga'].includes(category)
- const fits=y=>y.id&&(filter==='all'||y.minutes>0&&y.minutes<=+filter)
- const request=()=>{
-  const msg='Другая рекомендация в категории «'+slots[category]+'»'+(x.title?' вместо «'+x.title+'»':'')
-  if(!local.requests.includes(msg)){local.requests.push(msg);record(x.id?x:{id:'slot-'+category,title:slots[category],category},'replace',msg)}
-  toast('Запасного варианта нет. Пожелание для следующего выпуска сохранено для экспорта.')
+// Charge contains a 277 × 392 poster at (782, 74) inside its 1280 × 540 image.
+// Both published variants use the same normalized crop. Old URLs remain valid.
+const embeddedCharge='assets/media/94cc2c3da12ca7e69fd26c39119a081636c12f85f528300585dc6c6cded8a3eb/'
+function isEmbeddedPoster(image){
+ return image?.variants?.some(v=>v.src.startsWith(embeddedCharge))
+}
+function artPicture(image,{thumb=false,hero=false,poster=false}={}){
+ const embedded=isEmbeddedPoster(image)
+ const sizes=embedded?'(max-width:680px) 130vw, 1650px':thumb?'(max-width:680px) 28vw, 29vw':poster?'(max-width:680px) 30vw, 250px':undefined
+ const pic=picture(image,hero,false,sizes)
+ if(!pic||!poster&&!embedded&&(!thumb||image.width>=image.height))return pic
+ const frame=box('poster-frame'+(embedded?' embedded-art':''),pic)
+ frame.style.setProperty('--poster-ratio',embedded?'277 / 392':image.width+' / '+image.height)
+ pic.querySelector('img').onerror=()=>{
+  frame.closest('.hero-portrait')?.classList.replace('hero-portrait','hero-text')
+  frame.remove()
  }
- if(!fits(x)){
-  const choices=data.items.filter(fits)
-  out.push(box('stack rule',h2(!x.id?'Сегодня без рекомендации':x.minutes?'Нужно '+(read?'около ':'')+duration(x.minutes):'Длительность неизвестна'),p(x.reason||(choices.length?'Под выбранное время подходят другие категории.':'Больше вариантов на это время нет.')),
-   row(choices.map(y=>button(slots[y.category],()=>choose(y.category))),button('Снять ограничение',()=>{filter='all';repaint('.picker select')},'link')),
-   button('Попросить замену',request,'bare link','refresh')))
+ return frame
+}
+function evening(){
+ const pick=select('Сколько есть времени',{all:'Любое время','30':'До 30 минут','60':'До часа','90':'До 1,5 часов','120':'До 2 часов','180':'До 3 часов'},filter,v=>{
+  filter=v;repaint('.picker select')
+ })
+ const view=key=>{
+  category=key
+  saveSelection(data.items.find(y=>y.category===key)?.id)
+  repaint('.tabs [aria-pressed=true]')
+ }
+ const out=[head('На вечер',box('picker',ico('clock'),pick,ico('down'))),tabs('Вид материала',slots,category,view)]
+ const x=data.items.find(y=>y.category===category)
+ const read=['book','comic','manga'].includes(category)
+ const fits=y=>y?.id&&(filter==='all'||Number.isFinite(y.minutes)&&y.minutes<=+filter)
+ const choices=data.items.filter(y=>y!==x&&fits(y))
+ const menu=el('details','disclosure evening-options',el('summary','',ico('down'),'Ещё'),
+  button('Записать пожелание',()=>{
+   const message='Другая рекомендация в категории «'+slots[category]+'»'+(x?.title?' вместо «'+x.title+'»':'')
+   if(!local.requests.includes(message)){local.requests.push(message);save()}
+   menu.open=false
+   menu.querySelector('summary').focus()
+   toast('Пожелание сохранено на этом устройстве')
+  },'link'))
+ if(!x?.id){
+  out.push(el('section','stack rule',h2('Сегодня без рекомендации'),p(x?.reason),
+   choices.length>0&&row(choices.map(y=>button(slots[y.category],()=>view(y.category)))),
+   menu))
   return out
  }
  const viewed=!!eventFor(x.id,['seen'])
  const seen=pressed(button(viewed?(read?'Прочитано':'Просмотрено'):(read?'Уже читал':'Уже видел'),e=>{
-  if(!viewed){record(x,'seen');e.currentTarget.textContent=read?'Прочитано':'Просмотрено';pressed(e.currentTarget,true);e.currentTarget.disabled=true;toast('Отметка сохранена')}
+  record(x,'seen')
+  e.currentTarget.textContent=read?'Прочитано':'Просмотрено'
+  pressed(e.currentTarget,true);e.currentTarget.disabled=true;toast('Отметка сохранена')
  },'pill',viewed?'check':null),viewed)
  seen.disabled=viewed
- const meta=[x.year,x.genres?.join(', '),x.minutes?(read?'≈ ':'')+duration(x.minutes):x.formatInfo].filter(Boolean).join('　·　')
- out.push(el('article','wide hero'+(x.title.length>18?' long':''),picture(x.image||x.video?.poster,true),
-  box('copy',kicker(slots[category]+' дня'),h2(x.title),box('meta',meta),el('p','synopsis',x.summary),
-   box('cluster',bookmark(x,true),seen,videoButton(x,data.demo&&x.id==='spring'?'Смотреть':'Трейлер'),ib('refresh','Попросить замену',request,'pill icon')))),
-  box('columns',el('section','',h2('Почему тебе'),p(x.why)),el('section','',h2('Что говорят критики'),p(x.critics?.summary||'В этом выпуске нет проверенных рецензий.'),refs(x.critics,'Рецензии'))),
+ const when=x.minutes?(read?'≈ ':'')+duration(x.minutes):null
+ const meta=[x.year,x.genres?.join(', '),when].filter(Boolean).join(' · ')
+ const image=x.image||x.video?.poster
+ const portrait=image&&(isEmbeddedPoster(image)||image.width<image.height)
+ const artwork=artPicture(image,{hero:true,poster:portrait})
+ const layout=artwork?(portrait?'hero-portrait':'hero-wide'):'hero-text'
+ const title=box('hero-title',kicker(slots[category]),h2(x.title),box('meta muted',meta))
+ const body=box('hero-body',el('p','synopsis',x.summary),box('cluster',bookmark(x,true),seen,videoButton(x,category==='animation'?'Смотреть':'Трейлер')))
+ const article=el('article','wide hero '+layout,artwork,layout==='hero-wide'?box('copy',title,body):[title,body])
+ if(layout==='hero-wide')artwork.querySelector('img').addEventListener('error',()=>{
+  article.classList.replace('hero-wide','hero-text')
+  article.replaceChildren(title,body)
+ })
+ article.id='entry-'+x.id
+ out.push(article)
+ if(filter!=='all'&&!fits(x)){
+  out.push(el('section','filter-result stack',p(x.minutes?'Длительность '+duration(x.minutes)+' превышает выбранное время.':'Длительность неизвестна.'),
+   choices.length>0&&row(choices.map(y=>button(y.title,()=>view(y.category)))),
+   row(button('Снять ограничение',()=>{filter='all';repaint('.picker select')},'link'))))
+ }
+ out.push(box('columns evening-secondary'+(x.critics?.summary?'':' sole-why'),
+  el('section','',h2('Почему в подборке'),p(x.why)),
+  x.critics?.summary&&el('section','',h2('Что говорят критики'),p(x.critics.summary),refs(x.critics,'Рецензии'))),
   el('section','rule stack',h2('На что обратить внимание'),el('p','prose',x.watchFor),small([x.originalTitle,...x.creators,x.formatInfo].filter(Boolean).join(' · ')),
-   row((x.availabilityPL||[]).map(r=>external(r.name,r.url))),refs(x),row(reacts(x),shareButton(x)),x.image?.credit&&small(x.image.credit)))
+   row((x.availabilityPL||[]).map(r=>external(r.name,r.url))),refs(x),row(reacts(x),shareButton(x)),x.image?.credit&&small(x.image.credit),menu))
  return out
 }
-
 // Calendar snapshots and editable local plans
 function schedule(c,d){
  if(!c||c.status==='unavailable')return {events:[],free:[]}
@@ -644,9 +899,8 @@ function plans(){
  const list=el('section',''),tasks=local.tasks.filter(t=>prefs.personal&&!t.deleted&&t.day===calDate).sort((a,b)=>a.rank-b.rank)
  list.id='plans';list.append(between(h2('Мои планы'),button('Добавить',()=>editTask(),'bare link compact','plus')),small(fmt(calDate)+' · '+tasks.filter(x=>x.done).length+' из '+tasks.length+' выполнено'))
  if(!tasks.length)list.append(p('Нажми «Добавить», чтобы записать задачу на выбранный день.'))
- if(!prefs.personal)list.append(small('Добавление включает личный режим. Данные останутся в этом браузере.'),button('Включить личный режим',()=>{enablePersonal();refreshCalendar()},'link bare compact'))
  if(prefs.personal)for(const tip of local.suggestions.filter(a=>a.day===calDate&&!local.tasks.some(t=>t.id===a.id))){
-  list.append(box('line',small('Личный совет'),p(tip.title),small(tip.why),button('В план',()=>{const t={id:tip.id,title:tip.title,day:calDate,minutes:tip.minutes,due:tip.start||calDate,rank:local.tasks.length,done:false};local.tasks.push(t);updateTask(t)},'link bare','plus')))
+  list.append(adviceItem(tip,true))
  }
  tasks.forEach((t,i)=>{
   const move=n=>{const b=tasks[i+n];[b.rank,t.rank]=[t.rank,b.rank];b.updatedAt=nowISO();updateTask(t)}
@@ -662,7 +916,10 @@ function plans(){
  })
  return list
 }
-function refreshPlans(){ $('#plans')?.replaceWith(plans());$('.greet')?.replaceWith(greeting()) }
+function refreshPlans(){
+ $('#plans')?.replaceWith(plans())
+ $('#personal-glance')?.replaceWith(personalGlance())
+}
 const conditions={clear:'Ясно',cloudy:'Облачно',fog:'Туман',rain:'Дождь',snow:'Снег',storm:'Гроза',unknown:'Нет прогноза'}
 const weatherIcon=c=>ico(c==='clear'?'sun':c)
 const degree=n=>n==null?'—':(n>0?'+':'')+n+'°'
@@ -670,55 +927,247 @@ function dayMoment(){
  return localDay()===active.date?Date.now():Date.parse(active.generatedAt||data.weather.asOf||iso(active.date,'08:00',0))
 }
 function panorama(w){
- const a=data.advice.find(x=>x.id===item)||data.advice[0], past=dayMoment()-30*60000,ok=w.status!=='unavailable'
- const hours=ok?w.hours.filter(o=>Date.parse(o.at)>=past).slice(0,8):[]
- const variants=['webp'].flatMap(ext=>[360,720,1280,1920].map(width=>({src:'assets/scenes/wroclaw/v1/'+width+'.'+ext,width,type:ext==='jpg'?'image/jpeg':'image/webp'})))
+ const past=dayMoment()-30*60000,ok=w.status!=='unavailable'
+ const hours=ok?w.hours.filter(o=>Date.parse(o.at)>=past).slice(0,6):[]
+ const hasSunset=ok&&w.sunset
+ const variants=[360,720,1280,1920].map(width=>({
+  src:'assets/scenes/wroclaw/v1/'+width+'.webp',width,type:'image/webp'
+ }))
  const area=box('city',picture({width:1920,height:670,variants,alt:'Вроцлав в миниатюре. Ратуша, дома Рыночной площади и мост через Одру.'},true,true))
  area.id='city'
- const play=ib('play','Запустить панораму',()=>startScene(true),'icon scene-btn');play.id='play-city'
- const task=a&&button(prefs.personal&&local.tasks.some(t=>t.id===a.id&&!t.deleted)?'В плане':'В план',e=>{
-  let t=local.tasks.find(t=>t.id===a.id)
-  if(!t){t={id:a.id,title:a.title,minutes:a.minutes,due:a.start&&a.start.slice(0,10)>=localDay()?a.start:localDay(),day:a.start&&a.start.slice(0,10)>=localDay()?a.start.slice(0,10):localDay(),rank:local.tasks.length,done:false};local.tasks.push(t)}
-  t.deleted=false;calDate=t.day;updateTask(t);refreshCalendar();e.currentTarget.textContent='В плане';toast('В планах на '+fmt(t.day)+' · '+t.title)
- },'pill primary','plus')
- const banner=box('wide morning',area,box('weather',row(ico('pin'),el('strong','',w.city||'Вроцлав'),small(active.demo?'Пример погоды':w.status==='stale'?'Прогноз устарел':ok?'Прогноз на '+hm(w.asOf):'Прогноз недоступен')),
- ok&&box('temperature',weatherIcon(w.condition),degree(w.tempC)),ok&&row(conditions[w.condition],small(w.feelsC!=null?'Ощущается как '+degree(w.feelsC):'')),
- p(item&&a?a.title+' · '+a.why:ok&&w.tips?.[0]||a?.why||data.brief),a&&row(task,small(duration(a.minutes)))),play)
- if(a)banner.id='entry-'+a.id
- const forecast=hours.length?box('forecast',hours.map(x=>box('hour',el('time','',hm(x.at)),row(weatherIcon(x.condition),degree(x.tempC)),label(box('muted',(x.precipPct??'—')+' % · '+(x.windKmh??'—')+' км/ч'),conditions[x.condition]+', осадки '+(x.precipPct??'—')+'%, ветер '+(x.windKmh??'—')+' км/ч')))):null
- return [banner,forecast]
+ const play=ib('play','Запустить панораму',()=>startScene(true),'icon scene-btn')
+ play.id='play-city'
+ const place=el('h1','',w.city||'Вроцлав')
+ const date=fmt(active.date,{weekday:'long',day:'numeric',month:'long',...(active.date.slice(0,4)!==localDay().slice(0,4)?{year:'numeric'}:{})})
+ const reading=ok&&row(box('temperature',weatherIcon(w.condition),degree(w.tempC)),
+  box('weather-description',conditions[w.condition],w.feelsC!=null&&small('Ощущается как '+degree(w.feelsC))))
+ if(reading)reading.classList.add('weather-reading')
+ const weather=box('weather',kicker(date.charAt(0).toUpperCase()+date.slice(1)),place,reading,
+  active.demo&&box('weather-status','Пример прогноза'),
+  w.status==='stale'&&box('weather-status','Прогноз устарел'),
+  !ok&&box('weather-status','Прогноз недоступен'),
+  p(ok&&w.tips?.[0]||data.brief))
+ const banner=box('morning wide',area,weather,play)
+ const outlook=hours.map(x=>box('hour',el('time','',hm(x.at)),weatherIcon(x.condition),el('span','',degree(x.tempC))))
+ if(hasSunset)outlook.push(box('hour sunset',el('span','sun-label','Закат'),ico('sun'),el('time','',hm(w.sunset))))
+ let forecast
+ if(ok&&(outlook.length||w.asOf)){
+  const fields=hours.map(x=>el('div','',el('dt','',hm(x.at)),el('dd','',(x.precipPct??'—')+' % · '+(x.windKmh??'—')+' км/ч')))
+  const details=el('summary','',box('forecast-strip',outlook.length?outlook:small('Подробности прогноза')),box('forecast-caret',ico('down')))
+  details.setAttribute('aria-label','Подробности прогноза')
+  forecast=el('details','forecast',details,box('forecast-detail',
+   w.asOf&&small('Прогноз от '+fmt(w.asOf.slice(0,10))+' в '+hm(w.asOf)),
+   hours.length>0&&el('dl','',fields),hours.length>0&&small('Вероятность осадков · скорость ветра'),
+   w.tips.slice(1).map(t=>p(t)),refs(w)))
+ }
+ return el('section','weather-card',banner,forecast)
 }
-function greeting(){
- const now=Date.now(),s=schedule(localCalendar(localDay()),localDay())
- const next=s.events.find(e=>e.b>now&&!e.allDay),free=s.free.find(([a,b])=>a<=now&&now<b)
- const available=free&&next&&free[1]===next.a?'Свободно '+duration(Math.ceil((next.a-now)/60000)):null
- const d=active.date,stamp=active.demo?'':active.generatedAt?'Выпуск в '+hm(active.generatedAt):'Архив'
- const priority=prefs.personal&&local.tasks.filter(t=>t.day===localDay()&&!t.deleted&&!t.done).sort((a,b)=>a.rank-b.rank)[0]
- const title=prefs.personal&&local.name?data.greeting.replace(/[.!]$/,'')+', '+local.name:data.greeting
- return box('between greet',box('',kicker(fmt(d,{weekday:'long',day:'numeric',month:'long'})),el('h1','',title),box('muted',[stamp,available||data.brief].filter(Boolean).join(' · '))),
-  box('glance',next&&small(next.a<=now?'Сейчас':hm(next.a)),next&&box('',next.title),el('span','gold compact',priority?'Главное':'Тема'),box('',priority?.title||data.focus)))
+function personalGlance(){
+ const now=Date.now(),date=localDay()
+ const {events,free}=schedule(localCalendar(date),date)
+ const next=events.find(e=>e.b>now&&!e.allDay)
+ const before=next&&free.find(([a,b])=>a<=now&&b===next.a)
+ const tasks=prefs.personal?local.tasks.filter(t=>t.day===date&&!t.deleted&&!t.done):[]
+ const priority=tasks.sort((a,b)=>a.rank-b.rank)[0]
+ const name=prefs.personal&&local.name
+ const result=box('row personal-glance',
+  name&&el('strong','',data.greeting.replace(/[.!]$/,'')+', '+name),
+  next&&row(el('time','',next.a<=now?'Сейчас':hm(next.a)),next.title),
+  before&&small('Свободно '+duration(Math.ceil((next.a-now)/60000))),
+  priority&&row(small('Главное'),priority.title))
+ result.id='personal-glance'
+ return result
+}
+function personalPanel(){
+ const panel=el('details','personal-start',el('summary','',ico('down'),'Добавить свои планы'),box('columns planning',calendar(),plans()))
+ panel.id='personal-panel'
+ panel.open=!!(prefs.personal&&(local.tasks.some(t=>!t.deleted)||local.agenda.some(e=>!e.deleted)||local.suggestions.length))
+ return panel
+}
+function adviceItem(advice,personal=false){
+ function addButton(){
+  const existing=local.tasks.find(t=>t.id===advice.id)
+  const inPlan=!!existing&&!existing.deleted
+  const n=button(inPlan?'В плане':'В план',()=>{
+   const savedDay=personal?advice.day:(advice.start?.slice(0,10)>=localDay()?advice.start.slice(0,10):localDay())
+   const task=existing||{id:advice.id,title:advice.title,minutes:advice.minutes,
+    due:advice.start?.slice(0,10)===savedDay?advice.start:savedDay,day:savedDay,rank:local.tasks.length,done:false}
+   if(!existing)local.tasks.push(task)
+   const stamp=nowISO()
+   task.deleted=false
+   task.updatedAt=stamp
+   const oldDay=calDate
+   if(!personal)calDate=task.day
+   enablePersonal()
+   save()
+   const replacement=redraw()
+   if(!personal)replacement?.focus({preventScroll:true})
+   toast('В плане · '+task.title,button('Отменить',()=>{
+    if(task.updatedAt!==stamp||task.deleted)return
+    task.deleted=true
+    task.updatedAt=nowISO()
+    calDate=oldDay
+    save()
+    redraw()
+    toast('Задача убрана из планов')
+   },'link'))
+  },inPlan?'pill':'pill primary',inPlan?'check':'plus')
+  if(inPlan)n.disabled=true
+  return n
+ }
+ function redraw(){
+  refreshCalendar()
+  if(!personal&&plan.isConnected){
+   const replacement=addButton()
+   plan.replaceWith(replacement)
+   plan=replacement
+   return plan
+  }
+ }
+ let plan=addButton()
+ const title=local.tasks.find(t=>t.id===advice.id&&!t.deleted)?.title||advice.title
+ const article=el('article','line',h3(title),p(advice.why),row(plan,small(duration(advice.minutes)),!personal&&shareButton(advice)))
+ if(!personal)article.id='entry-'+advice.id
+ return article
+}
+function waveArt(){
+ const canvas=el('canvas','illustration')
+ canvas.width=560;canvas.height=240
+ canvas.setAttribute('aria-hidden','true')
+ const ctx=canvas.getContext('2d')
+ if(!ctx)return canvas
+ ctx.fillStyle='#141b38';ctx.fillRect(0,0,560,240)
+ const gradient=ctx.createLinearGradient(0,0,560,80)
+ gradient.addColorStop(0,'#8188ec');gradient.addColorStop(.55,'#abdcff');gradient.addColorStop(1,'#426cfa')
+ ctx.strokeStyle=gradient;ctx.lineWidth=1.1
+ for(let line=0;line<55;line++){
+  const t=line/54
+  ctx.beginPath()
+  for(let x=0;x<=560;x+=5){
+   const envelope=Math.sin(Math.PI*x/570)
+   const y=120+(t-.5)*(190-110*envelope)+Math.sin(x/61+3.1*t)*38*envelope
+   if(x===0)ctx.moveTo(x,y)
+   else ctx.lineTo(x,y)
+  }
+  ctx.stroke()
+ }
+ return canvas
+}
+function routeArt(number){
+ const canvas=el('canvas','illustration')
+ canvas.width=560;canvas.height=240
+ canvas.setAttribute('aria-hidden','true')
+ const ctx=canvas.getContext('2d')
+ if(!ctx)return canvas
+ ctx.fillStyle='#b6926c';ctx.fillRect(0,0,560,240)
+ ctx.save();ctx.translate(280,120);ctx.rotate(-.43);ctx.strokeStyle='#e2c29a';ctx.lineWidth=7
+ for(let x=-430;x<=430;x+=47){
+  ctx.beginPath();ctx.moveTo(x,-350);ctx.lineTo(x+42,310);ctx.stroke()
+ }
+ for(let y=-345;y<=345;y+=32){
+  ctx.beginPath();ctx.moveTo(-510,y);ctx.lineTo(510,y+10);ctx.stroke()
+ }
+ ctx.restore()
+ ctx.strokeStyle='#377785';ctx.lineWidth=37;ctx.lineCap='round'
+ ctx.beginPath();ctx.moveTo(-10,15);ctx.bezierCurveTo(250,-10,150,270,560,194);ctx.stroke()
+ const points=[[-20,200],[168,110],[286,134],[418,57],[570,-20]]
+ for(const [color,width] of [['#fff4d8',12],['#bc3e23',6]]){
+  ctx.strokeStyle=color;ctx.lineWidth=width;ctx.beginPath()
+  points.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.stroke()
+ }
+ ctx.fillStyle='#1b292b';ctx.beginPath();ctx.roundRect(217,85,126,69,13);ctx.fill()
+ ctx.fillStyle='#f9dd82';ctx.textAlign='center';ctx.textBaseline='middle';ctx.font='700 44px system-ui';ctx.fillText(number,280,122)
+ return canvas
+}
+function highlightArt(h,x){
+ const icon=box('fallback-icon',ico(h.section==='evening'?'play':h.section==='learn'?'sun':'pin'))
+ const image=x?.image||x?.video?.poster
+ let art=image&&artPicture(image,{thumb:true})
+ const route=h.section==='news'&&h.title.match(/автобус\s+(\d{1,4})/i)
+ if(!art&&route)art=routeArt(route[1])
+ if(!art&&h.section==='learn'&&h.id==='three-instanced-phase')art=waveArt()
+ const result=box('highlight-art',icon,art,x?.video&&box('preview-play',ico('play')))
+ return result
+}
+function issueHighlights(){
+ const list=box('highlight-list')
+ const issue=active,signal=controller.signal
+ const highlights=data.highlights.map(h=>{
+  const copy=box('highlight-copy',
+   box('highlight-meta',el('span','gold',titles[h.section])),box('highlight-title',h.title))
+  const card=link([highlightArt(h),copy],relative(h.section,issue,h.id),'highlight')
+  list.append(card)
+  return {h,copy,card}
+ })
+ // The initial paint only needs today.json. Resolve the visible cards on the next frame.
+ requestAnimationFrame(()=>{
+  if(!list.isConnected||signal.aborted)return
+  const required=new Map()
+  for(const {h,copy,card} of highlights){
+   if(h.section==='today')continue
+   if(!required.has(h.section))required.set(h.section,loadSection(issue,h.section,signal))
+   required.get(h.section).then(payload=>{
+    if(!card.isConnected||signal.aborted)return
+    const entries=h.section==='learn'?[payload.course,...payload.lessons]:payload.items
+    const x=entries.find(x=>x?.id===h.id)
+    if(!x)return
+    const meta=[topics[x.category]&&h.section==='news'?topics[x.category]:null,x.minutes?duration(x.minutes):null].filter(Boolean).join(' · ')
+    if(meta)copy.firstChild.append(' · '+meta)
+    const deck=x.outcome||x.summary||x.story
+    if(deck)copy.append(el('span','highlight-summary',deck))
+    if(x.image||x.video?.poster||x.video)card.firstChild.replaceWith(highlightArt(h,x))
+   }).catch(()=>{})
+  }
+ })
+ return el('section','issue-highlights',box('between section-top',h2('В этом выпуске'),link(['Архив ',ico('arrow')],'#archive')),list)
 }
 function today(){
- const w=data.weather, intro=greeting()
- const q=data.quote,items=data.highlights.map(x=>link([kicker(titles[x.section]),box('',x.title,' ',ico('arrow'))],relative(x.section,active,x.id)))
- const rest=box('stack',q&&el('section','quote',el('blockquote','','«'+q.text+'»'),small(q.author,' · ',q.work),refs(q)),box('tiles',items),link('Другие открытия →',relative('extras',active)),data.advice.map(x=>between(small(x.title),shareButton(x))))
- if(prefs.density==='full')rest.append(h2('Идеи для дня'),data.advice.length?box('stack',data.advice.map(a=>p(a.title,' · ',a.why))):p(data.brief))
- return [intro,...panorama(w),box('columns planning',calendar(),plans()),prefs.density==='2'?el('details','rule',el('summary','link','Цитата и материалы дня'),rest):rest]
+ const q=data.quote
+ const note=el('section','day-advice stack rule',h2('Тема дня'),h3(data.focus),el('p','prose',data.brief),
+  data.advice.map(a=>adviceItem(a)),
+  q&&el('figure','quote',el('blockquote','','«'+q.text+'»'),el('figcaption','muted',q.author,' · ',q.work),refs(q)),
+  link('Другие открытия →',relative('extras',active)))
+ let notes=note
+ if(prefs.density==='2'){
+  notes=el('details','disclosure',el('summary','',ico('down'),'Тема дня, задания и цитата'),note)
+  notes.open=!!item
+ }
+ return [panorama(data.weather),personalGlance(),issueHighlights(),personalPanel(),notes]
 }
-
 // Editorial sections
-function story(x,name){
- const when=x.publishedAt?.includes('T')?hm(x.publishedAt):x.publishedAt&&fmt(x.publishedAt)
+function story(x,name,lead=false){
+ const when=x.publishedAt&&(x.publishedAt.includes('T')?hm(x.publishedAt):fmt(x.publishedAt))
  if(!x.id)return box('story empty',row(el('strong','',name),x.reason))
- const summary=el('summary','',el('span','gold compact',name),box('headline',x.title),el('time','',when||duration(x.minutes||0)),ico('down'))
- const details=el('details','story',summary,box('stack prose',picture(x.image||x.video?.poster),p(x.summary),x.detail&&p(x.detail),h3('Почему тебе'),p(x.why),
-  x.eventDate&&small('Событие — '+x.eventDate.slice(0,10)+' · Публикация — '+x.publishedAt.slice(0,10)),refs(x),row(bookmark(x),videoButton(x),shareButton(x)),reacts(x)))
- details.id='entry-'+x.id;details.open=x.id===item||prefs.density==='full';return details
+ const summary=el('summary','',box('story-meta',el('span','gold',name),when&&small(' · '+when)),
+  box('headline',x.title),ico('down'),lead&&el('p','lead-summary',x.summary))
+ const dates=x.eventDate&&box('story-dates',
+  small('Опубликовано '+fmt(x.publishedAt.slice(0,10))),
+  small((x.category==='wroclaw'?'Начало изменений ':'Дата события ')+fmt(x.eventDate.slice(0,10))))
+ const details=el('details','story'+(lead?' lead-story':''),summary,box('stack prose',
+  picture(x.image||x.video?.poster),dates,p(x.summary),x.detail&&p(x.detail),p(x.why),
+  refs(x),row(bookmark(x),videoButton(x),shareButton(x)),reacts(x)))
+ details.id='entry-'+x.id
+ details.open=x.id===item||prefs.density==='full'
+ return details
 }
 function news(){
- const groups=['Рядом и в мире','Работа и технологии','Культура и игры']
- return [head('Новости'),data.demo&&small('Архивные публикации для демонстрации интерфейса.'),...groups.map((g,i)=>el('section',i?'rule stack':'stack',h2(g),
- box('',Object.keys(topics).slice([0,3,7][i],[3,7,11][i]).map(k=>story(data.items.find(x=>x.category===k),topics[k]))))),box('rule',link('Другие открытия →',relative('extras',active)))]
+ const groups=[
+  ['Рядом и в мире',['wroclaw','poland','world']],
+  ['Работа и технологии',['ai','3d','motion','stock_video']],
+  ['Культура и игры',['games','anime','cinema','series']]
+ ]
+ const available=data.items.filter(x=>x.id)
+ const lead=available[0]
+ const missing=data.items.filter(x=>!x.id)
+ const grouped=groups.map(([name,categories])=>{
+  const cards=available.filter(x=>x!==lead&&categories.includes(x.category))
+  return cards.length>0&&el('section','news-group stack',h2(name),box('',cards.map(x=>story(x,topics[x.category]))))
+ })
+ return [head('Новости'),data.demo&&el('p','muted','Архивные публикации демовыпуска.'),
+  lead&&story(lead,topics[lead.category],true),grouped,
+  missing.length>0&&el('details','disclosure rule',el('summary','',ico('down'),'Пропущенные рубрики'),
+   missing.map(x=>p(el('strong','',topics[x.category]),' · ',x.reason))),
+  box('rule',link('Другие открытия →',relative('extras',active)))]
 }
 function extras(){
  const labels={inspiration:'Вдохновение',challenge:'Задание',opportunity:'Возможность',science:'Наука',city:'Город',music:'Музыка',artist:'Автор',tool:'Инструмент',surprise:'Сюрприз'}
@@ -747,19 +1196,59 @@ function speech(l){
  }
  window.speechSynthesis?.addEventListener('voiceschanged',voices,{signal:controller.signal});voices();return host
 }
+function lessonPanel(l){
+ if(!l?.id)return el('p','',l?.reason||'Сегодня нет доступного урока.')
+ const title=el('h2','lesson-heading',l.title)
+ title.tabIndex=-1
+ const pane=el('section','lesson-card stack',kicker(l.language+' · '+l.level),title,p(l.story),
+  l.words.map(w=>p(el('strong','gold',w.term),' — '+w.translation,' ',small(w.pronunciation||''))),
+  speech(l),p(l.rule),box('answer',l.dialogue.map(t=>p(t))),
+  h3('Попробуй сам'),p(l.exercise),
+  el('details','disclosure',el('summary','','Показать ответ'),p(l.answer)),
+  row(completion(l),bookmark(l)),shareButton(l),refs(l),reacts(l))
+ pane.id='entry-'+l.id
+ return pane
+}
+function coursePanel(c){
+ if(!c)return p('Сегодня нет доступного курса.')
+ const title=el('h2','lesson-heading',c.title)
+ title.tabIndex=-1
+ const wave=c.id==='three-instanced-phase'
+ const figure=wave?el('figure','lesson-art',waveArt(),el('figcaption','muted','Пример формы волны при сдвиге фазы')):picture(c.image||c.video?.poster)
+ const description=el('details','disclosure',el('summary','',ico('down'),'Описание и источники'),
+  box('stack prose',p(c.language+' · '+c.level),p(c.summary),c.detail&&p(c.detail),p(c.why),refs(c)))
+ const steps=el('details','disclosure',el('summary','',ico('down'),wave?'Этапы, код и упражнение':'Упражнение'),
+  box('stack prose',p(c.exercise)))
+ if(wave)steps.lastChild.append(
+  el('pre','code-sample',el('code','','float height = sin(6.2831853 * time / 6.0 + phase);')),
+  small('Фрагмент вершинного шейдера. phase задаётся отдельно для каждой плитки.'))
+ const course=el('section','course-card stack',kicker('Бесплатный курс'),title,el('p','course-outcome',c.outcome),
+  row(external('Начать урок',c.url),small(duration(c.minutes)),videoButton(c)),figure,description,steps,
+  row(completion(c),bookmark(c)),shareButton(c),reacts(c))
+ course.id='entry-'+c.id
+ return course
+}
 function learn(){
  const c=data.course,l=data.lessons.find(x=>x.track===track)
- const course=c?el('section','stack',kicker('Бесплатный курс · '+duration(c.minutes)),h2(c.title),small(c.language+' · '+c.level),p(c.summary),p(c.outcome),p(c.exercise),row(external('Перейти к уроку',c.url),videoButton(c)),row(completion(c),bookmark(c)),shareButton(c),reacts(c)):p('Сегодня нет доступного курса.')
- if(c)course.id='entry-'+c.id
- const choices=tabs('Языки',tracks,track,t=>{track=t;saveSelection(data.lessons.find(y=>y.track===t)?.id);repaint('.tabs [aria-pressed=true]')})
+ const choose=selection=>{
+  learnPanel=selection
+  if(selection!=='course')track=selection
+  const material=selection==='course'?c:data.lessons.find(x=>x.track===track)
+  saveSelection(material?.id)
+  repaint('.'+(matchMedia('(max-width:680px)').matches?'learn-mobile-tabs':'learn-desktop-tabs')+' [aria-pressed=true]')
+  const visibleHeading=document.querySelector(selection==='course'?'.course-area h2':'.lesson-area h2')
+  if(visibleHeading&&visibleHeading.getBoundingClientRect().bottom>innerHeight)visibleHeading.scrollIntoView({block:'nearest'})
+ }
+ const mobile=tabs('Раздел учёбы',{course:'Курс',pl:'PL',en:'EN',discovery:'Новый язык'},learnPanel,choose,'tabs learn-mobile-tabs')
+ const desktop=tabs('Языки',tracks,track,choose,'tabs learn-desktop-tabs')
  const total=[c,...data.lessons].filter(x=>x?.id)
- const lesson=l.id?el('section','stack',kicker(l.language+' · '+l.level),h2(l.title),p(l.story),l.words.map(w=>p(el('strong','gold',w.term),' — '+w.translation,' ',small(w.pronunciation||''))),speech(l),p(l.rule),box('answer',l.dialogue.map(t=>p(t))),h3('Попробуй сам'),p(l.exercise),el('details','',el('summary','link','Показать ответ'),p(l.answer)),row(completion(l),bookmark(l)),shareButton(l),refs(l),reacts(l)):p(l.reason)
- if(l.id)lesson.id='entry-'+l.id
- return [head('Учёба',small('Пройдено '+total.filter(x=>local.progress[x.id]).length+' из '+total.length)),choices,box('columns',course,lesson)]
+ const panels=box('learn-grid',box('course-area',coursePanel(c)),box('lesson-area',desktop,lessonPanel(l)))
+ panels.dataset.panel=learnPanel
+ return [head('Учёба',small('Пройдено '+total.filter(x=>local.progress[x.id]).length+' из '+total.length)),mobile,panels]
 }
 // Bookmarks and monthly history
 function collectionView(){
- const toolbar=tabs('Коллекция',{save:'Закладки',seen:'Просмотрено',history:'По месяцам',request:'Пожелания'},collection,c=>{collection=c;repaint('.tabs [aria-pressed=true]')})
+ const toolbar=tabs('Коллекция',{save:'Закладки',seen:'Просмотрено',history:'По месяцам',request:'Пожелания'},collection,c=>{collection=c;history.replaceState({},'',c==='history'?'#archive':'#saved');repaint('.tabs [aria-pressed=true]')})
  const out=stack()
  if(collection==='history'){
   const picker=field('Месяц','month',month)
@@ -1141,13 +1630,13 @@ function wroclaw(T,area,weather){
  return {draw,canvas,destroy}
 }
 
-let world,sceneObserver,visible=false,raf=0,frame=0,loadingCity=false,paused=false,cityRun=0
+let manualCity=false,world,sceneObserver,visible=false,raf=0,frame=0,loadingCity=false,paused=false,cityRun=0
 const reduced=matchMedia('(prefers-reduced-motion: reduce)'),weak=navigator.hardwareConcurrency<=4||navigator.deviceMemory<=2
 function sceneAllowed(){return prefs.motion!=='off'&&!prefs.lite&&!reduced.matches&&!weak&&(prefs.motion==='on'||!navigator.connection?.saveData&&!['2g','slow-2g'].includes(navigator.connection?.effectiveType))}
 function sceneFrame(ts){
  if(!world)return
  if(ts-frame>=1000/(weak?17:28)-1){
-  try{world.draw(frame?Math.min(.1,(ts-frame)/1000):0)}catch{return dropScene(true)}
+  try{world.draw(frame?Math.min(.1,(ts-frame)/1000):0)}catch{return dropScene(true,manualCity)}
   frame=ts
  }
  raf=requestAnimationFrame(sceneFrame)
@@ -1163,22 +1652,27 @@ function sceneButton(){
  label(b,playing?'Пауза':'Запустить панораму');b.replaceChildren(ico(playing?'pause':'play'))
  b.onclick=()=>{if(world){paused=!paused;sceneButton();syncScene()}else startScene(true)}
 }
-function dropScene(failed=false){
+function dropScene(failed=false,showNotice=false){
  cityRun++;loadingCity=false;cancelAnimationFrame(raf);raf=0
  if(world){world.canvas.onwebglcontextlost=null;world.destroy();world=null}
  paused=false;sceneButton()
- if(failed){paused=true;label($('#play-city'),'3D недоступно · повторить');toast('3D недоступно. Оставили панораму города.')}
+ if(failed){
+  paused=true
+  const control=$('#play-city')
+  if(control)label(control,'3D недоступно · повторить')
+  if(showNotice)toast('3D недоступно. Показан снимок города.')
+ }
 }
 async function startScene(manual=false){
  if(!visible||world||loadingCity||document.hidden||!manual&&(!sceneAllowed()||paused))return
- const id=++cityRun;loadingCity=true
+ const id=++cityRun;loadingCity=true;manualCity=manual
  try{
   const area=$('#city'),T=await scenes.v1()
   if(id!==cityRun||!visible||!area?.isConnected||document.hidden)return
   world=wroclaw(T,area,data.weather);paused=false
-  world.canvas.onwebglcontextlost=e=>{e.preventDefault();dropScene(true)}
+  world.canvas.onwebglcontextlost=e=>{e.preventDefault();dropScene(true,manualCity)}
   sceneButton();syncScene()
- }catch{if(id===cityRun)dropScene(true)}
+ }catch{if(id===cityRun)dropScene(true,manualCity)}
  finally{if(id===cityRun)loadingCity=false}
 }
 function observeCity(){
@@ -1209,6 +1703,10 @@ function header(){
  const brand=link([ico('sun'),'Мой день'],'#today','brand')
  const nav=el('nav'),tools=box('tools')
  nav.setAttribute('aria-label','Разделы')
+ if(publicSections.includes(section)){
+  const share=active?shareButton(null,true):ib('share','Поделиться выпуском',()=>{})
+  share.disabled=!active;tools.append(share)
+ }
  for(const [k,v] of Object.entries(titles)){
   if(k==='extras')continue
   const side=['saved','settings'].includes(k)
@@ -1221,20 +1719,24 @@ function header(){
 function repaint(focus){
  window.speechSynthesis?.cancel()
  if(section==='learn'){controller.abort();controller=new AbortController()}
- main.replaceChildren(...views[section]())
- const tab=main.querySelector('.tabs [aria-pressed=true]')
- if(tab)tab.parentElement.scrollLeft=Math.max(0,tab.offsetLeft-tab.parentElement.offsetWidth/2)
+ const children=views[section]().flat(Infinity)
+ main.replaceChildren(...children.filter(child=>child instanceof Node||typeof child==='string'||typeof child==='number'))
+ for(const tab of main.querySelectorAll('.tabs [aria-pressed=true]')){
+  tab.parentElement.scrollLeft=Math.max(0,tab.offsetLeft-tab.parentElement.offsetWidth/2)
+ }
  const n=focus&&main.querySelector(focus)
  if(n){n.focus({preventScroll:true});if(n.closest('.tabs'))n.scrollIntoView({block:'nearest',inline:'nearest'})}
 }
 function notice(){
  const n=$('#fresh');n.replaceChildren()
  if(!active||!publicSections.includes(section))return
- const stamp=box('stamp',active.demo&&el('strong','','Демовыпуск · '),fmt(active.date,{day:'numeric',month:'long',year:'numeric'}))
- if(offline)stamp.append(' · Показана сохранённая копия')
- if(active.state==='partial')stamp.append(' · Неполный выпуск')
- const back=location.hash.startsWith('#/issue/')||offline||!same(active,latest)
- n.append(between(stamp,row(back&&button('К свежему выпуску',newest,'link'),shareButton())))
+ const explicit=location.hash.startsWith('#/issue/')
+ const stamp=box('stamp',active.demo&&el('strong','','Демовыпуск'))
+ if(section!=='today')stamp.append(active.demo?' · ':'',fmt(active.date,{day:'numeric',month:'long',year:'numeric'}))
+ if(offline)stamp.append(stamp.hasChildNodes()?' · ':'','Показана сохранённая копия')
+ if(active.state==='partial')stamp.append(stamp.hasChildNodes()?' · ':'','Неполный выпуск')
+ const back=explicit||offline||!same(active,latest)
+ if(back||stamp.hasChildNodes())n.append(between(stamp,back&&button('К свежему выпуску',newest,'link')))
 }
 function fail(err){
  const text=err instanceof TypeError?'Не удалось получить данные. Проверь подключение.':err.message
@@ -1258,11 +1760,17 @@ async function navigate(back=false,force=false){
  const signal=controller.signal
  const parsed=route(),[target,d,r,id]=parsed||['today']
  section=Object.hasOwn(views,target)?target:(+hm(Date.now()).slice(0,2)>=18?'evening':'today')
- if(!parsed){active=null;header();notice();fail(Error('Некорректная ссылка. Проверь дату, редакцию и раздел.'));return}
+ if(!parsed){active=null;main.removeAttribute('aria-busy');header();notice();fail(Error('Некорректная ссылка. Проверь дату, редакцию и раздел.'));return}
+ main.replaceChildren()
  active=null;item=safeId(id)?id:'';offline=false;header();notice()
- const spinner=setTimeout(()=>{if(seq===run)main.replaceChildren(p('Открываем выпуск…'))},220)
+ main.setAttribute('aria-busy','true')
+ const spinner=setTimeout(()=>{
+  if(seq===run)main.replaceChildren(el('p','loading','Открываем выпуск…'))
+ },120)
  try{
-  if(['settings','saved'].includes(section)){month||=(latest?.date||local.snapshot?.pointer.date||localDay()).slice(0,7);repaint()}
+  if(['settings','saved'].includes(section)){month||=(latest?.date||local.snapshot?.pointer.date||localDay()).slice(0,7)
+   if(location.hash==='#archive')collection='history'
+   repaint()}
   else{
    let ptr
    if((d||r)&&!force){
@@ -1298,8 +1806,15 @@ async function navigate(back=false,force=false){
     calDate=preferredDay||localDay();preferredDay=null;calMode='day'
 
    }
-   if(section==='evening'){const choice=data.items.find(x=>x.id===item);category=choice?.category||'film';if(choice&&(!choice.minutes||choice.minutes>+filter))filter='all'}
-   if(section==='learn')track=data.lessons.find(x=>x.id===item)?.track||'pl'
+   if(section==='evening'){
+    const choice=data.items.find(x=>x.id===item)
+    category=choice?.category||(data.items.some(x=>x.id&&x.category==='film')?'film':data.items.find(x=>x.id)?.category||'film')
+   }
+   if(section==='learn'){
+    const lesson=data.lessons.find(x=>x.id===item)
+    track=lesson?.track||'pl'
+    learnPanel=lesson?track:'course'
+   }
    header();notice();repaint()
    if(!offline&&same(active,latest)&&section==='today')storeBrief(data)
    if(data.status==='unavailable')main.prepend(p('Нет данных для этого раздела.'))
@@ -1311,20 +1826,21 @@ async function navigate(back=false,force=false){
   else scrollTo(0,0)
   if(back)main.focus({preventScroll:true})
  }catch(err){if(seq===run&&err.name!=='AbortError')fail(err)}
- finally{clearTimeout(spinner)}
+ finally{clearTimeout(spinner);if(seq===run)main.removeAttribute('aria-busy')}
 }
 async function checkUpdate(){
  if(document.hidden||location.protocol==='file:'||!active)return
- const d=localDay()
+ const checkedRun=run,d=localDay()
  if(d===oldDay&&Date.now()-lastCheck<60000)return
  const changed=d!==oldDay;lastCheck=Date.now();oldDay=d
  try{
   const next=await get('data/latest.json')
+  if(checkedRun!==run||!active)return
   if(changed||!same(next,latest||active)||offline){
    notice()
    $('#fresh').append(row(changed?'Наступил новый день.':'Есть обновление выпуска.',button('Открыть обновление',newest,'link')))
   }
- }catch{toast('Не удалось проверить обновления. Открыт выпуск от '+active?.date)}
+ }catch{if(checkedRun===run&&active)toast('Не удалось проверить обновления. Открыт выпуск от '+active.date)}
 }
 document.addEventListener('visibilitychange',()=>{syncScene();if(!document.hidden){if(visible)startScene();checkUpdate()}})
 addEventListener('pagehide',unmount);addEventListener('pageshow',e=>{if(e.persisted)navigate(true)})

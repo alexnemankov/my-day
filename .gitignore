@@ -1,0 +1,13 @@
+node_modules/
+personal*.json
+feedback*.json
+backup*.json
+*.log
+.env*
+*.mp4
+*.mov
+*.blend
+*.psd
+*.exr
+.DS_Store
+Thumbs.db

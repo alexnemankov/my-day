@@ -1,0 +1,620 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Мой день • today v1",
+  "type": "object",
+  "properties": {
+    "v": {
+      "const": 1
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 5000,
+      "pattern": "^([01][0-9]|2[0-3])[0-5][0-9]-[a-f0-9]{8}$"
+    },
+    "demo": {
+      "type": "boolean"
+    },
+    "sources": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 5000,
+        "pattern": "^(?!(?:__proto__|prototype|constructor)$)[a-zA-Z0-9_-]{1,120}$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          },
+          "publisher": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000,
+            "pattern": "^https://[^\\s]+$",
+            "format": "uri"
+          },
+          "publishedAt": {
+            "anyOf": [
+              {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  {
+                    "type": "string",
+                    "format": "date-time",
+                    "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?\\+0[12]:00$"
+                  }
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "checkedAt": {
+            "type": "string",
+            "format": "date-time",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?\\+0[12]:00$"
+          },
+          "kind": {
+            "enum": [
+              "primary",
+              "review",
+              "report",
+              "weather"
+            ]
+          }
+        },
+        "required": [
+          "title",
+          "publisher",
+          "url",
+          "checkedAt",
+          "kind"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "status": {
+      "enum": [
+        "ok",
+        "unavailable",
+        "stale"
+      ]
+    },
+    "greeting": {
+      "enum": [
+        "Добрый день",
+        "Доброе утро",
+        "Добрый вечер",
+        "Привет",
+        "Здравствуйте"
+      ]
+    },
+    "brief": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 5000
+    },
+    "focus": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 5000
+    },
+    "weather": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "ok",
+            "unavailable",
+            "stale"
+          ]
+        },
+        "city": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 5000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "asOf": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time",
+              "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?\\+0[12]:00$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "enum": [
+                "clear",
+                "cloudy",
+                "fog",
+                "rain",
+                "snow",
+                "storm",
+                "unknown"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "tempC": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "feelsC": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sunrise": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time",
+              "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?\\+0[12]:00$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sunset": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time",
+              "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?\\+0[12]:00$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "hours": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "at": {
+                "type": "string",
+                "format": "date-time",
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?\\+0[12]:00$"
+              },
+              "tempC": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "condition": {
+                "enum": [
+                  "clear",
+                  "cloudy",
+                  "fog",
+                  "rain",
+                  "snow",
+                  "storm",
+                  "unknown"
+                ]
+              },
+              "precipPct": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "windKmh": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "at",
+              "tempC",
+              "condition",
+              "precipPct",
+              "windKmh"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0,
+          "maxItems": 96
+        },
+        "tips": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          },
+          "minItems": 0,
+          "maxItems": 1000
+        },
+        "refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000,
+            "pattern": "^(?!(?:__proto__|prototype|constructor)$)[a-zA-Z0-9_-]{1,120}$"
+          },
+          "minItems": 0,
+          "maxItems": 1000
+        },
+        "airQuality": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": "number"
+                },
+                "unit": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 5000
+                },
+                "refs": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 5000,
+                    "pattern": "^(?!(?:__proto__|prototype|constructor)$)[a-zA-Z0-9_-]{1,120}$"
+                  },
+                  "minItems": 0,
+                  "maxItems": 1000
+                }
+              },
+              "required": [
+                "value",
+                "unit",
+                "refs"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "goldenHour": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "string",
+                  "format": "date-time",
+                  "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?\\+0[12]:00$"
+                },
+                "end": {
+                  "type": "string",
+                  "format": "date-time",
+                  "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?\\+0[12]:00$"
+                },
+                "refs": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 5000,
+                    "pattern": "^(?!(?:__proto__|prototype|constructor)$)[a-zA-Z0-9_-]{1,120}$"
+                  },
+                  "minItems": 0,
+                  "maxItems": 1000
+                }
+              },
+              "required": [
+                "start",
+                "end",
+                "refs"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "blueHour": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "string",
+                  "format": "date-time",
+                  "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?\\+0[12]:00$"
+                },
+                "end": {
+                  "type": "string",
+                  "format": "date-time",
+                  "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?\\+0[12]:00$"
+                },
+                "refs": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 5000,
+                    "pattern": "^(?!(?:__proto__|prototype|constructor)$)[a-zA-Z0-9_-]{1,120}$"
+                  },
+                  "minItems": 0,
+                  "maxItems": 1000
+                }
+              },
+              "required": [
+                "start",
+                "end",
+                "refs"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "status",
+        "city",
+        "asOf",
+        "condition",
+        "tempC",
+        "feelsC",
+        "sunrise",
+        "sunset",
+        "hours",
+        "tips",
+        "refs"
+      ],
+      "additionalProperties": false
+    },
+    "calendar": {
+      "const": {
+        "status": "unavailable",
+        "items": []
+      }
+    },
+    "plans": {
+      "const": {
+        "status": "unavailable",
+        "items": []
+      }
+    },
+    "advice": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000,
+            "pattern": "^(?!(?:__proto__|prototype|constructor)$)[a-zA-Z0-9_-]{1,120}$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          },
+          "why": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          },
+          "minutes": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100000
+          },
+          "start": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time",
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?\\+0[12]:00$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "kind": {
+            "enum": [
+              "focus",
+              "quick",
+              "growth"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "why",
+          "minutes",
+          "kind"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "maxItems": 1000
+    },
+    "quote": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 5000
+            },
+            "original": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 5000
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "author": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 5000
+            },
+            "work": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 5000
+            },
+            "context": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 5000
+            },
+            "refs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 5000,
+                "pattern": "^(?!(?:__proto__|prototype|constructor)$)[a-zA-Z0-9_-]{1,120}$"
+              },
+              "minItems": 0,
+              "maxItems": 1000
+            }
+          },
+          "required": [
+            "text",
+            "author",
+            "work",
+            "context",
+            "refs"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "highlights": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "section": {
+            "enum": [
+              "news",
+              "learn",
+              "evening",
+              "extras"
+            ]
+          },
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000,
+            "pattern": "^(?!(?:__proto__|prototype|constructor)$)[a-zA-Z0-9_-]{1,120}$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          }
+        },
+        "required": [
+          "section",
+          "id",
+          "title"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "maxItems": 3
+    }
+  },
+  "required": [
+    "v",
+    "date",
+    "revision",
+    "sources",
+    "greeting",
+    "brief",
+    "focus",
+    "weather",
+    "calendar",
+    "plans",
+    "advice",
+    "quote",
+    "highlights"
+  ],
+  "additionalProperties": false
+}

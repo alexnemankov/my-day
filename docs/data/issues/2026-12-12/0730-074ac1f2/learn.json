@@ -1,0 +1,102 @@
+{
+  "v": 1,
+  "date": "2026-12-12",
+  "revision": "0730-074ac1f2",
+  "sources": {
+    "studio": {
+      "title": "First Steps",
+      "publisher": "Blender Studio",
+      "url": "https://studio.blender.org/training/blender-fundamentals-45-lts/chapter/blender_4-5_lts_first-steps/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T07:30:00+01:00"
+    }
+  },
+  "course": {
+    "id": "blender-start",
+    "category": "course",
+    "title": "Как двигаться в сцене Blender",
+    "summary": "Открой урок Viewport Navigation из главы First Steps. Попробуй вращение, сдвиг и приближение на одной сцене.",
+    "why": "Быстрее находить ракурс для превью.",
+    "minutes": 10,
+    "language": "Английский",
+    "level": "Начальный",
+    "url": "https://studio.blender.org/training/blender-fundamentals-45-lts/chapter/blender_4-5_lts_first-steps/",
+    "outcome": "Уверенно управлять видом без изменения положения камеры.",
+    "exercise": "Обойди куб, приблизь ребро и вернись к общему плану.",
+    "refs": [
+      "studio"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "pl-01",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A1",
+      "title": "На трамвайной остановке",
+      "story": "Ты едешь на Рыночную площадь. Как уточнить маршрут?",
+      "words": [
+        {
+          "term": "przystanek",
+          "translation": "остановка",
+          "pronunciation": "пшыста́нэк"
+        }
+      ],
+      "rule": "Czy в начале фразы превращает утверждение в вопрос.",
+      "dialogue": [
+        "Czy ten tramwaj jedzie na Rynek?",
+        "Tak, następny przystanek."
+      ],
+      "exercise": "Спроси, идёт ли этот трамвай в центр.",
+      "answer": "Czy ten tramwaj jedzie do centrum?",
+      "refs": []
+    },
+    {
+      "id": "en-01",
+      "track": "en",
+      "language": "Английский",
+      "level": "A1",
+      "title": "Свет в кадре",
+      "story": "Коллега показывает тебе первый рендер.",
+      "words": [
+        {
+          "term": "rim light",
+          "translation": "контровой свет",
+          "pronunciation": "/rɪm laɪt/"
+        }
+      ],
+      "rule": "Сould you…? — вежливая просьба.",
+      "dialogue": [
+        "Could you soften the rim light?",
+        "Sure. How about this?"
+      ],
+      "exercise": "Попроси сделать свет теплее.",
+      "answer": "Could you make the light warmer?",
+      "refs": []
+    },
+    {
+      "id": "discovery-01",
+      "track": "discovery",
+      "language": "Итальянский",
+      "level": "A1",
+      "title": "За столиком у окна",
+      "story": "Найди в кафе место для зарисовки.",
+      "words": [
+        {
+          "term": "finestra",
+          "translation": "окно",
+          "pronunciation": "фине́стра"
+        }
+      ],
+      "rule": "Vorrei означает «я хотел бы».",
+      "dialogue": [
+        "Vorrei un tavolo vicino alla finestra.",
+        "Certo!"
+      ],
+      "exercise": "Попроси столик на двоих.",
+      "answer": "Vorrei un tavolo per due.",
+      "refs": []
+    }
+  ],
+  "demo": true
+}

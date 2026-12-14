@@ -1,0 +1,509 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Мой день • news v1",
+  "type": "object",
+  "properties": {
+    "v": {
+      "const": 1
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 5000,
+      "pattern": "^([01][0-9]|2[0-3])[0-5][0-9]-[a-f0-9]{8}$"
+    },
+    "demo": {
+      "type": "boolean"
+    },
+    "sources": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 5000,
+        "pattern": "^(?!(?:__proto__|prototype|constructor)$)[a-zA-Z0-9_-]{1,120}$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          },
+          "publisher": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000,
+            "pattern": "^https://[^\\s]+$",
+            "format": "uri"
+          },
+          "publishedAt": {
+            "anyOf": [
+              {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  {
+                    "type": "string",
+                    "format": "date-time",
+                    "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?\\+0[12]:00$"
+                  }
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "checkedAt": {
+            "type": "string",
+            "format": "date-time",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?\\+0[12]:00$"
+          },
+          "kind": {
+            "enum": [
+              "primary",
+              "review",
+              "report",
+              "weather"
+            ]
+          }
+        },
+        "required": [
+          "title",
+          "publisher",
+          "url",
+          "checkedAt",
+          "kind"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "status": {
+      "enum": [
+        "ok",
+        "unavailable",
+        "stale"
+      ]
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 5000,
+                "pattern": "^(?!(?:__proto__|prototype|constructor)$)[a-zA-Z0-9_-]{1,120}$"
+              },
+              "category": {
+                "enum": [
+                  "wroclaw",
+                  "poland",
+                  "world",
+                  "ai",
+                  "3d",
+                  "motion",
+                  "stock_video",
+                  "games",
+                  "anime",
+                  "cinema",
+                  "series"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 5000
+              },
+              "summary": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 5000
+              },
+              "why": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 5000
+              },
+              "refs": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 5000,
+                  "pattern": "^(?!(?:__proto__|prototype|constructor)$)[a-zA-Z0-9_-]{1,120}$"
+                },
+                "minItems": 0,
+                "maxItems": 1000
+              },
+              "image": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "alt": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 5000
+                      },
+                      "width": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 30000
+                      },
+                      "height": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 30000
+                      },
+                      "variants": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "src": {
+                              "type": "string",
+                              "minLength": 1,
+                              "maxLength": 5000,
+                              "pattern": "^assets/media/[a-f0-9]{64}/[a-zA-Z0-9_-]+\\.(webp|avif)$"
+                            },
+                            "width": {
+                              "type": "integer",
+                              "minimum": 1,
+                              "maximum": 8192
+                            },
+                            "type": {
+                              "enum": [
+                                "image/webp",
+                                "image/avif"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "src",
+                            "width",
+                            "type"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "minItems": 1,
+                        "maxItems": 24
+                      },
+                      "credit": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 5000
+                      },
+                      "sourceUrl": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 5000,
+                            "pattern": "^https://[^\\s]+$",
+                            "format": "uri"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      }
+                    },
+                    "required": [
+                      "alt",
+                      "width",
+                      "height",
+                      "variants"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "video": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "provider": {
+                        "enum": [
+                          "youtube",
+                          "vimeo",
+                          "link",
+                          "local"
+                        ]
+                      },
+                      "url": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 5000,
+                            "pattern": "^https://[^\\s]+$",
+                            "format": "uri"
+                          },
+                          {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 5000,
+                            "pattern": "^assets/media/[a-f0-9]{64}/[a-zA-Z0-9_-]+\\.(mp4)$"
+                          }
+                        ]
+                      },
+                      "id": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 5000,
+                            "pattern": "^(?!(?:__proto__|prototype|constructor)$)[a-zA-Z0-9_-]{1,120}$"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "poster": {
+                        "anyOf": [
+                          {
+                            "type": "object",
+                            "properties": {
+                              "alt": {
+                                "type": "string",
+                                "minLength": 1,
+                                "maxLength": 5000
+                              },
+                              "width": {
+                                "type": "integer",
+                                "minimum": 1,
+                                "maximum": 30000
+                              },
+                              "height": {
+                                "type": "integer",
+                                "minimum": 1,
+                                "maximum": 30000
+                              },
+                              "variants": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "properties": {
+                                    "src": {
+                                      "type": "string",
+                                      "minLength": 1,
+                                      "maxLength": 5000,
+                                      "pattern": "^assets/media/[a-f0-9]{64}/[a-zA-Z0-9_-]+\\.(webp|avif)$"
+                                    },
+                                    "width": {
+                                      "type": "integer",
+                                      "minimum": 1,
+                                      "maximum": 8192
+                                    },
+                                    "type": {
+                                      "enum": [
+                                        "image/webp",
+                                        "image/avif"
+                                      ]
+                                    }
+                                  },
+                                  "required": [
+                                    "src",
+                                    "width",
+                                    "type"
+                                  ],
+                                  "additionalProperties": false
+                                },
+                                "minItems": 1,
+                                "maxItems": 24
+                              },
+                              "credit": {
+                                "type": "string",
+                                "minLength": 1,
+                                "maxLength": 5000
+                              },
+                              "sourceUrl": {
+                                "anyOf": [
+                                  {
+                                    "type": "string",
+                                    "minLength": 1,
+                                    "maxLength": 5000,
+                                    "pattern": "^https://[^\\s]+$",
+                                    "format": "uri"
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ]
+                              }
+                            },
+                            "required": [
+                              "alt",
+                              "width",
+                              "height",
+                              "variants"
+                            ],
+                            "additionalProperties": false
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "captions": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 5000,
+                            "pattern": "^assets/media/[a-f0-9]{64}/[a-zA-Z0-9_-]+\\.(vtt)$"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      }
+                    },
+                    "required": [
+                      "provider",
+                      "url"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "minutes": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 100000
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "detail": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 5000
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "eventDate": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  {
+                    "type": "string",
+                    "format": "date-time",
+                    "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?\\+0[12]:00$"
+                  }
+                ]
+              },
+              "publishedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  {
+                    "type": "string",
+                    "format": "date-time",
+                    "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?\\+0[12]:00$"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "category",
+              "title",
+              "summary",
+              "why",
+              "refs",
+              "eventDate",
+              "publishedAt"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "category": {
+                "enum": [
+                  "wroclaw",
+                  "poland",
+                  "world",
+                  "ai",
+                  "3d",
+                  "motion",
+                  "stock_video",
+                  "games",
+                  "anime",
+                  "cinema",
+                  "series"
+                ]
+              },
+              "status": {
+                "enum": [
+                  "unavailable",
+                  "no_update"
+                ]
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 5000
+              }
+            },
+            "required": [
+              "category",
+              "status",
+              "reason"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "minItems": 11,
+      "maxItems": 11
+    }
+  },
+  "required": [
+    "v",
+    "date",
+    "revision",
+    "sources",
+    "items"
+  ],
+  "additionalProperties": false
+}

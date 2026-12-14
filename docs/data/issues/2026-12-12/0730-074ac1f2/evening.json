@@ -1,0 +1,257 @@
+{
+  "v": 1,
+  "date": "2026-12-12",
+  "revision": "0730-074ac1f2",
+  "sources": {
+    "ebert": {
+      "title": "Брайан Таллерико о «Прибытии»",
+      "publisher": "RogerEbert.com",
+      "url": "https://www.rogerebert.com/reviews/arrival-2016",
+      "kind": "review",
+      "checkedAt": "2026-12-14T07:30:00+01:00"
+    },
+    "guardian": {
+      "title": "Рецензия на «Прибытие»",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/film/2016/nov/13/arrival-review-poetic-vision-contact-aliens",
+      "kind": "review",
+      "publishedAt": "2016-11-13",
+      "checkedAt": "2026-12-14T07:30:00+01:00"
+    },
+    "spring": {
+      "title": "Spring",
+      "publisher": "Blender Studio",
+      "url": "https://studio.blender.org/projects/spring/pages/about/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T07:30:00+01:00"
+    },
+    "totoro": {
+      "title": "My Neighbor Totoro",
+      "publisher": "GKIDS",
+      "url": "https://gkids.com/films/my-neighbor-totoro/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T07:30:00+01:00"
+    },
+    "qatsi": {
+      "title": "Koyaanisqatsi",
+      "publisher": "Criterion",
+      "url": "https://www.criterion.com/films/28034-koyaanisqatsi",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T07:30:00+01:00"
+    },
+    "time": {
+      "title": "The Time Machine",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/35",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T07:30:00+01:00"
+    },
+    "comic": {
+      "title": "The Arrival",
+      "publisher": "Scholastic",
+      "url": "https://www.scholastic.com/graphix/ScholasticGraphicNovelTeachersGuide.pdf#page=10",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T07:30:00+01:00"
+    },
+    "yotsuba": {
+      "title": "Yotsuba&!, Vol. 1",
+      "publisher": "Yen Press",
+      "url": "https://yenpress.com/titles/9780316217941-yotsuba-vol-1",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T07:30:00+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "arrival-2016",
+      "category": "film",
+      "title": "Прибытие",
+      "originalTitle": "Arrival",
+      "year": 2016,
+      "creators": [
+        "Дени Вильнёв"
+      ],
+      "genres": [
+        "Фантастика"
+      ],
+      "minutes": 116,
+      "summary": "Лингвист пытается понять язык тех, кто прилетел на Землю.",
+      "why": "Понаблюдай за движением людей на фоне неподвижного корабля.",
+      "refs": [
+        "guardian",
+        "ebert"
+      ],
+      "critics": {
+        "summary": "Отмечают сдержанную игру Эми Адамс. В середине фильма темп кажется затянутым.",
+        "refs": [
+          "ebert",
+          "guardian"
+        ]
+      },
+      "watchFor": "При первом появлении корабля следи за кромкой тумана. Как меняется ощущение расстояния, когда в кадр входят люди?",
+      "image": {
+        "alt": "Человек на лугу перед огромным кораблём в тумане",
+        "width": 2172,
+        "height": 724,
+        "credit": "Иллюстрация к демовыпуску создана с помощью ИИ.",
+        "variants": [
+          {
+            "src": "assets/media/b2c33aef3ce2b01a83b7a044a7684b178965ac28f5dc48191344ee39727ea920/360.webp",
+            "width": 360,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/b2c33aef3ce2b01a83b7a044a7684b178965ac28f5dc48191344ee39727ea920/720.webp",
+            "width": 720,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/b2c33aef3ce2b01a83b7a044a7684b178965ac28f5dc48191344ee39727ea920/1280.webp",
+            "width": 1280,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/b2c33aef3ce2b01a83b7a044a7684b178965ac28f5dc48191344ee39727ea920/1920.webp",
+            "width": 1920,
+            "type": "image/webp"
+          }
+        ]
+      }
+    },
+    {
+      "id": "spring",
+      "category": "animation",
+      "title": "Весна",
+      "originalTitle": "Spring",
+      "year": 2019,
+      "creators": [
+        "Энди Горальчик"
+      ],
+      "genres": [
+        "Фэнтези"
+      ],
+      "minutes": 8,
+      "summary": "Пастушка с собакой пробуждает горную долину от зимнего сна.",
+      "why": "Посмотри, как художники Blender передают масштаб через движение травы.",
+      "refs": [
+        "spring"
+      ],
+      "critics": null,
+      "watchFor": "Сравни движение камеры до и после пробуждения долины.",
+      "video": {
+        "provider": "youtube",
+        "url": "https://www.youtube.com/watch?v=WhWc3b3KhnY",
+        "id": "WhWc3b3KhnY"
+      },
+      "formatInfo": "Короткометражный фильм"
+    },
+    {
+      "id": "totoro",
+      "category": "anime",
+      "title": "Мой сосед Тоторо",
+      "originalTitle": "となりのトトロ",
+      "year": 1988,
+      "creators": [
+        "Хаяо Миядзаки"
+      ],
+      "genres": [
+        "Сказка"
+      ],
+      "minutes": 86,
+      "summary": "Две сестры переезжают за город и знакомятся с духом леса.",
+      "why": "Хороший повод понаблюдать за анимацией дождя.",
+      "refs": [
+        "totoro"
+      ],
+      "critics": null,
+      "watchFor": "Как пауза перед движением подчёркивает вес персонажа?"
+    },
+    {
+      "id": "qatsi",
+      "category": "documentary",
+      "title": "Койяанискаци",
+      "originalTitle": "Koyaanisqatsi",
+      "year": 1983,
+      "creators": [
+        "Годфри Реджио"
+      ],
+      "genres": [
+        "Документальное кино"
+      ],
+      "minutes": 86,
+      "summary": "Облака сменяются потоками машин. Пейзажи и города складываются в фильм без слов.",
+      "why": "Можно изучать монтаж по музыкальным фразам.",
+      "refs": [
+        "qatsi"
+      ],
+      "critics": null,
+      "watchFor": "Проследи за движением в двух соседних планах."
+    },
+    {
+      "id": "time",
+      "category": "book",
+      "title": "Машина времени",
+      "originalTitle": "The Time Machine",
+      "year": 1895,
+      "creators": [
+        "Герберт Уэллс"
+      ],
+      "genres": [
+        "Фантастика"
+      ],
+      "minutes": 100,
+      "summary": "Изобретатель отправляется в далёкое будущее и встречает два новых вида людей.",
+      "why": "Собери палитру будущего по описаниям садов.",
+      "refs": [
+        "time"
+      ],
+      "critics": null,
+      "watchFor": "Как меняется образ сада с наступлением темноты?",
+      "formatInfo": "Оценка времени чтения"
+    },
+    {
+      "id": "comic",
+      "category": "comic",
+      "title": "Прибытие",
+      "originalTitle": "The Arrival",
+      "year": 2006,
+      "creators": [
+        "Шон Тан"
+      ],
+      "genres": [
+        "Графический роман"
+      ],
+      "minutes": 45,
+      "summary": "Путешественник учится понимать чужой город без знакомых слов.",
+      "why": "Здесь можно подсмотреть, как одним силуэтом передать растерянность.",
+      "refs": [
+        "comic"
+      ],
+      "critics": null,
+      "watchFor": "Сравни, сколько места на страницах занимает человек и сколько город."
+    },
+    {
+      "id": "yotsuba",
+      "category": "manga",
+      "title": "Ёцуба и я!",
+      "originalTitle": "Yotsuba&!",
+      "year": 2011,
+      "creators": [
+        "Киёхико Адзума"
+      ],
+      "genres": [
+        "Повседневность"
+      ],
+      "minutes": 50,
+      "summary": "Переезд в новый дом превращает знакомство с соседями в приключение.",
+      "why": "Урок комедийного ритма в нескольких рисунках.",
+      "refs": [
+        "yotsuba"
+      ],
+      "critics": null,
+      "watchFor": "Заметь, где автор ставит паузу перед шуткой.",
+      "formatInfo": "Том 1 · английское цифровое издание"
+    }
+  ],
+  "demo": true
+}

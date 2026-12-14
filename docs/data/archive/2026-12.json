@@ -1,0 +1,15 @@
+{
+  "v": 1,
+  "issues": [
+    {
+      "v": 1,
+      "date": "2026-12-12",
+      "revision": "0730-074ac1f2",
+      "demo": true,
+      "tz": "Europe/Warsaw",
+      "generatedAt": "2026-12-12T07:30:00+01:00",
+      "state": "ready",
+      "missing": []
+    }
+  ]
+}

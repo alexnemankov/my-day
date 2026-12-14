@@ -1,0 +1,137 @@
+{
+  "v": 1,
+  "date": "2026-12-12",
+  "revision": "0730-074ac1f2",
+  "demo": true,
+  "sources": {},
+  "greeting": "Добрый день",
+  "brief": "В этом номере — как увидеть движение в статичном кадре.",
+  "focus": "Изучаем движение",
+  "weather": {
+    "status": "ok",
+    "city": "Вроцлав",
+    "asOf": "2026-12-12T07:30:00+01:00",
+    "tempC": 0,
+    "feelsC": -2,
+    "condition": "snow",
+    "sunrise": "2026-12-12T07:48:00+01:00",
+    "sunset": "2026-12-12T15:45:00+01:00",
+    "hours": [
+      {
+        "at": "2026-12-12T08:00:00+01:00",
+        "tempC": 0,
+        "condition": "snow",
+        "precipPct": 50,
+        "windKmh": 6
+      },
+      {
+        "at": "2026-12-12T09:00:00+01:00",
+        "tempC": 0,
+        "condition": "snow",
+        "precipPct": 50,
+        "windKmh": 7
+      },
+      {
+        "at": "2026-12-12T10:00:00+01:00",
+        "tempC": 1,
+        "condition": "snow",
+        "precipPct": 50,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-12T11:00:00+01:00",
+        "tempC": 1,
+        "condition": "snow",
+        "precipPct": 50,
+        "windKmh": 9
+      },
+      {
+        "at": "2026-12-12T12:00:00+01:00",
+        "tempC": 2,
+        "condition": "snow",
+        "precipPct": 50,
+        "windKmh": 10
+      },
+      {
+        "at": "2026-12-12T13:00:00+01:00",
+        "tempC": 2,
+        "condition": "cloudy",
+        "precipPct": 50,
+        "windKmh": 6
+      },
+      {
+        "at": "2026-12-12T14:00:00+01:00",
+        "tempC": 2,
+        "condition": "cloudy",
+        "precipPct": 50,
+        "windKmh": 7
+      },
+      {
+        "at": "2026-12-12T15:00:00+01:00",
+        "tempC": 1,
+        "condition": "cloudy",
+        "precipPct": 50,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-12T16:00:00+01:00",
+        "tempC": 1,
+        "condition": "cloudy",
+        "precipPct": 50,
+        "windKmh": 9
+      },
+      {
+        "at": "2026-12-12T17:00:00+01:00",
+        "tempC": 0,
+        "condition": "cloudy",
+        "precipPct": 50,
+        "windKmh": 10
+      }
+    ],
+    "tips": [
+      "Присмотрись к снежинкам на фоне тёмных фасадов."
+    ],
+    "refs": []
+  },
+  "calendar": {
+    "status": "unavailable",
+    "items": []
+  },
+  "plans": {
+    "status": "unavailable",
+    "items": []
+  },
+  "advice": [
+    {
+      "id": "watch-snow",
+      "title": "Понаблюдать за движением снега",
+      "why": "Сравни снежинки вблизи и на дальнем плане.",
+      "minutes": 15,
+      "kind": "quick"
+    }
+  ],
+  "quote": {
+    "text": "Останови кадр там, где движение только начинается.",
+    "author": "Мой день",
+    "work": "Заметки к выпуску",
+    "context": "О наблюдении",
+    "refs": []
+  },
+  "highlights": [
+    {
+      "section": "news",
+      "id": "webb-first",
+      "title": "Самый глубокий взгляд «Уэбба»"
+    },
+    {
+      "section": "learn",
+      "id": "blender-start",
+      "title": "Как двигаться в сцене Blender"
+    },
+    {
+      "section": "evening",
+      "id": "spring",
+      "title": "Весна"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "v": 1,
+  "date": "2026-12-12",
+  "revision": "0730-074ac1f2",
+  "sources": {
+    "webb": {
+      "title": "Webb’s First Deep Field",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/missions/webb/nasas-webb-produces-the-most-detailed-image-of-the-early-universe-to-date/",
+      "kind": "primary",
+      "publishedAt": "2022-07-11",
+      "checkedAt": "2026-12-14T07:30:00+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "motion-study",
+      "category": "challenge",
+      "title": "Ритм трамвая",
+      "summary": "Зарисуй три положения трамвая на мосту за одну минуту.",
+      "why": "Можно заметить, как меняется перспектива при движении.",
+      "refs": [],
+      "minutes": 1
+    }
+  ],
+  "demo": true
+}

@@ -1,0 +1,13 @@
+{
+  "name": "my-day-pages",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node tools/validate.mjs",
+    "test": "node tools/validate.mjs"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1"
+  }
+}

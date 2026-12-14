@@ -1,0 +1,37 @@
+{
+  "v": 1,
+  "date": "2026-12-13",
+  "revision": "0730-b05c617e",
+  "sources": {
+    "webb": {
+      "title": "Webb’s First Deep Field",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/missions/webb/nasas-webb-produces-the-most-detailed-image-of-the-early-universe-to-date/",
+      "kind": "primary",
+      "publishedAt": "2022-07-11",
+      "checkedAt": "2026-12-14T07:30:00+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "odra-palette",
+      "title": "Пять оттенков реки",
+      "category": "challenge",
+      "summary": "Выбери пять цветов на фотографии Одры и собери из них вечерний этюд.",
+      "why": "Ограниченная палитра помогает замечать разницу в яркости.",
+      "refs": [],
+      "minutes": 15
+    },
+    {
+      "id": "webb-color",
+      "category": "science",
+      "title": "Звёзды и дуги",
+      "summary": "Найди на снимке «Уэбба» пару вытянутых галактик и зарисуй их световые следы.",
+      "why": "Эта форма может стать основой для петли в моушн-дизайне.",
+      "refs": [
+        "webb"
+      ]
+    }
+  ],
+  "demo": true
+}

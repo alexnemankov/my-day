@@ -1,0 +1,137 @@
+{
+  "v": 1,
+  "date": "2026-12-13",
+  "revision": "0730-b05c617e",
+  "demo": true,
+  "sources": {},
+  "greeting": "Добрый день",
+  "brief": "В этом номере — город в зимнем свете.",
+  "focus": "Наблюдаем за светом",
+  "weather": {
+    "status": "ok",
+    "city": "Вроцлав",
+    "asOf": "2026-12-13T07:30:00+01:00",
+    "tempC": 3,
+    "feelsC": 1,
+    "condition": "cloudy",
+    "sunrise": "2026-12-13T07:48:00+01:00",
+    "sunset": "2026-12-13T15:45:00+01:00",
+    "hours": [
+      {
+        "at": "2026-12-13T08:00:00+01:00",
+        "tempC": 3,
+        "condition": "cloudy",
+        "precipPct": 10,
+        "windKmh": 6
+      },
+      {
+        "at": "2026-12-13T09:00:00+01:00",
+        "tempC": 3,
+        "condition": "cloudy",
+        "precipPct": 10,
+        "windKmh": 7
+      },
+      {
+        "at": "2026-12-13T10:00:00+01:00",
+        "tempC": 4,
+        "condition": "cloudy",
+        "precipPct": 10,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-13T11:00:00+01:00",
+        "tempC": 4,
+        "condition": "clear",
+        "precipPct": 10,
+        "windKmh": 9
+      },
+      {
+        "at": "2026-12-13T12:00:00+01:00",
+        "tempC": 5,
+        "condition": "clear",
+        "precipPct": 10,
+        "windKmh": 10
+      },
+      {
+        "at": "2026-12-13T13:00:00+01:00",
+        "tempC": 5,
+        "condition": "clear",
+        "precipPct": 10,
+        "windKmh": 6
+      },
+      {
+        "at": "2026-12-13T14:00:00+01:00",
+        "tempC": 5,
+        "condition": "clear",
+        "precipPct": 10,
+        "windKmh": 7
+      },
+      {
+        "at": "2026-12-13T15:00:00+01:00",
+        "tempC": 4,
+        "condition": "cloudy",
+        "precipPct": 10,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-13T16:00:00+01:00",
+        "tempC": 4,
+        "condition": "cloudy",
+        "precipPct": 10,
+        "windKmh": 9
+      },
+      {
+        "at": "2026-12-13T17:00:00+01:00",
+        "tempC": 3,
+        "condition": "cloudy",
+        "precipPct": 10,
+        "windKmh": 10
+      }
+    ],
+    "tips": [
+      "На прогулке у реки понаблюдай, как меняется цвет воды в тени."
+    ],
+    "refs": []
+  },
+  "calendar": {
+    "status": "unavailable",
+    "items": []
+  },
+  "plans": {
+    "status": "unavailable",
+    "items": []
+  },
+  "advice": [
+    {
+      "id": "river-colours",
+      "title": "Изучить оттенки воды на прогулке",
+      "why": "Заметь, что отражается в самых ярких участках реки.",
+      "minutes": 15,
+      "kind": "quick"
+    }
+  ],
+  "quote": {
+    "text": "Прежде чем прибавить свет, посмотри, что уже видно в тени.",
+    "author": "Мой день",
+    "work": "Заметки к выпуску",
+    "context": "О наблюдении",
+    "refs": []
+  },
+  "highlights": [
+    {
+      "section": "news",
+      "id": "market-2025",
+      "title": "Зимняя ярмарка на Рыночной площади"
+    },
+    {
+      "section": "learn",
+      "id": "pl-01",
+      "title": "На трамвайной остановке"
+    },
+    {
+      "section": "evening",
+      "id": "arrival-2016",
+      "title": "Прибытие"
+    }
+  ]
+}

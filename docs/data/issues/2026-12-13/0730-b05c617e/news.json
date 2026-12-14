@@ -1,0 +1,140 @@
+{
+  "v": 1,
+  "date": "2026-12-13",
+  "revision": "0730-b05c617e",
+  "sources": {
+    "market": {
+      "title": "Ярмарка 2025",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/dla-mieszkanca/jarmark-we-wroclawiu-otwarty-21-listopada-7-stycznia-godziny-zdjecia",
+      "kind": "report",
+      "publishedAt": "2025-11-21",
+      "checkedAt": "2026-12-14T07:30:00+01:00"
+    },
+    "webb": {
+      "title": "Webb’s First Deep Field",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/missions/webb/nasas-webb-produces-the-most-detailed-image-of-the-early-universe-to-date/",
+      "kind": "primary",
+      "publishedAt": "2022-07-11",
+      "checkedAt": "2026-12-14T07:30:00+01:00"
+    },
+    "blender": {
+      "title": "Blender 4.5 LTS",
+      "publisher": "Blender",
+      "url": "https://www.blender.org/press/blender-4-5-lts-release/",
+      "kind": "primary",
+      "publishedAt": "2025-07-15",
+      "checkedAt": "2026-12-14T07:30:00+01:00"
+    },
+    "spring": {
+      "title": "Spring",
+      "publisher": "Blender Studio",
+      "url": "https://www.youtube.com/watch?v=WhWc3b3KhnY",
+      "kind": "primary",
+      "publishedAt": "2019-04-04",
+      "checkedAt": "2026-12-14T07:30:00+01:00"
+    },
+    "guardian": {
+      "title": "Рецензия на «Прибытие»",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/film/2016/nov/13/arrival-review-poetic-vision-contact-aliens",
+      "kind": "review",
+      "publishedAt": "2016-11-13",
+      "checkedAt": "2026-12-14T07:30:00+01:00"
+    }
+  },
+  "items": [
+    {
+      "category": "wroclaw",
+      "id": "market-2025",
+      "title": "Как выглядела зимняя ярмарка на Рыночной площади",
+      "summary": "В городском фотоотчёте с открытия ярмарки 2025 года видны украшения, витрины и вечерняя подсветка.",
+      "why": "Посмотри, где тёплые блики отделяют фигуры от толпы.",
+      "eventDate": "2025-11-21",
+      "publishedAt": "2025-11-21",
+      "refs": [
+        "market"
+      ]
+    },
+    {
+      "category": "poland",
+      "status": "no_update",
+      "reason": "В демовыпуске нет проверенного материала по этой теме."
+    },
+    {
+      "category": "world",
+      "id": "webb-first",
+      "title": "Самый глубокий взгляд «Уэбба»",
+      "summary": "NASA показало первый глубокий снимок телескопа «Джеймс Уэбб». На нём видно скопление галактик SMACS 0723.",
+      "why": "Сравни блики ярких звёзд с едва заметными дугами далёких галактик.",
+      "eventDate": "2022-07-11",
+      "publishedAt": "2022-07-11",
+      "refs": [
+        "webb"
+      ]
+    },
+    {
+      "category": "ai",
+      "status": "no_update",
+      "reason": "В демовыпуске нет проверенного материала по этой теме."
+    },
+    {
+      "category": "3d",
+      "id": "blender45",
+      "title": "Что изменилось в Blender 4.5 LTS",
+      "summary": "В выпуске появилась полная поддержка Vulkan. Разработчики также ускорили компиляцию шейдеров EEVEE.",
+      "why": "Сравни время первого открытия тяжёлой сцены.",
+      "eventDate": "2025-07-15",
+      "publishedAt": "2025-07-15",
+      "refs": [
+        "blender"
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "spring-release",
+      "title": "Blender Studio открыла производство «Весны»",
+      "summary": "Вместе с коротким фильмом студия делится материалами о процессе его создания.",
+      "why": "Выбери один план и изучи работу аниматора.",
+      "eventDate": "2019-04-04",
+      "publishedAt": "2019-04-04",
+      "refs": [
+        "spring"
+      ]
+    },
+    {
+      "category": "stock_video",
+      "status": "no_update",
+      "reason": "В демовыпуске нет проверенного материала по этой теме."
+    },
+    {
+      "category": "games",
+      "status": "no_update",
+      "reason": "В демовыпуске нет проверенного материала по этой теме."
+    },
+    {
+      "category": "anime",
+      "status": "no_update",
+      "reason": "В демовыпуске нет проверенного материала по этой теме."
+    },
+    {
+      "category": "cinema",
+      "id": "arrival-review",
+      "title": "Как показать первый контакт через историю одного человека",
+      "summary": "The Guardian рассматривает поэтическую сторону «Прибытия» Дени Вильнёва.",
+      "why": "Оставь чтение на время после фильма, чтобы избежать спойлеров.",
+      "eventDate": "2016-11-13",
+      "publishedAt": "2016-11-13",
+      "refs": [
+        "guardian"
+      ]
+    },
+    {
+      "category": "series",
+      "status": "no_update",
+      "reason": "В демовыпуске нет проверенного материала по этой теме."
+    }
+  ],
+  "demo": true
+}

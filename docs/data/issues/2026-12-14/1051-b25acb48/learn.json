@@ -1,0 +1,144 @@
+{
+  "v": 1,
+  "date": "2026-12-14",
+  "revision": "1051-b25acb48",
+  "sources": {
+    "mdn": {
+      "title": "Using CSS animations",
+      "publisher": "MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Animations/Using",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:48:00+01:00"
+    },
+    "irodori": {
+      "title": "Иродори: японский для жизни в Японии. Урок 1",
+      "publisher": "The Japan Foundation",
+      "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L01.pdf",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:48:00+01:00"
+    }
+  },
+  "course": {
+    "id": "css-keyframes",
+    "category": "course",
+    "title": "CSS-анимация по ключевым кадрам за 25 минут",
+    "summary": "Бесплатный самостоятельный модуль MDN: прочитай раздел о ключевых кадрах и измени один работающий пример. Регистрация не нужна; сертификат не предусмотрен.",
+    "why": "Сразу увидишь, как промежуточный кадр меняет ритм движения.",
+    "minutes": 25,
+    "language": "Английский",
+    "level": "Начальный, базовый CSS",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Animations/Using",
+    "outcome": "Соберёшь простую анимацию с тремя ключевыми кадрами.",
+    "exercise": "Сдвинь блок на 80 px и верни обратно: 0%, 60%, 100%. Затем замени 60% на 30% и сравни ритм.",
+    "refs": [
+      "mdn"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "pl-later",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A2–B1",
+      "title": "Как перенести встречу на другой час",
+      "story": "За пять минут потренируй короткое сообщение о переносе. Разминка: спроси, где ближайшая остановка, используя przystanek.",
+      "words": [
+        {
+          "term": "przełożyć spotkanie",
+          "translation": "перенести встречу"
+        },
+        {
+          "term": "czy pasowałaby godzina…?",
+          "translation": "подошло бы время…?"
+        },
+        {
+          "term": "trochę później",
+          "translation": "немного позже"
+        },
+        {
+          "term": "dam znać",
+          "translation": "дам знать"
+        },
+        {
+          "term": "dziękuję za elastyczność",
+          "translation": "спасибо, что пошли навстречу"
+        }
+      ],
+      "rule": "Для нового времени удобно использовать przełożyć na + время. Не путай na jutro (на завтра) с do jutra (до завтра).",
+      "dialogue": [
+        "Czy możemy przełożyć spotkanie na jutro?",
+        "Jasne. Czy pasowałaby godzina dziesiąta?",
+        "Tak, dziękuję za elastyczność."
+      ],
+      "exercise": "Спроси, можно ли перенести встречу на пятницу.",
+      "answer": "Czy możemy przełożyć spotkanie na piątek?",
+      "refs": []
+    },
+    {
+      "id": "en-trade-offs",
+      "track": "en",
+      "language": "Английский",
+      "level": "B2–C1",
+      "title": "Как объяснить компромисс без оправданий",
+      "story": "Пять минут: объясни, что улучшит изменение кадра и чем придётся за это заплатить.",
+      "words": [
+        {
+          "term": "the trade-off is…",
+          "translation": "обратная сторона в том, что…"
+        },
+        {
+          "term": "at the expense of…",
+          "translation": "в ущерб…"
+        },
+        {
+          "term": "I'd lean toward…",
+          "translation": "я бы скорее выбрал…"
+        }
+      ],
+      "rule": "I’d lean toward передаёт предпочтение, а не окончательное решение. At the expense of называет то, чем жертвуешь.",
+      "dialogue": [
+        "I'd lean toward a wider shot.",
+        "What's the trade-off?",
+        "It gives the action more context at the expense of facial detail."
+      ],
+      "exercise": "Ответь вслух: would you show the whole scene or focus on a detail, and why?",
+      "answer": "I'd lean toward a close-up. The trade-off is that viewers won't see how the parts fit together.",
+      "refs": []
+    },
+    {
+      "id": "ja-greetings",
+      "track": "discovery",
+      "language": "Японский",
+      "level": "A0",
+      "title": "Японский с нуля: три приветствия",
+      "story": "За три минуты выучи приветствия на разное время суток. В こんにちは последняя хирагана は читается как wa, хотя отдельно её обычно читают ha.",
+      "words": [
+        {
+          "term": "おはようございます",
+          "translation": "доброе утро, вежливо",
+          "pronunciation": "ohayō gozaimasu"
+        },
+        {
+          "term": "こんにちは",
+          "translation": "добрый день",
+          "pronunciation": "konnichiwa"
+        },
+        {
+          "term": "こんばんは",
+          "translation": "добрый вечер",
+          "pronunciation": "konbanwa"
+        }
+      ],
+      "rule": "Форма おはようございます уместна в вежливой обстановке; おはよう — разговорный вариант с близкими.",
+      "dialogue": [
+        "A: こんにちは。",
+        "B: こんにちは。"
+      ],
+      "exercise": "Как поздороваться вечером?",
+      "answer": "こんばんは。 (konbanwa)",
+      "refs": [
+        "irodori"
+      ]
+    }
+  ]
+}

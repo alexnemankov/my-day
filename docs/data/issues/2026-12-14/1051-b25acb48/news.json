@@ -1,0 +1,240 @@
+{
+  "v": 1,
+  "date": "2026-12-14",
+  "revision": "1051-b25acb48",
+  "sources": {
+    "mpk": {
+      "title": "Объезд на линии 948 с 14 декабря",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/komunikacja/14-grudnia-2026-zamkniecie-przejazdu-pomiedzy-miejscowosciami-kadlub-i-miekinia-zmiany-w-kursowaniu-linii-948",
+      "checkedAt": "2026-12-14T10:50:19+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-12-10"
+    },
+    "rcb": {
+      "title": "Суточная сводка RCB за 14 декабря",
+      "publisher": "Rządowe Centrum Bezpieczeństwa",
+      "url": "https://www.gov.pl/web/rcb/raport-dobowy3",
+      "checkedAt": "2026-12-14T10:50:19+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-12-14"
+    },
+    "un": {
+      "title": "Программа заседания Генеральной Ассамблеи ООН",
+      "publisher": "Организация Объединённых Наций",
+      "url": "https://www.un.org/pga/wp-content/uploads/sites/111/2026/12/PGA81-Programme-International-Day-against-Colonialism-14-December-2026.pdf",
+      "checkedAt": "2026-12-14T10:50:19+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-12-12"
+    },
+    "astra": {
+      "title": "Introducing GPT-6.3 Astra",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "checkedAt": "2026-12-14T10:50:19+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-12-11"
+    },
+    "wrangler": {
+      "title": "Журнал выпусков Light Wrangler 6",
+      "publisher": "Blender Lighting",
+      "url": "https://blenderlighting.com/light-wrangler/changelog/",
+      "checkedAt": "2026-12-14T10:50:19+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-12-13"
+    },
+    "neoedit": {
+      "title": "Новое в Animated Text Pack",
+      "publisher": "NeoEdit",
+      "url": "https://neoedit.com/changelog?pack=motion-essentials-pack",
+      "checkedAt": "2026-12-14T10:50:19+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-12-12"
+    },
+    "silver": {
+      "title": "Silver Palace: страница игры и дата выпуска",
+      "publisher": "PlayStation Polska",
+      "url": "https://www.playstation.com/pl-pl/games/silver-palace/",
+      "checkedAt": "2026-12-14T10:50:19+01:00",
+      "kind": "primary"
+    },
+    "silverdate": {
+      "title": "Декабрьские релизы: Silver Palace",
+      "publisher": "Game*Spark",
+      "url": "https://en.gamespark.jp/article/2026/12/13/3327.html",
+      "checkedAt": "2026-12-14T10:50:19+01:00",
+      "kind": "report",
+      "publishedAt": "2026-12-13"
+    },
+    "viz": {
+      "title": "Mangaka Musings: комментарий Сёити Усуи",
+      "publisher": "VIZ Media",
+      "url": "https://www.viz.com/blog/posts/mangaka-musings-12-13-2026",
+      "checkedAt": "2026-12-14T10:50:19+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-12-13"
+    },
+    "ky": {
+      "title": "Ultimate Exorcist Kiyoshi: анонс и дата тизера",
+      "publisher": "Anime On Record",
+      "url": "https://animeonrecord.com/ultimate-exorcist-kiyoshi-anime-adaptation-teaser-trailer/",
+      "checkedAt": "2026-12-14T10:50:19+01:00",
+      "kind": "report",
+      "publishedAt": "2026-12-14"
+    },
+    "tfca": {
+      "title": "Победители 30-й премии TFCA",
+      "publisher": "Toronto Film Critics Association",
+      "url": "https://torontofilmcritics.com/features/you-can-see-everything-sweeps-30th-annual-tfca-awards/",
+      "checkedAt": "2026-12-14T10:50:19+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-12-13"
+    },
+    "pov": {
+      "title": "Итоги TFCA: четыре награды You Can See Everything",
+      "publisher": "POV Magazine",
+      "url": "https://povmagazine.com/you-can-see-everything-tops-toronto-film-critics-associations-award-winners/",
+      "checkedAt": "2026-12-14T10:50:19+01:00",
+      "kind": "report",
+      "publishedAt": "2026-12-13"
+    },
+    "netflix": {
+      "title": "Декабрьские премьеры Netflix: неделя 11–17 декабря",
+      "publisher": "Netflix Tudum",
+      "url": "https://www.netflix.com/tudum/articles/what-to-watch-on-netflix-december-11-2026",
+      "checkedAt": "2026-12-14T10:50:19+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-12-11"
+    }
+  },
+  "items": [
+    {
+      "category": "wroclaw",
+      "id": "mpk-948-detour",
+      "title": "Автобус 948 меняет маршрут с 14 декабря",
+      "summary": "Из-за закрытия проезда между Кадлубом и Менкиней автобус 948 в обе стороны идёт через улицу Вроцлавскую и объездную Менкини. Возврат на прежнюю трассу запланирован на 21 декабря.",
+      "why": "Если едешь из Лесницы в сторону Менкини, сверь свой участок маршрута перед выходом.",
+      "eventDate": "2026-12-14",
+      "publishedAt": "2026-12-10",
+      "refs": [
+        "mpk"
+      ]
+    },
+    {
+      "category": "poland",
+      "id": "rcb-snow-2026-12-14",
+      "title": "RCB предупредил о сильном снегопаде в четырёх воеводствах",
+      "summary": "Предупреждение первой степени действует до 03:00 15 декабря в Нижнесилезском, Поморском, Подляском и Варминьско-Мазурском воеводствах. Это региональная сводка, не прогноз для каждого города.",
+      "why": "Перед поездкой сверь предупреждение для своего пункта назначения.",
+      "eventDate": "2026-12-14",
+      "publishedAt": "2026-12-14",
+      "refs": [
+        "rcb"
+      ]
+    },
+    {
+      "category": "world",
+      "id": "un-anti-colonialism-2026",
+      "title": "Генассамблея ООН проведёт заседание ко Дню борьбы с колониализмом",
+      "summary": "В Нью-Йорке сегодня запланировано неформальное пленарное заседание. После открытия выступят представители государств и наблюдатели Генеральной Ассамблеи.",
+      "why": "Программа показывает, кто выступает и почему сегодняшняя встреча отличается от голосования по резолюции.",
+      "eventDate": "2026-12-14",
+      "publishedAt": "2026-12-12",
+      "refs": [
+        "un"
+      ]
+    },
+    {
+      "category": "ai",
+      "id": "gpt-63-astra",
+      "title": "OpenAI представила GPT-6.3 Astra",
+      "summary": "Компания объявила модель для программирования, визуального дизайна и аналитических задач. Это анонс производителя; результаты на своих проектах стоит проверять отдельно.",
+      "why": "Для сравнения моделей дай им один макет и одинаковые критерии: точность, читаемость и пригодность к правкам.",
+      "eventDate": "2026-12-11",
+      "publishedAt": "2026-12-11",
+      "refs": [
+        "astra"
+      ]
+    },
+    {
+      "category": "3d",
+      "id": "light-wrangler-6",
+      "title": "Light Wrangler 6 позволяет собирать окружение из слоёв света",
+      "summary": "В дополнении для Blender теперь можно сочетать HDRI, небо и процедурные слои, а затем экспортировать освещение сцены в HDRI. Версия 6.0 вышла 11 декабря, 13 декабря за ней последовало небольшое обновление 6.0.1.",
+      "why": "Пригодится для серии рендеров: один световой сетап можно переносить между сценами, не выстраивая его заново.",
+      "eventDate": "2026-12-13",
+      "publishedAt": "2026-12-13",
+      "refs": [
+        "wrangler"
+      ]
+    },
+    {
+      "category": "motion",
+      "id": "neoedit-text-motion",
+      "title": "NeoEdit добавила анимированное подчёркивание и проход блика",
+      "summary": "Обновление Animated Text Pack для DaVinci Resolve от 12 декабря добавляет настройку появления подчёркивания и несколько режимов движения блика. У анимации позиции появились раздельные кривые входа и выхода.",
+      "why": "Попробуй выделять ключевые слова линией вместо постоянного движения всей надписи.",
+      "eventDate": "2026-12-12",
+      "publishedAt": "2026-12-12",
+      "refs": [
+        "neoedit"
+      ]
+    },
+    {
+      "category": "stock_video",
+      "status": "no_update",
+      "reason": "Не нашлось свежих подтверждённых изменений для авторов видео на Adobe Stock, Shutterstock и Pond5."
+    },
+    {
+      "category": "games",
+      "id": "silver-palace-ps5",
+      "title": "Детективная RPG Silver Palace выходит на PS5",
+      "summary": "Польская страница PlayStation указывает 14 декабря как дату выхода. Действие происходит в вымышленном городе Сильверния, где викторианская архитектура соседствует с фантастическими технологиями.",
+      "why": "Если интересен дизайн игровых городов, обрати внимание, как свет и материалы связывают разные районы.",
+      "eventDate": "2026-12-14",
+      "publishedAt": "2026-12-13",
+      "refs": [
+        "silver",
+        "silverdate"
+      ]
+    },
+    {
+      "category": "anime",
+      "id": "kiyoshi-tv-anime",
+      "title": "Ultimate Exorcist Kiyoshi получит телеаниме",
+      "summary": "Автор манги Сёити Усуи подтвердил экранизацию в комментарии издателю VIZ. Первый тизер заявлен на 19 декабря, даты премьеры пока нет.",
+      "why": "Тизер даст первое представление о том, как в экранизации соединят боевые сцены и комедию.",
+      "eventDate": "2026-12-13",
+      "publishedAt": "2026-12-13",
+      "refs": [
+        "viz",
+        "ky"
+      ]
+    },
+    {
+      "category": "cinema",
+      "id": "tfca-2026",
+      "title": "Кинокритики Торонто назвали You Can See Everything фильмом года",
+      "summary": "Документальная работа Нейтана Филдера и Лэнса Оппенхайма получила четыре награды TFCA, в том числе за лучший фильм, режиссуру и документальное кино.",
+      "why": "Редкий повод посмотреть, как документальная форма конкурирует с игровым кино в общей категории.",
+      "eventDate": "2026-12-13",
+      "publishedAt": "2026-12-13",
+      "refs": [
+        "tfca",
+        "pov"
+      ]
+    },
+    {
+      "category": "series",
+      "id": "unaccustomed-earth-premiere",
+      "title": "Netflix назначила премьеру Unaccustomed Earth на 17 декабря",
+      "summary": "В свежем недельном анонсе Netflix подтвердила дату семейной драмы по мотивам рассказов Джумпы Лахири. В центре сюжета семья, которая возвращается в США после кризиса.",
+      "why": "Если любишь сравнивать книгу и экранизацию, интересно проследить, как отдельные рассказы превращаются в одну сериальную историю.",
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-11",
+      "refs": [
+        "netflix"
+      ]
+    }
+  ]
+}

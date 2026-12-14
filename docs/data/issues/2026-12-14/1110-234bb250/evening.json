@@ -1,0 +1,395 @@
+{
+  "v": 1,
+  "date": "2026-12-14",
+  "revision": "1110-234bb250",
+  "sources": {
+    "playtime": {
+      "title": "PlayTime",
+      "publisher": "Criterion",
+      "url": "https://www.criterion.com/films/651-playtime",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "tatireview": {
+      "title": "Эссе о Playtime",
+      "publisher": "Criterion",
+      "url": "https://www.criterion.com/current/posts/115-playtime",
+      "kind": "review",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "charge": {
+      "title": "Charge Premiere",
+      "publisher": "Blender Studio",
+      "url": "https://studio.blender.org/blog/charge-premiere/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "chargecredits": {
+      "title": "Charge: титры",
+      "publisher": "Blender Studio",
+      "url": "https://studio.blender.org/projects/charge/pages/credits/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "heron": {
+      "title": "The Boy and the Heron",
+      "publisher": "GKIDS",
+      "url": "https://gkids.com/films/the-boy-and-the-heron/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "heronreview": {
+      "title": "Рецензия на «Мальчика и птицу»",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/film/2023/dec/24/the-boy-and-the-heron-review-overplotted-miyazaki-still-delights",
+      "kind": "review",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "micro": {
+      "title": "Microcosmos",
+      "publisher": "Каннский кинофестиваль",
+      "url": "https://www.festival-cannes.com/en/f/microcosmos-le-peuple-de-l-herbe/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "microprod": {
+      "title": "Microcosmos",
+      "publisher": "Galatée Films",
+      "url": "https://galateefilms.com/en/film/microcosmos/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "microreview": {
+      "title": "Discovering Splendors in the Grass",
+      "publisher": "Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1996-10-11-ca-52606-story.html",
+      "kind": "review",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "psalm": {
+      "title": "A Psalm for the Wild-Built",
+      "publisher": "Macmillan",
+      "url": "https://us.macmillan.com/books/9781250236227/apsalmforthewildbuilt/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "psalmreview": {
+      "title": "Рецензия на A Psalm for the Wild-Built",
+      "publisher": "Los Angeles Public Library",
+      "url": "https://www.lapl.org/bn/node/47193",
+      "kind": "review",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "nimona": {
+      "title": "Nimona",
+      "publisher": "National Book Foundation",
+      "url": "https://www.nationalbook.org/books/nimona/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "nimonareview": {
+      "title": "Рецензия на Nimona",
+      "publisher": "Kirkus Reviews",
+      "url": "https://www.kirkusreviews.com/book-reviews/nd-stevenson/nimona/",
+      "kind": "review",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "witch": {
+      "title": "Witch Hat Atelier, том 1",
+      "publisher": "Kodansha",
+      "url": "https://kodansha.us/series/witch-hat-atelier/volume-1/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "playtime-1967",
+      "category": "film",
+      "title": "Время развлечений",
+      "originalTitle": "PlayTime",
+      "year": 1967,
+      "creators": [
+        "Жак Тати"
+      ],
+      "genres": [
+        "Комедия"
+      ],
+      "minutes": 124,
+      "summary": "Месье Юло пытается найти дорогу в Париже из стекла и металла. В этой городской комедии шутка нередко происходит на краю кадра, пока в центре ничего особенного не случается.",
+      "why": "Выбери, за кем следить: Тати редко подсказывает, где именно будет смешно.",
+      "watchFor": "В стеклянных дверях ищи отражения, которые не совпадают с тем, что находится прямо перед камерой.",
+      "refs": [
+        "playtime",
+        "tatireview"
+      ],
+      "critics": {
+        "summary": "В эссе Criterion отмечено, что Тати стремился раздвинуть границы обычного фильма и сделать зрелище, где каждое действие в кадре заслуживает внимания.",
+        "refs": [
+          "tatireview"
+        ]
+      },
+      "image": {
+        "alt": "Пассажиры в стеклянном зале с рядами одинаковых кресел",
+        "width": 768,
+        "height": 432,
+        "variants": [
+          {
+            "src": "assets/media/736e4320d6bffe5163a6adab828d70e33bb8c4ffae2fde49186947a9edf9d97e/768.webp",
+            "width": 768,
+            "type": "image/webp"
+          }
+        ],
+        "credit": "Редакционная иллюстрация создана с помощью ИИ. Не кадр и не официальная обложка."
+      }
+    },
+    {
+      "id": "charge-2022",
+      "category": "animation",
+      "title": "Заряд",
+      "originalTitle": "Charge",
+      "year": 2022,
+      "creators": [
+        "Хьяльти Хьяульмарссон"
+      ],
+      "genres": [
+        "Научная фантастика",
+        "3D-анимация"
+      ],
+      "minutes": 3,
+      "formatInfo": "Короткометражка Blender Studio, около 3 минут",
+      "summary": "В тёмном технологическом комплексе человек с футуристическим источником питания сталкивается с машиной. Диалоги уступают место свету, движению и звуку.",
+      "why": "Короткий пример того, как строить погоню и не терять ориентацию зрителя.",
+      "watchFor": "Заметь, когда огни и отражения показывают направление движения раньше самого персонажа.",
+      "refs": [
+        "charge",
+        "chargecredits"
+      ],
+      "critics": null,
+      "video": {
+        "provider": "youtube",
+        "url": "https://www.youtube.com/watch?v=UXqq0ZvbOnk",
+        "id": "UXqq0ZvbOnk"
+      },
+      "image": {
+        "alt": "Силуэт робота в тёмном коридоре, пересечённом полосой тёплого света",
+        "width": 768,
+        "height": 432,
+        "variants": [
+          {
+            "src": "assets/media/4263fdd0d941efffbf0006a703b7e488a6d0035f4d5a6bb379c5f91157921caf/768.webp",
+            "width": 768,
+            "type": "image/webp"
+          }
+        ],
+        "credit": "Редакционная иллюстрация создана с помощью ИИ. Не кадр и не официальная обложка."
+      }
+    },
+    {
+      "id": "boy-heron-2023",
+      "category": "anime",
+      "title": "Мальчик и птица",
+      "originalTitle": "君たちはどう生きるか",
+      "year": 2023,
+      "creators": [
+        "Хаяо Миядзаки"
+      ],
+      "genres": [
+        "Фэнтези",
+        "Приключения"
+      ],
+      "minutes": 124,
+      "formatInfo": "Полнометражное аниме",
+      "summary": "Махито переезжает в провинцию после гибели матери. Настойчивая серая цапля приводит его к башне, где привычные правила мира перестают работать.",
+      "why": "Подойдёт, если хочется сказки, которая оставляет место неоднозначности и молчанию.",
+      "watchFor": "До появления фантастики посмотри, как Махито движется и на что почти не реагирует.",
+      "refs": [
+        "heron",
+        "heronreview"
+      ],
+      "critics": {
+        "summary": "В The Guardian отмечают изобретательность и красоту отдельных эпизодов, хотя плотный сюжет временами мешает за ними следить.",
+        "refs": [
+          "heronreview"
+        ]
+      },
+      "video": {
+        "provider": "link",
+        "url": "https://gkids.com/films/the-boy-and-the-heron/"
+      },
+      "image": {
+        "alt": "Мальчик перед заросшей башней; над водой взлетает серая цапля",
+        "width": 768,
+        "height": 432,
+        "variants": [
+          {
+            "src": "assets/media/da713b1623558d55388b0be0469703b0e666ee11290260509a887dbffb3bca52/768.webp",
+            "width": 768,
+            "type": "image/webp"
+          }
+        ],
+        "credit": "Редакционная иллюстрация создана с помощью ИИ. Не кадр и не официальная обложка."
+      }
+    },
+    {
+      "id": "microcosmos-1996",
+      "category": "documentary",
+      "title": "Микрокосмос",
+      "originalTitle": "Microcosmos, le peuple de l'herbe",
+      "year": 1996,
+      "creators": [
+        "Клод Нюридзани",
+        "Мари Перенну"
+      ],
+      "genres": [
+        "Документальное кино",
+        "Природа"
+      ],
+      "minutes": 75,
+      "summary": "Обычный луг превращается в лабиринт, если опустить камеру к земле. Муравьи, жуки и улитки становятся героями небольших сцен почти без слов.",
+      "why": "Стоит посмотреть ради масштаба: капля воды здесь способна стать целым событием.",
+      "watchFor": "Обрати внимание на звук в самых тесных крупных планах: он часто подсказывает, что именно движется.",
+      "refs": [
+        "micro",
+        "microprod",
+        "microreview"
+      ],
+      "critics": {
+        "summary": "Рецензия Los Angeles Times отмечает, что фильм не просто показывает редкие крупные планы, а превращает наблюдение за повседневной жизнью насекомых в зрелище.",
+        "refs": [
+          "microreview"
+        ]
+      },
+      "image": {
+        "alt": "Божья коровка и крупная капля росы среди стеблей",
+        "width": 768,
+        "height": 432,
+        "variants": [
+          {
+            "src": "assets/media/95fbbee24dcf901a7a561137b8f58c578a8f623ecb3175acf4bf4f2f9e607d96/768.webp",
+            "width": 768,
+            "type": "image/webp"
+          }
+        ],
+        "credit": "Редакционная иллюстрация создана с помощью ИИ. Не кадр и не официальная обложка."
+      }
+    },
+    {
+      "id": "psalm-wild-built-2021",
+      "category": "book",
+      "title": "Псалом для диких машин",
+      "originalTitle": "A Psalm for the Wild-Built",
+      "year": 2021,
+      "creators": [
+        "Бекки Чамберс"
+      ],
+      "genres": [
+        "Научная фантастика",
+        "Соларпанк"
+      ],
+      "formatInfo": "Повесть, 160 страниц в издании Tordotcom; первая книга цикла «Монах и робот».",
+      "summary": "Странствующий чайный монах встречает робота, хотя люди давно не видели их рядом с собой. Вопрос робота о том, что нужно людям, оказывается труднее, чем кажется.",
+      "why": "Спокойное чтение о будущем, в котором технологии не обязаны быть врагом или спасителем.",
+      "watchFor": "Сравни, что каждый из собеседников считает достаточным основанием для отдыха.",
+      "refs": [
+        "psalm",
+        "psalmreview"
+      ],
+      "critics": {
+        "summary": "Рецензия библиотеки Лос-Анджелеса выделяет умиротворённый тон и надежду в разговоре о предназначении.",
+        "refs": [
+          "psalmreview"
+        ]
+      },
+      "image": {
+        "alt": "Путник и робот отдыхают у чайной тележки в зелёной долине",
+        "width": 768,
+        "height": 432,
+        "variants": [
+          {
+            "src": "assets/media/d7f13fe44325a5f6ffa0588c34775586350a550bb11bebc6236b2d1ff94cd06c/768.webp",
+            "width": 768,
+            "type": "image/webp"
+          }
+        ],
+        "credit": "Редакционная иллюстрация создана с помощью ИИ. Не кадр и не официальная обложка."
+      }
+    },
+    {
+      "id": "nimona-2015-comic",
+      "category": "comic",
+      "title": "Нимона",
+      "originalTitle": "Nimona",
+      "year": 2015,
+      "creators": [
+        "Н. Д. Стивенсон"
+      ],
+      "genres": [
+        "Графический роман",
+        "Фэнтези"
+      ],
+      "formatInfo": "Самостоятельный графический роман, основанный на веб-комиксе.",
+      "summary": "Оборотень Нимона предлагает свою помощь официальному злодею королевства. По мере развития их союза становится всё труднее верить готовым ярлыкам «герой» и «злодей».",
+      "why": "Простой рисунок и резкие смены тона не дают истории застрять в пародии.",
+      "watchFor": "Заметь, как поза Нимоны меняет смысл реплики, даже когда форма персонажа остаётся прежней.",
+      "refs": [
+        "nimona",
+        "nimonareview"
+      ],
+      "critics": {
+        "summary": "Kirkus Reviews особенно выделяет озорную героиню и то, как Стивенсон смешивает рыцарское фэнтези с фантастической наукой.",
+        "refs": [
+          "nimonareview"
+        ]
+      },
+      "image": {
+        "alt": "Рыжеватый силуэт авантюристки и тень зверя на крыше",
+        "width": 768,
+        "height": 432,
+        "variants": [
+          {
+            "src": "assets/media/d2399ee1a7169210cd5e73381820763b50322dbd7d4c8746767078cae96e0f76/768.webp",
+            "width": 768,
+            "type": "image/webp"
+          }
+        ],
+        "credit": "Редакционная иллюстрация создана с помощью ИИ. Не кадр и не официальная обложка."
+      }
+    },
+    {
+      "id": "witch-hat-atelier-v1",
+      "category": "manga",
+      "title": "Ателье колдовских колпаков, том 1",
+      "originalTitle": "とんがり帽子のアトリエ",
+      "year": 2019,
+      "creators": [
+        "Камомэ Сирахама"
+      ],
+      "genres": [
+        "Фэнтези",
+        "Манга"
+      ],
+      "formatInfo": "Том 1; указан год английского цифрового издания Kodansha.",
+      "summary": "Коко мечтает стать ведьмой, хотя уверена, что магия доступна только избранным. Встреча с волшебником заставляет её иначе взглянуть на то, как устроено колдовство.",
+      "why": "Удачный выбор, если хочется разглядывать страницы, а не только следить за фабулой.",
+      "watchFor": "Проследи, как рамки панелей и декоративные линии ведут глаз к следующему жесту.",
+      "refs": [
+        "witch"
+      ],
+      "critics": null,
+      "image": {
+        "alt": "Ученица выводит пером светящееся кольцо на пергаменте",
+        "width": 768,
+        "height": 432,
+        "variants": [
+          {
+            "src": "assets/media/648a89e3fe7f2a20737a94e0de14aa483a7235c173df532625d4ee4efb0fd362/768.webp",
+            "width": 768,
+            "type": "image/webp"
+          }
+        ],
+        "credit": "Редакционная иллюстрация создана с помощью ИИ. Не кадр и не официальная обложка."
+      }
+    }
+  ]
+}

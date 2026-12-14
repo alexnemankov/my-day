@@ -1,0 +1,192 @@
+{
+  "v": 1,
+  "date": "2026-12-14",
+  "revision": "1110-234bb250",
+  "sources": {
+    "forecast": {
+      "title": "Почасовой прогноз на 14 декабря",
+      "publisher": "Weather Underground",
+      "url": "https://www.wunderground.com/hourly/pl/wroc%C5%82aw/IWROCA153/date/2026-12-14",
+      "kind": "weather",
+      "checkedAt": "2026-12-14T10:50:00+01:00"
+    },
+    "shelley": {
+      "title": "Frankenstein, глава 23",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/84/84-h/84-h",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:50:00+01:00"
+    }
+  },
+  "greeting": "Добрый день",
+  "brief": "Во Вроцлаве прохладно, а световой день заканчивается в 15:44. В выпуске: объезд автобуса 948, бесшовная 3D-волна на GPU в Three.js и три минуты о том, как свет ведёт взгляд в анимации Blender Studio.",
+  "focus": "Проверить, как один источник света меняет ощущение движения",
+  "weather": {
+    "status": "ok",
+    "city": "Вроцлав",
+    "asOf": "2026-12-14T10:50:00+01:00",
+    "tempC": -1,
+    "feelsC": -4,
+    "condition": "cloudy",
+    "sunrise": "2026-12-14T07:48:00+01:00",
+    "sunset": "2026-12-14T15:44:00+01:00",
+    "hours": [
+      {
+        "at": "2026-12-14T10:00:00+01:00",
+        "tempC": -1,
+        "condition": "cloudy",
+        "precipPct": 23,
+        "windKmh": 10
+      },
+      {
+        "at": "2026-12-14T11:00:00+01:00",
+        "tempC": -1,
+        "condition": "cloudy",
+        "precipPct": 10,
+        "windKmh": 10
+      },
+      {
+        "at": "2026-12-14T12:00:00+01:00",
+        "tempC": 0,
+        "condition": "cloudy",
+        "precipPct": 10,
+        "windKmh": 10
+      },
+      {
+        "at": "2026-12-14T13:00:00+01:00",
+        "tempC": 0,
+        "condition": "cloudy",
+        "precipPct": 10,
+        "windKmh": 10
+      },
+      {
+        "at": "2026-12-14T14:00:00+01:00",
+        "tempC": 1,
+        "condition": "cloudy",
+        "precipPct": 9,
+        "windKmh": 10
+      },
+      {
+        "at": "2026-12-14T15:00:00+01:00",
+        "tempC": 0,
+        "condition": "cloudy",
+        "precipPct": 9,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-14T16:00:00+01:00",
+        "tempC": -1,
+        "condition": "cloudy",
+        "precipPct": 9,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-14T17:00:00+01:00",
+        "tempC": -2,
+        "condition": "cloudy",
+        "precipPct": 9,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-14T18:00:00+01:00",
+        "tempC": -2,
+        "condition": "cloudy",
+        "precipPct": 9,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-14T19:00:00+01:00",
+        "tempC": -2,
+        "condition": "cloudy",
+        "precipPct": 8,
+        "windKmh": 6
+      },
+      {
+        "at": "2026-12-14T20:00:00+01:00",
+        "tempC": -2,
+        "condition": "cloudy",
+        "precipPct": 9,
+        "windKmh": 6
+      },
+      {
+        "at": "2026-12-14T21:00:00+01:00",
+        "tempC": -2,
+        "condition": "cloudy",
+        "precipPct": 9,
+        "windKmh": 5
+      },
+      {
+        "at": "2026-12-14T22:00:00+01:00",
+        "tempC": -3,
+        "condition": "cloudy",
+        "precipPct": 9,
+        "windKmh": 5
+      },
+      {
+        "at": "2026-12-14T23:00:00+01:00",
+        "tempC": -2,
+        "condition": "cloudy",
+        "precipPct": 9,
+        "windKmh": 5
+      }
+    ],
+    "tips": [
+      "Для прогулки подойдёт 12:00–14:00: около нуля, вероятность осадков 9–10%.",
+      "Для съёмки при дневном свете начни до 15:00: закат в 15:44."
+    ],
+    "refs": [
+      "forecast"
+    ]
+  },
+  "calendar": {
+    "status": "unavailable",
+    "items": []
+  },
+  "plans": {
+    "status": "unavailable",
+    "items": []
+  },
+  "advice": [
+    {
+      "id": "find-the-edge",
+      "title": "Снять один предмет у окна",
+      "why": "Сравни кадр у окна и в метре от него: как меняются край тени и объём?",
+      "minutes": 15,
+      "kind": "quick"
+    },
+    {
+      "id": "test-the-loop",
+      "title": "Проверить шов 3D-лупа",
+      "why": "Сравни кадры в начале и конце цикла при одинаковой камере. Движение должно совпасть без скачка.",
+      "minutes": 15,
+      "kind": "growth"
+    }
+  ],
+  "quote": {
+    "text": "Ничто так не мучительно для человеческого разума, как внезапная и резкая перемена.",
+    "original": "Nothing is so painful to the human mind as a great and sudden change.",
+    "author": "Мэри Шелли",
+    "work": "Франкенштейн",
+    "context": "Виктор замечает, что после резкой перемены привычный пейзаж воспринимается иначе. Перевод редакции.",
+    "refs": [
+      "shelley"
+    ]
+  },
+  "highlights": [
+    {
+      "section": "news",
+      "id": "mpk-948-detour",
+      "title": "Автобус 948 меняет маршрут"
+    },
+    {
+      "section": "learn",
+      "id": "three-instanced-phase",
+      "title": "Волна в Three.js: сдвиг фазы на GPU"
+    },
+    {
+      "section": "evening",
+      "id": "charge-2022",
+      "title": "Заряд"
+    }
+  ]
+}

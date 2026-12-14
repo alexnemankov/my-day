@@ -1,0 +1,179 @@
+{
+  "v": 1,
+  "date": "2026-12-14",
+  "revision": "1531-f1beb916",
+  "sources": {
+    "irodori": {
+      "title": "Иродори: японский для жизни в Японии. Урок 1",
+      "publisher": "The Japan Foundation",
+      "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L01.pdf",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:48:00+01:00"
+    },
+    "three-phase": {
+      "title": "InstancedBufferAttribute",
+      "publisher": "Three.js",
+      "url": "https://threejs.org/docs/pages/InstancedBufferAttribute.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T11:10:19+01:00"
+    },
+    "three-example": {
+      "title": "WebGL buffer geometry instancing",
+      "publisher": "Three.js",
+      "url": "https://threejs.org/examples/webgl_buffergeometry_instancing.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T15:31:37+01:00"
+    },
+    "three-measure": {
+      "title": "WebGLRenderer и статистика рендера",
+      "publisher": "Three.js",
+      "url": "https://threejs.org/docs/pages/WebGLRenderer.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T11:10:19+01:00"
+    }
+  },
+  "course": {
+    "id": "three-instanced-phase",
+    "category": "course",
+    "title": "Бесшовная 3D-волна в Three.js",
+    "summary": "Практикум для тех, кто уже работает с Three.js и GLSL: 400 одинаковых 3D-плиток, свой сдвиг фазы для каждой и один общий таймер в шейдере.",
+    "why": "Подходит для технических сцен и моушен-лупов: можно двигать сетку деталей, не обновляя сотни матриц на CPU каждый кадр.",
+    "refs": [
+      "three-example",
+      "three-phase",
+      "three-measure"
+    ],
+    "url": "https://threejs.org/examples/webgl_buffergeometry_instancing.html",
+    "language": "Английский источник, задание на русском",
+    "level": "Продвинутый: Three.js и основы GLSL",
+    "minutes": 40,
+    "outcome": "За 40 минут соберёшь шестисекундную волну из 400 плиток и сравнишь число вызовов отрисовки у инстансов и отдельных объектов.",
+    "exercise": "Собери сетку 20 × 20. Запиши фазу каждой плитки по координатам в InstancedBufferAttribute. В вершинном шейдере смещай плитки через sin(2πt/6 + phase); на кадре меняй только uniform времени. Сравни кадры при t = 0 и t = 6, затем сравни renderer.info.render.calls с вариантом из 400 отдельных Mesh. Камера, материалы и настройки должны совпадать.",
+    "detail": "Бесплатный самостоятельный модуль: открытый пример и документация Three.js, без регистрации и сертификата. Оценка времени включает упражнение. При сравнении отключи тени и дополнительные проходы, чтобы замерить вклад самой сетки.",
+    "image": {
+      "alt": "Изометрическая сетка 20 × 20: высота плиток образует волну с фазовым сдвигом.",
+      "width": 960,
+      "height": 400,
+      "variants": [
+        {
+          "src": "assets/media/02d2d003e54a6a6bf147aa9902ca947f52b11f4267f77b6b23eb6dce1e8a9947/640.webp",
+          "width": 640,
+          "type": "image/webp"
+        },
+        {
+          "src": "assets/media/02d2d003e54a6a6bf147aa9902ca947f52b11f4267f77b6b23eb6dce1e8a9947/960.webp",
+          "width": 960,
+          "type": "image/webp"
+        }
+      ],
+      "credit": "Схема результата упражнения, «Мой день»."
+    }
+  },
+  "lessons": [
+    {
+      "id": "pl-later",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A2–B1",
+      "title": "Как перенести встречу на другой час",
+      "story": "За пять минут потренируй короткое сообщение о переносе. Разминка: спроси, где ближайшая остановка, используя przystanek.",
+      "words": [
+        {
+          "term": "przełożyć spotkanie",
+          "translation": "перенести встречу"
+        },
+        {
+          "term": "czy pasowałaby godzina…?",
+          "translation": "подошло бы время…?"
+        },
+        {
+          "term": "trochę później",
+          "translation": "немного позже"
+        },
+        {
+          "term": "dam znać",
+          "translation": "дам знать"
+        },
+        {
+          "term": "dziękuję za elastyczność",
+          "translation": "спасибо, что пошли навстречу"
+        }
+      ],
+      "rule": "Для нового времени удобно использовать przełożyć na + время. Не путай na jutro (на завтра) с do jutra (до завтра).",
+      "dialogue": [
+        "Czy możemy przełożyć spotkanie na jutro?",
+        "Jasne. Czy pasowałaby godzina dziesiąta?",
+        "Tak, dziękuję za elastyczność."
+      ],
+      "exercise": "Спроси, можно ли перенести встречу на пятницу.",
+      "answer": "Czy możemy przełożyć spotkanie na piątek?",
+      "refs": []
+    },
+    {
+      "id": "en-trade-offs",
+      "track": "en",
+      "language": "Английский",
+      "level": "B2–C1",
+      "title": "Как объяснить компромисс без оправданий",
+      "story": "Пять минут: объясни, что улучшит изменение кадра и чем придётся за это заплатить.",
+      "words": [
+        {
+          "term": "the trade-off is…",
+          "translation": "обратная сторона в том, что…"
+        },
+        {
+          "term": "at the expense of…",
+          "translation": "в ущерб…"
+        },
+        {
+          "term": "I'd lean toward…",
+          "translation": "я бы скорее выбрал…"
+        }
+      ],
+      "rule": "I’d lean toward передаёт предпочтение, а не окончательное решение. At the expense of называет то, чем жертвуешь.",
+      "dialogue": [
+        "I'd lean toward a wider shot.",
+        "What's the trade-off?",
+        "It gives the action more context at the expense of facial detail."
+      ],
+      "exercise": "Ответь вслух: would you show the whole scene or focus on a detail, and why?",
+      "answer": "I'd lean toward a close-up. The trade-off is that viewers won't see how the parts fit together.",
+      "refs": []
+    },
+    {
+      "id": "ja-greetings",
+      "track": "discovery",
+      "language": "Японский",
+      "level": "A0",
+      "title": "Японский с нуля: три приветствия",
+      "story": "За три минуты выучи приветствия на разное время суток. В こんにちは последняя хирагана は читается как wa, хотя отдельно её обычно читают ha.",
+      "words": [
+        {
+          "term": "おはようございます",
+          "translation": "доброе утро, вежливо",
+          "pronunciation": "ohayō gozaimasu"
+        },
+        {
+          "term": "こんにちは",
+          "translation": "добрый день",
+          "pronunciation": "konnichiwa"
+        },
+        {
+          "term": "こんばんは",
+          "translation": "добрый вечер",
+          "pronunciation": "konbanwa"
+        }
+      ],
+      "rule": "Форма おはようございます уместна в вежливой обстановке; おはよう — разговорный вариант с близкими.",
+      "dialogue": [
+        "A: こんにちは。",
+        "B: こんにちは。"
+      ],
+      "exercise": "Как поздороваться вечером?",
+      "answer": "こんばんは。 (konbanwa)",
+      "refs": [
+        "irodori"
+      ]
+    }
+  ]
+}

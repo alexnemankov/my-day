@@ -1,0 +1,387 @@
+{
+  "v": 1,
+  "date": "2026-12-14",
+  "revision": "1531-f1beb916",
+  "sources": {
+    "playtime": {
+      "title": "PlayTime",
+      "publisher": "Criterion",
+      "url": "https://www.criterion.com/films/651-playtime",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T15:31:37+01:00"
+    },
+    "tatireview": {
+      "title": "Эссе о Playtime",
+      "publisher": "Criterion",
+      "url": "https://www.criterion.com/current/posts/115-playtime",
+      "kind": "review",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "charge": {
+      "title": "Charge Premiere",
+      "publisher": "Blender Studio",
+      "url": "https://studio.blender.org/blog/charge-premiere/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "chargecredits": {
+      "title": "Charge: титры",
+      "publisher": "Blender Studio",
+      "url": "https://studio.blender.org/projects/charge/pages/credits/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "heron": {
+      "title": "The Boy and the Heron",
+      "publisher": "GKIDS",
+      "url": "https://gkids.com/films/the-boy-and-the-heron/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "heronreview": {
+      "title": "Рецензия на «Мальчика и птицу»",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/film/2023/dec/24/the-boy-and-the-heron-review-overplotted-miyazaki-still-delights",
+      "kind": "review",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "micro": {
+      "title": "Microcosmos",
+      "publisher": "Каннский кинофестиваль",
+      "url": "https://www.festival-cannes.com/en/f/microcosmos-le-peuple-de-l-herbe/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "microprod": {
+      "title": "Microcosmos",
+      "publisher": "Galatée Films",
+      "url": "https://galateefilms.com/en/film/microcosmos/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "microreview": {
+      "title": "Discovering Splendors in the Grass",
+      "publisher": "Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1996-10-11-ca-52606-story.html",
+      "kind": "review",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "psalm": {
+      "title": "A Psalm for the Wild-Built",
+      "publisher": "Macmillan",
+      "url": "https://us.macmillan.com/books/9781250236227/apsalmforthewildbuilt/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "psalmreview": {
+      "title": "Рецензия на A Psalm for the Wild-Built",
+      "publisher": "Los Angeles Public Library",
+      "url": "https://www.lapl.org/bn/node/47193",
+      "kind": "review",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "nimona": {
+      "title": "Nimona",
+      "publisher": "National Book Foundation",
+      "url": "https://www.nationalbook.org/books/nimona/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "nimonareview": {
+      "title": "Рецензия на Nimona",
+      "publisher": "Kirkus Reviews",
+      "url": "https://www.kirkusreviews.com/book-reviews/nd-stevenson/nimona/",
+      "kind": "review",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "witch": {
+      "title": "Witch Hat Atelier, том 1",
+      "publisher": "Kodansha",
+      "url": "https://kodansha.us/series/witch-hat-atelier/volume-1/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:49:00+01:00"
+    },
+    "playtime-1967-artwork": {
+      "title": "Обложка издания PlayTime",
+      "publisher": "The Criterion Collection · обложка",
+      "url": "https://www.criterion.com/films/651-playtime",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T11:18:31+01:00"
+    },
+    "charge-poster": {
+      "title": "Официальный постер Charge",
+      "publisher": "Blender Studio · оригинальный постер",
+      "url": "https://commons.wikimedia.org/wiki/File:Charge-movie_poster.jpg",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T15:31:37+01:00"
+    },
+    "charge-poster-license": {
+      "title": "Лицензия постера: CC BY 4.0",
+      "publisher": "Creative Commons · CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T11:18:31+01:00"
+    },
+    "boy-heron-2023-artwork": {
+      "title": "Официальный постер «Мальчик и птица»",
+      "publisher": "GKIDS · постер",
+      "url": "https://gkids.com/2023/11/13/tickets-on-sale-now-for-hayao-miyazakis-the-boy-and-the-heron/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T11:18:31+01:00"
+    },
+    "microcosmos-1996-artwork": {
+      "title": "Прокатный постер «Микрокосмос»",
+      "publisher": "CineImage · постер",
+      "url": "https://www.cineimage.ch/film/microcosmos/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T11:18:31+01:00"
+    },
+    "psalm-wild-built-2021-artwork": {
+      "title": "Обложка печатного издания",
+      "publisher": "Macmillan / Tordotcom · обложка",
+      "url": "https://us.macmillan.com/books/9781250236227/apsalmforthewildbuilt/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T11:18:31+01:00"
+    },
+    "nimona-2015-comic-artwork": {
+      "title": "Обложка издания HarperTeen",
+      "publisher": "National Book Foundation · обложка",
+      "url": "https://www.nationalbook.org/books/nimona/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T11:18:31+01:00"
+    },
+    "witch-hat-atelier-v1-artwork": {
+      "title": "Официальная обложка первого тома",
+      "publisher": "Kodansha · обложка",
+      "url": "https://kodansha.us/series/witch-hat-atelier/volume-1/",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T11:18:31+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "playtime-1967",
+      "category": "film",
+      "title": "Время развлечений",
+      "originalTitle": "PlayTime",
+      "year": 1967,
+      "creators": [
+        "Жак Тати"
+      ],
+      "genres": [
+        "Комедия"
+      ],
+      "minutes": 123,
+      "summary": "Месье Юло пытается найти дорогу в Париже из стекла и металла. В этой городской комедии шутка нередко происходит на краю кадра, пока в центре ничего особенного не случается.",
+      "why": "Выбери, за кем следить: Тати редко подсказывает, где именно будет смешно.",
+      "watchFor": "В стеклянных дверях ищи отражения, которые не совпадают с тем, что находится прямо перед камерой.",
+      "refs": [
+        "playtime",
+        "tatireview",
+        "playtime-1967-artwork"
+      ],
+      "critics": {
+        "summary": "В эссе Criterion отмечено, что Тати стремился раздвинуть границы обычного фильма и сделать зрелище, где каждое действие в кадре заслуживает внимания.",
+        "refs": [
+          "tatireview"
+        ]
+      }
+    },
+    {
+      "id": "charge-2022",
+      "category": "animation",
+      "title": "Заряд",
+      "originalTitle": "Charge",
+      "year": 2022,
+      "creators": [
+        "Хьяльти Хьяульмарссон"
+      ],
+      "genres": [
+        "Научная фантастика",
+        "3D-анимация"
+      ],
+      "minutes": 3,
+      "formatInfo": "Короткометражка Blender Studio, около 3 минут",
+      "summary": "В технологическом комплексе человек с футуристическим источником питания сталкивается с машиной. Историю рассказывают свет, движение и звук.",
+      "why": "За один короткий просмотр можно разобрать, как монтаж держит направление движения без диалога.",
+      "watchFor": "В тёмных сценах попробуй угадать, куда продолжится движение, по блику ещё до появления персонажа.",
+      "refs": [
+        "charge",
+        "chargecredits",
+        "charge-poster",
+        "charge-poster-license"
+      ],
+      "critics": null,
+      "video": {
+        "provider": "youtube",
+        "url": "https://www.youtube.com/watch?v=UXqq0ZvbOnk",
+        "id": "UXqq0ZvbOnk"
+      },
+      "image": {
+        "alt": "Вертикальный постер CHARGE: герои и роботы фильма на синем фоне.",
+        "width": 960,
+        "height": 1358,
+        "variants": [
+          {
+            "src": "assets/media/5051fa6b91e9da7c02d8143ed51661220c062d89c7e65c88f3746aec2ac6397b/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/5051fa6b91e9da7c02d8143ed51661220c062d89c7e65c88f3746aec2ac6397b/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "credit": "Официальный постер CHARGE: Blender Studio, Энди Горальчик. CC BY 4.0. Уменьшен, без обрезки.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charge-movie_poster.jpg"
+      }
+    },
+    {
+      "id": "boy-heron-2023",
+      "category": "anime",
+      "title": "Мальчик и птица",
+      "originalTitle": "君たちはどう生きるか",
+      "year": 2023,
+      "creators": [
+        "Хаяо Миядзаки"
+      ],
+      "genres": [
+        "Фэнтези",
+        "Приключения"
+      ],
+      "minutes": 124,
+      "formatInfo": "Полнометражное аниме",
+      "summary": "Махито переезжает в провинцию после гибели матери. Настойчивая серая цапля приводит его к башне, где привычные правила мира перестают работать.",
+      "why": "Подойдёт, если хочется сказки, которая оставляет место неоднозначности и молчанию.",
+      "watchFor": "До появления фантастики посмотри, как Махито движется и на что почти не реагирует.",
+      "refs": [
+        "heron",
+        "heronreview",
+        "boy-heron-2023-artwork"
+      ],
+      "critics": {
+        "summary": "В The Guardian отмечают изобретательность и красоту отдельных эпизодов, хотя плотный сюжет временами мешает за ними следить.",
+        "refs": [
+          "heronreview"
+        ]
+      },
+      "video": {
+        "provider": "link",
+        "url": "https://gkids.com/films/the-boy-and-the-heron/"
+      }
+    },
+    {
+      "id": "microcosmos-1996",
+      "category": "documentary",
+      "title": "Микрокосмос",
+      "originalTitle": "Microcosmos, le peuple de l'herbe",
+      "year": 1996,
+      "creators": [
+        "Клод Нюридзани",
+        "Мари Перенну"
+      ],
+      "genres": [
+        "Документальное кино",
+        "Природа"
+      ],
+      "minutes": 75,
+      "summary": "Обычный луг превращается в лабиринт, если опустить камеру к земле. Муравьи, жуки и улитки становятся героями небольших сцен почти без слов.",
+      "why": "Стоит посмотреть ради масштаба: капля воды здесь способна стать целым событием.",
+      "watchFor": "Обрати внимание на звук в самых тесных крупных планах: он часто подсказывает, что именно движется.",
+      "refs": [
+        "micro",
+        "microprod",
+        "microreview",
+        "microcosmos-1996-artwork"
+      ],
+      "critics": {
+        "summary": "Рецензия Los Angeles Times отмечает, что фильм не просто показывает редкие крупные планы, а превращает наблюдение за повседневной жизнью насекомых в зрелище.",
+        "refs": [
+          "microreview"
+        ]
+      }
+    },
+    {
+      "id": "psalm-wild-built-2021",
+      "category": "book",
+      "title": "Псалом для диких машин",
+      "originalTitle": "A Psalm for the Wild-Built",
+      "year": 2021,
+      "creators": [
+        "Бекки Чамберс"
+      ],
+      "genres": [
+        "Научная фантастика",
+        "Соларпанк"
+      ],
+      "formatInfo": "Повесть, 160 страниц в издании Tordotcom; первая книга цикла «Монах и робот».",
+      "summary": "Странствующий чайный монах встречает робота, хотя люди давно не видели их рядом с собой. Вопрос робота о том, что нужно людям, оказывается труднее, чем кажется.",
+      "why": "Спокойное чтение о будущем, в котором технологии не обязаны быть врагом или спасителем.",
+      "watchFor": "Сравни, что каждый из собеседников считает достаточным основанием для отдыха.",
+      "refs": [
+        "psalm",
+        "psalmreview",
+        "psalm-wild-built-2021-artwork"
+      ],
+      "critics": {
+        "summary": "Рецензия библиотеки Лос-Анджелеса выделяет умиротворённый тон и надежду в разговоре о предназначении.",
+        "refs": [
+          "psalmreview"
+        ]
+      }
+    },
+    {
+      "id": "nimona-2015-comic",
+      "category": "comic",
+      "title": "Нимона",
+      "originalTitle": "Nimona",
+      "year": 2015,
+      "creators": [
+        "Н. Д. Стивенсон"
+      ],
+      "genres": [
+        "Графический роман",
+        "Фэнтези"
+      ],
+      "formatInfo": "Самостоятельный графический роман, основанный на веб-комиксе.",
+      "summary": "Оборотень Нимона предлагает свою помощь официальному злодею королевства. По мере развития их союза становится всё труднее верить готовым ярлыкам «герой» и «злодей».",
+      "why": "Простой рисунок и резкие смены тона не дают истории застрять в пародии.",
+      "watchFor": "Заметь, как поза Нимоны меняет смысл реплики, даже когда форма персонажа остаётся прежней.",
+      "refs": [
+        "nimona",
+        "nimonareview",
+        "nimona-2015-comic-artwork"
+      ],
+      "critics": {
+        "summary": "Kirkus Reviews особенно выделяет озорную героиню и то, как Стивенсон смешивает рыцарское фэнтези с фантастической наукой.",
+        "refs": [
+          "nimonareview"
+        ]
+      }
+    },
+    {
+      "id": "witch-hat-atelier-v1",
+      "category": "manga",
+      "title": "Ателье колдовских колпаков, том 1",
+      "originalTitle": "とんがり帽子のアトリエ",
+      "year": 2019,
+      "creators": [
+        "Камомэ Сирахама"
+      ],
+      "genres": [
+        "Фэнтези",
+        "Манга"
+      ],
+      "formatInfo": "Том 1; указан год английского цифрового издания Kodansha.",
+      "summary": "Коко мечтает стать ведьмой, хотя уверена, что магия доступна только избранным. Встреча с волшебником заставляет её иначе взглянуть на то, как устроено колдовство.",
+      "why": "Удачный выбор, если хочется разглядывать страницы, а не только следить за фабулой.",
+      "watchFor": "Проследи, как рамки панелей и декоративные линии ведут глаз к следующему жесту.",
+      "refs": [
+        "witch",
+        "witch-hat-atelier-v1-artwork"
+      ],
+      "critics": null
+    }
+  ]
+}

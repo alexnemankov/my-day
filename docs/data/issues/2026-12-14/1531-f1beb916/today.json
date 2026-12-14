@@ -1,0 +1,150 @@
+{
+  "v": 1,
+  "date": "2026-12-14",
+  "revision": "1531-f1beb916",
+  "sources": {
+    "forecast": {
+      "title": "Почасовой прогноз на 14 декабря",
+      "publisher": "Weather Underground",
+      "url": "https://www.wunderground.com/hourly/pl/wroc%C5%82aw/IWROCA153/date/2026-12-14",
+      "kind": "weather",
+      "checkedAt": "2026-12-14T15:31:37+01:00"
+    },
+    "shelley": {
+      "title": "Frankenstein, глава 23",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/84/84-h/84-h",
+      "kind": "primary",
+      "checkedAt": "2026-12-14T10:50:00+01:00"
+    }
+  },
+  "greeting": "Добрый день",
+  "brief": "Автобус 948 с сегодняшнего дня идёт в объезд. Для практики: шестисекундная 3D-волна из 400 плиток в Three.js. На вечер — «Заряд» от Blender Studio: посмотри, как свет показывает направление движения.",
+  "focus": "Собрать 3D-волну и проверить, виден ли шов",
+  "weather": {
+    "status": "ok",
+    "city": "Вроцлав",
+    "asOf": "2026-12-14T15:31:37+01:00",
+    "tempC": -1,
+    "feelsC": null,
+    "condition": "cloudy",
+    "sunrise": "2026-12-14T07:48:00+01:00",
+    "sunset": "2026-12-14T15:44:00+01:00",
+    "hours": [
+      {
+        "at": "2026-12-14T16:00:00+01:00",
+        "tempC": -2,
+        "condition": "cloudy",
+        "precipPct": 2,
+        "windKmh": 9
+      },
+      {
+        "at": "2026-12-14T17:00:00+01:00",
+        "tempC": -2,
+        "condition": "clear",
+        "precipPct": 2,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-14T18:00:00+01:00",
+        "tempC": -3,
+        "condition": "cloudy",
+        "precipPct": 3,
+        "windKmh": 7
+      },
+      {
+        "at": "2026-12-14T19:00:00+01:00",
+        "tempC": -3,
+        "condition": "cloudy",
+        "precipPct": 3,
+        "windKmh": 5
+      },
+      {
+        "at": "2026-12-14T20:00:00+01:00",
+        "tempC": -3,
+        "condition": "cloudy",
+        "precipPct": 3,
+        "windKmh": 4
+      },
+      {
+        "at": "2026-12-14T21:00:00+01:00",
+        "tempC": -3,
+        "condition": "cloudy",
+        "precipPct": 3,
+        "windKmh": 4
+      },
+      {
+        "at": "2026-12-14T22:00:00+01:00",
+        "tempC": -3,
+        "condition": "cloudy",
+        "precipPct": 4,
+        "windKmh": 4
+      },
+      {
+        "at": "2026-12-14T23:00:00+01:00",
+        "tempC": -3,
+        "condition": "cloudy",
+        "precipPct": 8,
+        "windKmh": 5
+      }
+    ],
+    "tips": [
+      "Для вечерней прогулки в 16:00–18:00: −2…−3 °C, вероятность осадков 2–3%. К 18:00 ощущается как −5 °C.",
+      "Закат в 15:44. После него для прогулки удобнее выбрать освещённый маршрут."
+    ],
+    "refs": [
+      "forecast"
+    ]
+  },
+  "calendar": {
+    "status": "unavailable",
+    "items": []
+  },
+  "plans": {
+    "status": "unavailable",
+    "items": []
+  },
+  "advice": [
+    {
+      "id": "find-the-edge",
+      "title": "Снять один предмет у окна",
+      "why": "Сравни кадр у окна и в метре от него: как меняются край тени и объём?",
+      "minutes": 15,
+      "kind": "quick"
+    },
+    {
+      "id": "test-the-loop",
+      "title": "Проверить шов 3D-лупа",
+      "why": "Сравни кадры в начале и конце цикла при одинаковой камере. Движение должно совпасть без скачка.",
+      "minutes": 15,
+      "kind": "growth"
+    }
+  ],
+  "quote": {
+    "text": "Ничто так не мучительно для человеческого разума, как внезапная и резкая перемена.",
+    "original": "Nothing is so painful to the human mind as a great and sudden change.",
+    "author": "Мэри Шелли",
+    "work": "Франкенштейн",
+    "context": "Виктор замечает, что после резкой перемены привычный пейзаж воспринимается иначе. Перевод редакции.",
+    "refs": [
+      "shelley"
+    ]
+  },
+  "highlights": [
+    {
+      "section": "news",
+      "id": "mpk-948-detour",
+      "title": "Автобус 948: объезд с 14 декабря"
+    },
+    {
+      "section": "learn",
+      "id": "three-instanced-phase",
+      "title": "3D-волна в Three.js за 40 минут"
+    },
+    {
+      "section": "evening",
+      "id": "charge-2022",
+      "title": "«Заряд»: как свет ведёт взгляд"
+    }
+  ]
+}

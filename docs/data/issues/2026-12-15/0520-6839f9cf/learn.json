@@ -1,0 +1,177 @@
+{
+  "v": 1,
+  "date": "2026-12-15",
+  "revision": "0520-6839f9cf",
+  "sources": {
+    "adobe-trap": {
+      "title": "Trap colors between objects in Illustrator",
+      "publisher": "Adobe",
+      "url": "https://helpx.adobe.com/illustrator/desktop/manage-colors/apply-transparency-and-blending/trap-colors-between-objects.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:19:09+01:00"
+    },
+    "inkscape-path": {
+      "title": "Boolean Operations",
+      "publisher": "Inkscape",
+      "url": "https://inkscape-manuals.readthedocs.io/en/latest/boolean-operations.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:19:09+01:00"
+    },
+    "irodori-2": {
+      "title": "Иродори. Урок 2: Извините, не совсем понимаю",
+      "publisher": "The Japan Foundation",
+      "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L02.pdf",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:19:09+01:00"
+    },
+    "irodori-2-audio": {
+      "title": "Иродори. Аудио к уроку 2",
+      "publisher": "The Japan Foundation",
+      "url": "https://www.irodori.jpf.go.jp/starter/audio/lesson02.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:19:09+01:00"
+    }
+  },
+  "course": {
+    "id": "two-ink-trapping",
+    "category": "course",
+    "title": "Двухцветный принт без белых щелей",
+    "summary": "Собери две векторные красочные формы для трафаретной печати. Добавь треппинг, то есть узкий перехлёст на стыках, и проверь макет на смещении одного слоя.",
+    "why": "На экране края сходятся идеально. На печати доли миллиметра смещения могут открыть ткань между цветами.",
+    "refs": [
+      "inkscape-path",
+      "adobe-trap"
+    ],
+    "url": "https://inkscape-manuals.readthedocs.io/en/latest/boolean-operations.html",
+    "language": "Источники на английском, задание на русском",
+    "level": "Средний: векторные контуры и слои",
+    "minutes": 35,
+    "outcome": "Два отдельных векторных слоя и сравнение стыка без перехлёста и с ним при смещении на 0,25 мм.",
+    "exercise": "На странице в миллиметрах собери оранжевый силуэт и тёмную вставку. Сохрани слой тёмной краски. Из светлого слоя вычти копию вставки через Path → Difference. Во второй версии перед вычитанием уменьши контур копии внутрь на 0,3 мм по нормали к стыку, чтобы светлая краска немного заходила под тёмную. Смести тёмный слой на 0,25 мм вправо, затем влево, и сравни, где проступает цвет ткани. Посмотри каждый слой по отдельности.",
+    "detail": "Самостоятельный практикум: Inkscape и руководство доступны бесплатно, без регистрации и сертификата. Значения 0,25 и 0,3 мм нужны только для симуляции; допуск и порядок красок для тиража уточни в типографии. Схема показывает стык условно, не в масштабе.",
+    "image": {
+      "alt": "Слева между оранжевой и зелёной красками видна светлая щель. Справа её перекрывает узкая полоса наложения красок.",
+      "width": 960,
+      "height": 400,
+      "variants": [
+        {
+          "src": "assets/media/886febf132fe706d0ea5038488b14226b044a82b537c51f0a6f9b646f5ddbc5b/640.webp",
+          "width": 640,
+          "type": "image/webp"
+        },
+        {
+          "src": "assets/media/886febf132fe706d0ea5038488b14226b044a82b537c51f0a6f9b646f5ddbc5b/960.webp",
+          "width": 960,
+          "type": "image/webp"
+        }
+      ],
+      "credit": "Оригинальная схема упражнения, «Мой день»."
+    }
+  },
+  "lessons": [
+    {
+      "id": "pl-pickup-window",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A2–B1",
+      "title": "Согласуй окно для передачи",
+      "story": "Вчера было przełożyć na jutro («перенести на завтра»). Сегодня уточни, в какой промежуток удобно встретиться, и договорись о коротком сообщении перед выходом.",
+      "words": [
+        {
+          "term": "między dziesiątą a jedenastą",
+          "translation": "между десятью и одиннадцатью"
+        },
+        {
+          "term": "około południa",
+          "translation": "около полудня"
+        },
+        {
+          "term": "czy ta pora pasuje?",
+          "translation": "подходит ли это время?"
+        },
+        {
+          "term": "daj znać wcześniej",
+          "translation": "предупреди заранее"
+        },
+        {
+          "term": "będę na miejscu",
+          "translation": "я буду на месте"
+        }
+      ],
+      "rule": "Для интервала говори między… a…: między dziesiątą a jedenastą. Для приблизительного времени используй około + родительный падеж: około jedenastej, не około jedenastą.",
+      "dialogue": [
+        "Będę na miejscu między dziesiątą a jedenastą. Czy ta pora pasuje?",
+        "Tak. Dam znać dziesięć minut wcześniej."
+      ],
+      "exercise": "Скажи: «Я буду на месте около одиннадцати. Подходит ли это время?»",
+      "answer": "Będę na miejscu około jedenastej. Czy ta pora pasuje?",
+      "refs": []
+    },
+    {
+      "id": "en-plate-feedback",
+      "track": "en",
+      "language": "Английский",
+      "level": "B2–C1",
+      "title": "Дай конкретный отзыв о правке",
+      "story": "Пять минут на рабочий комментарий: что не читается, какая правка нужна и что должно остаться как есть.",
+      "words": [
+        {
+          "term": "it gets lost at a glance",
+          "translation": "это не считывается с первого взгляда"
+        },
+        {
+          "term": "I’d tighten up the spacing",
+          "translation": "я бы уменьшил интервалы"
+        },
+        {
+          "term": "keep the hierarchy intact",
+          "translation": "сохранить иерархию"
+        }
+      ],
+      "rule": "Tighten up the spacing значит уплотнить расстояния между элементами. Если речь только о расстоянии между двумя объектами, проще сказать reduce the gap between them.",
+      "dialogue": [
+        "How does the layout read on mobile?",
+        "The subtitle gets lost at a glance. I’d tighten up the spacing, but keep the hierarchy intact."
+      ],
+      "exercise": "Ответь вслух: What would you change on a small screen, and what would you keep? Используй две фразы из урока.",
+      "answer": "The subtitle gets lost at a glance. I’d tighten up the spacing above it but keep the hierarchy intact.",
+      "refs": []
+    },
+    {
+      "id": "ja-ask-repeat",
+      "track": "discovery",
+      "language": "Японский",
+      "level": "A0",
+      "title": "Японский: попроси повторить",
+      "story": "Вчера ты выучил こんにちは (konnichiwa). Сегодня после приветствия можно попросить собеседника повторить. すみません помогает вежливо привлечь внимание.",
+      "words": [
+        {
+          "term": "すみません",
+          "translation": "извините, простите",
+          "pronunciation": "sumimasen"
+        },
+        {
+          "term": "もう一度",
+          "translation": "ещё раз",
+          "pronunciation": "mō ichido"
+        },
+        {
+          "term": "お願いします",
+          "translation": "пожалуйста, прошу",
+          "pronunciation": "onegaishimasu"
+        }
+      ],
+      "rule": "Фраза もう一度お願いします вежливо просит повторить. Черта над ō в транскрипции показывает долгий гласный.",
+      "dialogue": [
+        "A: こんにちは。",
+        "B: すみません、もう一度お願いします。"
+      ],
+      "exercise": "Как вежливо сказать «Извините, ещё раз, пожалуйста»?",
+      "answer": "すみません、もう一度お願いします。 (Sumimasen, mō ichido onegaishimasu.)",
+      "refs": [
+        "irodori-2",
+        "irodori-2-audio"
+      ]
+    }
+  ]
+}

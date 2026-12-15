@@ -1,0 +1,229 @@
+{
+  "v": 1,
+  "date": "2026-12-15",
+  "revision": "0520-6839f9cf",
+  "sources": {
+    "forecast": {
+      "title": "Почасовой прогноз на 15 декабря",
+      "publisher": "Weather Underground",
+      "url": "https://www.wunderground.com/hourly/pl/wroc%C5%82aw/IWROCA153/date/2026-12-15",
+      "kind": "weather",
+      "checkedAt": "2026-12-15T05:20:24+01:00"
+    },
+    "imgw-city": {
+      "title": "Городское предупреждение о замерзающих осадках",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/dla-mieszkanca/alert-imgw-dla-wroclawia-we-wtorek-15-grudnia-na-ulicach-moze-byc-slisko",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:24+01:00",
+      "publishedAt": "2026-12-14"
+    },
+    "alice": {
+      "title": "Alice’s Adventures in Wonderland, глава XII",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/11/11-h/11-h.htm",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:24+01:00"
+    }
+  },
+  "greeting": "Доброе утро",
+  "brief": "Во Вроцлаве утром возможен гололёд, ближе к полудню температура поднимется до +3 °C. В выпуске: двухцветный принт без белых щелей и «Синтел» на вечер.",
+  "focus": "Проверить, читается ли форма с первого взгляда",
+  "weather": {
+    "status": "ok",
+    "city": "Вроцлав",
+    "asOf": "2026-12-15T05:20:24+01:00",
+    "tempC": -1,
+    "feelsC": null,
+    "condition": "rain",
+    "sunrise": "2026-12-15T07:48:00+01:00",
+    "sunset": "2026-12-15T15:44:00+01:00",
+    "hours": [
+      {
+        "at": "2026-12-15T06:00:00+01:00",
+        "tempC": 0,
+        "precipPct": 59,
+        "windKmh": 8,
+        "condition": "rain"
+      },
+      {
+        "at": "2026-12-15T07:00:00+01:00",
+        "tempC": 0,
+        "precipPct": 30,
+        "windKmh": 6,
+        "condition": "rain"
+      },
+      {
+        "at": "2026-12-15T08:00:00+01:00",
+        "tempC": 1,
+        "precipPct": 24,
+        "windKmh": 8,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-15T09:00:00+01:00",
+        "tempC": 1,
+        "precipPct": 12,
+        "windKmh": 8,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-15T10:00:00+01:00",
+        "tempC": 2,
+        "precipPct": 24,
+        "windKmh": 8,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-15T11:00:00+01:00",
+        "tempC": 3,
+        "precipPct": 12,
+        "windKmh": 10,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-15T12:00:00+01:00",
+        "tempC": 3,
+        "precipPct": 22,
+        "windKmh": 10,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-15T13:00:00+01:00",
+        "tempC": 3,
+        "precipPct": 35,
+        "windKmh": 10,
+        "condition": "rain"
+      },
+      {
+        "at": "2026-12-15T14:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 35,
+        "windKmh": 10,
+        "condition": "rain"
+      },
+      {
+        "at": "2026-12-15T15:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 24,
+        "windKmh": 10,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-15T16:00:00+01:00",
+        "tempC": 5,
+        "precipPct": 17,
+        "windKmh": 10,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-15T17:00:00+01:00",
+        "tempC": 5,
+        "precipPct": 22,
+        "windKmh": 10,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-15T18:00:00+01:00",
+        "tempC": 5,
+        "precipPct": 35,
+        "windKmh": 11,
+        "condition": "rain"
+      },
+      {
+        "at": "2026-12-15T19:00:00+01:00",
+        "tempC": 6,
+        "precipPct": 37,
+        "windKmh": 11,
+        "condition": "rain"
+      },
+      {
+        "at": "2026-12-15T20:00:00+01:00",
+        "tempC": 6,
+        "precipPct": 35,
+        "windKmh": 13,
+        "condition": "rain"
+      },
+      {
+        "at": "2026-12-15T21:00:00+01:00",
+        "tempC": 6,
+        "precipPct": 24,
+        "windKmh": 13,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-15T22:00:00+01:00",
+        "tempC": 6,
+        "precipPct": 49,
+        "windKmh": 13,
+        "condition": "rain"
+      },
+      {
+        "at": "2026-12-15T23:00:00+01:00",
+        "tempC": 6,
+        "precipPct": 35,
+        "windKmh": 13,
+        "condition": "rain"
+      }
+    ],
+    "tips": [
+      "До 09:00 действует предупреждение о замерзающих осадках. На тротуарах и лестницах может быть скользко.",
+      "Если можно выбрать время прогулки, посмотри на 11:00–12:00: около +3 °C, вероятность осадков 12–22%. Для съёмки это также окно с рассеянным дневным светом."
+    ],
+    "refs": [
+      "forecast",
+      "imgw-city"
+    ]
+  },
+  "calendar": {
+    "status": "unavailable",
+    "items": []
+  },
+  "plans": {
+    "status": "unavailable",
+    "items": []
+  },
+  "advice": [
+    {
+      "id": "small-silhouette",
+      "title": "Проверить силуэт на маленьком размере",
+      "why": "Уменьши эскиз до размера иконки. Если силуэт теряется, убери одну деталь и сравни.",
+      "minutes": 10,
+      "kind": "quick"
+    },
+    {
+      "id": "one-print-test",
+      "title": "Проверить совмещение двух красок",
+      "why": "Сравни принт до и после небольшого смещения слоёв: белые щели лучше поймать до печати.",
+      "minutes": 35,
+      "kind": "growth"
+    }
+  ],
+  "quote": {
+    "text": "Начни с начала, продолжай, пока не дойдёшь до конца, и тогда остановись.",
+    "original": "Begin at the beginning, and go on till you come to the end: then stop.",
+    "author": "Льюис Кэрролл, реплика Короля",
+    "work": "Алиса в Стране чудес",
+    "context": "На суде Король объясняет, как читать письмо вслух. Перевод редакции.",
+    "refs": [
+      "alice"
+    ]
+  },
+  "highlights": [
+    {
+      "section": "news",
+      "id": "nasz-wroclaw-maintenance",
+      "title": "Nasz Wrocław: работы после 18:00"
+    },
+    {
+      "section": "learn",
+      "id": "two-ink-trapping",
+      "title": "Двухцветный принт без белых щелей"
+    },
+    {
+      "section": "evening",
+      "id": "sintel-2010",
+      "title": "«Синтел»: дружба и масштаб за 15 минут"
+    }
+  ]
+}

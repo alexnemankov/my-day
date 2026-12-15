@@ -1,0 +1,36 @@
+{
+  "v": 1,
+  "date": "2026-12-15",
+  "revision": "0520-6839f9cf",
+  "sources": {
+    "nasa-dec": {
+      "title": "December 2026 Skywatching Tips",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:24+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "winter-solstice-2026",
+      "category": "science",
+      "title": "Солнцестояние: 21 декабря",
+      "summary": "21 декабря в Северном полушарии будет самая длинная ночь года. NASA объясняет, как наклон земной оси определяет сезонную смену длины дня.",
+      "why": "Удобный повод посмотреть, как меняется дневной свет в одном и том же месте в течение недели.",
+      "refs": [
+        "nasa-dec"
+      ]
+    },
+    {
+      "id": "silhouette-first",
+      "category": "challenge",
+      "title": "Один предмет в трёх силуэтах",
+      "summary": "Возьми простой предмет и набросай его в трёх ракурсах сплошным чёрным пятном. Убери фактуру и фон.",
+      "why": "Так проще найти ракурс, который читается без подписи, до работы над цветом и деталями.",
+      "refs": [],
+      "minutes": 12,
+      "detail": "Покажи три миниатюры рядом и выбери одну, в которой предмет узнаётся быстрее всего."
+    }
+  ]
+}

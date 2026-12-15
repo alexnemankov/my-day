@@ -1,0 +1,392 @@
+{
+  "v": 1,
+  "date": "2026-12-15",
+  "revision": "0520-6839f9cf",
+  "sources": {
+    "perfect": {
+      "title": "Perfect Days: фильм и обложка",
+      "publisher": "Criterion Collection",
+      "url": "https://www.criterion.com/films/34274-perfect-days",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "perfect-pl": {
+      "title": "Perfect Days: польский трейлер",
+      "publisher": "Dolnośląskie Centrum Filmowe",
+      "url": "https://dcf.wroclaw.pl/film/perfect-days/",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "perfect-crit": {
+      "title": "Perfect Days: Where the Light Comes Through",
+      "publisher": "Criterion Collection · Бильге Эбири",
+      "url": "https://www.criterion.com/current/posts/8536-perfect-days-where-the-light-comes-through",
+      "kind": "review",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "sintel": {
+      "title": "Sintel · режиссёр и история проекта",
+      "publisher": "Blender Foundation",
+      "url": "https://durian.blender.org/about/",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "sintel-watch": {
+      "title": "Sintel · официальный полный фильм",
+      "publisher": "Blender",
+      "url": "https://www.youtube.com/watch?v=eRsGyueVLvQ",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "sintel-poster": {
+      "title": "Оригинальный постер Sintel",
+      "publisher": "Blender Foundation / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Sintel_poster.jpg",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "sintel-still": {
+      "title": "Кадр из Sintel · Скейлз",
+      "publisher": "Blender Foundation / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Sintel-screenshot-2.jpg",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "sintel-license": {
+      "title": "Лицензия кадра CC BY 3.0",
+      "publisher": "Creative Commons",
+      "url": "https://creativecommons.org/licenses/by/3.0/",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "oddtaxi": {
+      "title": "ODDTAXI: официальный сайт и арт",
+      "publisher": "ODDTAXI Production Committee",
+      "url": "https://oddtaxi.jp/anime/",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "oddtaxi-story": {
+      "title": "ODDTAXI: эпизоды и создатели",
+      "publisher": "ODDTAXI Production Committee",
+      "url": "https://oddtaxi.jp/anime/story/",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "oddtaxi-trailer": {
+      "title": "ODDTAXI: официальный трейлер",
+      "publisher": "Crunchyroll",
+      "url": "https://www.youtube.com/watch?v=M2dMgps3emY",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "oddtaxi-pl": {
+      "title": "ODDTAXI: польская карточка сериала",
+      "publisher": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/pl/series/G4PH0WPV2/oddtaxi",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "rivers": {
+      "title": "Rivers and Tides: фильм, трейлер и материалы",
+      "publisher": "Piffl Medien",
+      "url": "https://pifflmedien.de/filme/rivers-and-tides/",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "rivers-catalog": {
+      "title": "Rivers and Tides: каталог и титры",
+      "publisher": "German Documentaries",
+      "url": "https://german-documentaries.de/films/rivers-and-tides/",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "rivers-review": {
+      "title": "Рецензия на Rivers and Tides",
+      "publisher": "RogerEbert.com",
+      "url": "https://www.rogerebert.com/reviews/rivers-and-tides-andy-goldsworthy-working-with-time-2003",
+      "kind": "review",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "piranesi": {
+      "title": "Piranesi: обложка и карточка издания",
+      "publisher": "Bloomsbury",
+      "url": "https://www.bloomsbury.com/uk/piranesi-9781526622426/",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "piranesi-review": {
+      "title": "Piranesi: an elegant study in solitude",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/2020/sep/17/piranesi-by-susanna-clarke-review-an-elegant-study-in-solitude",
+      "kind": "review",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "sculptor": {
+      "title": "The Sculptor: обложка и карточка издания",
+      "publisher": "First Second / Macmillan",
+      "url": "https://academic.macmillan.com/academictrade/9781596435735/thesculptor/",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "sculptor-review": {
+      "title": "Рецензия на The Sculptor",
+      "publisher": "Publishers Weekly",
+      "url": "https://www.publishersweekly.com/9781596435735",
+      "kind": "review",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "girls": {
+      "title": "Girls’ Last Tour, Vol. 1: обложка и издание",
+      "publisher": "Yen Press",
+      "url": "https://yenpress.com/titles/9780316470629-girls-last-tour-vol-1",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "girls-series": {
+      "title": "Girls’ Last Tour: тома серии",
+      "publisher": "Yen Press",
+      "url": "https://yenpress.com/series/girls-last-tour?format=Digital",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    },
+    "girls-jp": {
+      "title": "Girls’ Last Tour: оригинальный японский том",
+      "publisher": "Shinchosha",
+      "url": "https://www.shinchosha.co.jp/book/771781/",
+      "kind": "primary",
+      "checkedAt": "2026-12-15T05:20:20+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "perfect-days-2023",
+      "category": "film",
+      "title": "Идеальные дни",
+      "originalTitle": "Perfect Days",
+      "year": 2023,
+      "creators": [
+        "Вим Вендерс"
+      ],
+      "genres": [
+        "Драма"
+      ],
+      "summary": "Хираяма убирает общественные туалеты в Токио, слушает кассеты и на обеде фотографирует свет в листве. Несколько неожиданных встреч меняют ритм его привычных дней.",
+      "why": "Выбор на неспешный вечер: один и тот же распорядок постепенно раскрывает героя лучше длинных монологов.",
+      "watchFor": "Сравни первые кадры двух утр: какие звуки повторяются и что меняется в лице Хираямы?",
+      "refs": [
+        "perfect",
+        "perfect-pl",
+        "perfect-crit"
+      ],
+      "critics": {
+        "summary": "Бильге Эбири пишет о терпеливой камере Вендерса: повседневные движения и взгляд героя на деревья важнее событий.",
+        "refs": [
+          "perfect-crit"
+        ]
+      },
+      "minutes": 124,
+      "video": {
+        "provider": "youtube",
+        "url": "https://www.youtube.com/watch?v=G29Kts_I-BI",
+        "id": "G29Kts_I-BI"
+      }
+    },
+    {
+      "id": "sintel-2010",
+      "category": "animation",
+      "title": "Синтел",
+      "originalTitle": "Sintel",
+      "year": 2010,
+      "creators": [
+        "Колин Леви"
+      ],
+      "genres": [
+        "Фэнтези",
+        "3D-анимация"
+      ],
+      "summary": "Одинокая странница Синтел подбирает раненого дракончика и даёт ему имя Скейлз. Когда они разлучаются, она отправляется на поиски.",
+      "why": "Короткое фэнтези, в котором дружба видна по жестам и дистанции между персонажами. Blender Foundation выложила фильм бесплатно.",
+      "watchFor": "Сравни крупные планы лап и рук с общими планами: как меняется ощущение масштаба, когда Синтел покидает город?",
+      "refs": [
+        "sintel",
+        "sintel-watch",
+        "sintel-poster",
+        "sintel-still",
+        "sintel-license"
+      ],
+      "critics": null,
+      "minutes": 15,
+      "formatInfo": "Короткометражка · около 15 минут",
+      "video": {
+        "provider": "youtube",
+        "url": "https://www.youtube.com/watch?v=eRsGyueVLvQ",
+        "id": "eRsGyueVLvQ"
+      },
+      "image": {
+        "alt": "Тёплый свет падает на морду дракончика Скейлза; левая часть кадра уходит в тень.",
+        "width": 960,
+        "height": 408,
+        "variants": [
+          {
+            "src": "assets/media/718657bc276bd702cfa2a01486d17f10dedc21cecc152618bde051feba4c8772/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/718657bc276bd702cfa2a01486d17f10dedc21cecc152618bde051feba4c8772/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "credit": "Кадр из Sintel © Blender Foundation / Durian Open Movie Project. CC BY 3.0. Уменьшен без обрезки, перекодирован в WebP.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sintel-screenshot-2.jpg"
+      }
+    },
+    {
+      "id": "oddtaxi-2021",
+      "category": "anime",
+      "title": "Необычное такси",
+      "originalTitle": "ODDTAXI",
+      "year": 2021,
+      "creators": [
+        "Баку Киносита",
+        "Кадзуя Кономото"
+      ],
+      "genres": [
+        "Детектив",
+        "Чёрная комедия"
+      ],
+      "summary": "Нелюдимый таксист Одокава слушает разговоры ночных пассажиров. После исчезновения школьницы поневоле начинает замечать, как случайные поездки связаны между собой.",
+      "why": "Если хочется запутанного сюжета без громких объяснений, этот детектив щедро расставляет подсказки в мелочах.",
+      "watchFor": "Прислушайся к тому, что герои говорят не Одокаве, а по телефону или по радио.",
+      "refs": [
+        "oddtaxi",
+        "oddtaxi-story",
+        "oddtaxi-trailer",
+        "oddtaxi-pl"
+      ],
+      "critics": null,
+      "minutes": 23,
+      "formatInfo": "Завершённый сериал · 13 серий, около 23–24 минут каждая",
+      "video": {
+        "provider": "youtube",
+        "url": "https://www.youtube.com/watch?v=M2dMgps3emY",
+        "id": "M2dMgps3emY"
+      }
+    },
+    {
+      "id": "rivers-and-tides-2001",
+      "category": "documentary",
+      "title": "Реки и приливы",
+      "originalTitle": "Rivers and Tides: Andy Goldsworthy Working with Time",
+      "year": 2001,
+      "creators": [
+        "Томас Ридельсхаймер"
+      ],
+      "genres": [
+        "Документальный",
+        "Искусство"
+      ],
+      "summary": "Энди Голдсуорти складывает хрупкие скульптуры из камня, льда, веток и листьев. Камера остаётся на месте, когда прилив, ветер или оттепель меняют то, что он только что собрал.",
+      "why": "Хорошо смотреть, когда хочется отдохнуть от экрана, но всё равно увидеть, как материал начинает диктовать работу художника.",
+      "watchFor": "Заметь, как долго кадр продолжается после того, как художник отходит от работы.",
+      "refs": [
+        "rivers",
+        "rivers-catalog",
+        "rivers-review"
+      ],
+      "critics": {
+        "summary": "Роджер Эберт обращает внимание на способность Голдсуорти замечать в природных материалах формы, мимо которых легко пройти.",
+        "refs": [
+          "rivers-review"
+        ]
+      },
+      "minutes": 90,
+      "video": {
+        "provider": "link",
+        "url": "https://pifflmedien.de/filme/rivers-and-tides/"
+      }
+    },
+    {
+      "id": "piranesi-2020",
+      "category": "book",
+      "title": "Пиранези",
+      "originalTitle": "Piranesi",
+      "year": 2020,
+      "creators": [
+        "Сюзанна Кларк"
+      ],
+      "genres": [
+        "Фэнтези",
+        "Тайна"
+      ],
+      "summary": "Пиранези живёт в бесконечном Доме со статуями и залами, которые затопляет прилив. Он ведёт записи о Доме и встречах с Другим, пока в дневнике не начинают проступать следы совсем другой истории.",
+      "why": "Небольшой роман, в котором сдержанный голос рассказчика делает фантастический мир почти осязаемым.",
+      "watchFor": "Следи за тем, как Пиранези называет дни и залы: это не украшение текста, а его способ ориентироваться.",
+      "refs": [
+        "piranesi",
+        "piranesi-review"
+      ],
+      "critics": {
+        "summary": "В The Guardian роман описывают как исследование одиночества, в котором Кларк заодно задаёт вопрос о природе самого фэнтези.",
+        "refs": [
+          "piranesi-review"
+        ]
+      },
+      "formatInfo": "272 страницы в издании Bloomsbury"
+    },
+    {
+      "id": "the-sculptor-2015",
+      "category": "comic",
+      "title": "Скульптор",
+      "originalTitle": "The Sculptor",
+      "year": 2015,
+      "creators": [
+        "Скотт Макклауд"
+      ],
+      "genres": [
+        "Городское фэнтези",
+        "Драма"
+      ],
+      "summary": "Молодой скульптор получает возможность придавать любую форму материалу голыми руками. Цена сделки заставляет его выбирать, на что в действительности стоит потратить своё время.",
+      "why": "Графический роман о том, что свобода сделать что угодно не отвечает на вопрос, что именно создавать.",
+      "watchFor": "Сравни плотные ряды тесных панелей и большие развороты: где Макклауд ускоряет сцену, а где возвращает ей воздух?",
+      "refs": [
+        "sculptor",
+        "sculptor-review"
+      ],
+      "critics": {
+        "summary": "В Publishers Weekly отмечают, что Макклауд применяет собственное понимание формы комикса к романтической истории.",
+        "refs": [
+          "sculptor-review"
+        ]
+      },
+      "formatInfo": "Один завершённый графический роман · 496 страниц"
+    },
+    {
+      "id": "girls-last-tour-v1",
+      "category": "manga",
+      "title": "Последнее путешествие девочек, том 1",
+      "originalTitle": "Shōjo Shūmatsu Ryokō / Girls’ Last Tour",
+      "year": 2014,
+      "creators": [
+        "Цукумидзу"
+      ],
+      "genres": [
+        "Постапокалипсис",
+        "Повседневность"
+      ],
+      "summary": "Тито и Юри едут по опустевшему многоуровневому городу, разыскивая еду и топливо. В тишине между бетонными стенами обычная находка может сделать их день.",
+      "why": "Не про спасение мира, а про двух людей, которые сохранили любопытство к тому, что от него осталось.",
+      "watchFor": "Посмотри, как крошечные фигуры героинь передают размер пустых сооружений без цифр и пояснений.",
+      "refs": [
+        "girls",
+        "girls-series",
+        "girls-jp"
+      ],
+      "critics": null,
+      "formatInfo": "Том 1 из 6 · 160 страниц в издании Yen Press"
+    }
+  ]
+}

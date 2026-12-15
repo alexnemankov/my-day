@@ -1,0 +1,249 @@
+{
+  "v": 1,
+  "date": "2026-12-15",
+  "revision": "0520-6839f9cf",
+  "sources": {
+    "nasz": {
+      "title": "Перерыв в работе приложения и панели",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/nasz-wroclaw/prace-serwisowe-appka",
+      "checkedAt": "2026-12-15T05:20:04+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-12-14T15:01:00+01:00"
+    },
+    "gov": {
+      "title": "Повестка заседания Совета министров 15 декабря",
+      "publisher": "Канцелярия председателя Совета министров Польши",
+      "url": "https://www.gov.pl/web/premier/15-grudnia-2026-r",
+      "checkedAt": "2026-12-15T05:20:04+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-12-14"
+    },
+    "un": {
+      "title": "Письмо о продлении заседания Генассамблеи",
+      "publisher": "ГА ООН",
+      "url": "https://www.un.org/pga/81/documents/letters/letter-responsible-ai-afternoon-sitting-14-december-2026/",
+      "checkedAt": "2026-12-15T05:20:04+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-12-14"
+    },
+    "untv": {
+      "title": "Публичная трансляция заседания",
+      "publisher": "UN Web TV",
+      "url": "https://webtv.un.org/en/asset/k1y/k1y5ub73s9",
+      "checkedAt": "2026-12-15T05:20:04+01:00",
+      "kind": "primary"
+    },
+    "skydive": {
+      "title": "Анонс Skydive",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/meet-skydive/",
+      "checkedAt": "2026-12-15T05:20:04+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-12-14"
+    },
+    "blender": {
+      "title": "График обслуживания Blender 5.2 LTS",
+      "publisher": "Blender Projects",
+      "url": "https://projects.blender.org/blender/blender/milestones",
+      "checkedAt": "2026-12-15T05:20:04+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-11-24"
+    },
+    "maxon": {
+      "title": "Autograph 2027.1.1 для Windows",
+      "publisher": "Maxon",
+      "url": "https://support.maxon.net/hc/en-us/articles/26689114527388-Autograph-2027-1-1-December-14-2026",
+      "checkedAt": "2026-12-15T05:20:04+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-12-14"
+    },
+    "steam": {
+      "title": "Карточка Sandcastle",
+      "publisher": "Bubblebird Studio / Steam",
+      "url": "https://store.steampowered.com/app/3216520/Sandcastle/",
+      "checkedAt": "2026-12-15T05:20:04+01:00",
+      "kind": "primary"
+    },
+    "cr": {
+      "title": "Новые музыкальные клипы аниме",
+      "publisher": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/fr/news/announcements/2026/12/14/jujutsu-kaisen-the-vermilion-mask-clips-musique-crunchyroll",
+      "checkedAt": "2026-12-15T05:20:04+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-12-14"
+    },
+    "oscars": {
+      "title": "Объявление Академии о предварительном отборе",
+      "publisher": "Академия кинематографических искусств и наук",
+      "url": "https://press.oscars.org/news/animated-documentary-and-international-feature-films-eligible-99th-oscarsr-announced",
+      "checkedAt": "2026-12-15T05:20:04+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-11-23"
+    },
+    "tudum": {
+      "title": "Релизы Netflix на неделе 11–17 декабря",
+      "publisher": "Netflix Tudum",
+      "url": "https://www.netflix.com/tudum/articles/what-to-watch-on-netflix-december-11-2026",
+      "checkedAt": "2026-12-15T05:20:04+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-12-11"
+    },
+    "steam-announce": {
+      "title": "Издатель объявил дату релиза Sandcastle",
+      "publisher": "Future Friends Games",
+      "url": "https://app.pressengine.net/newsdesk/futurefriendsgames/stories/viral-sandcastle-builder-gets-release-date-300k-wishlists",
+      "checkedAt": "2026-12-15T05:20:04+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-12-08"
+    }
+  },
+  "items": [
+    {
+      "category": "wroclaw",
+      "id": "nasz-wroclaw-maintenance",
+      "title": "Nasz Wrocław: работы после 18:00",
+      "summary": "Во вторник, 15 декабря, после 18:00 приложение и личный кабинет программы Nasz Wrocław будут частично недоступны около двух часов. По сообщению города, приложение останется в режиме чтения.",
+      "why": "Если нужно изменить данные или выполнить действие в кабинете, лучше сделать это до 18:00. Город опубликовал предупреждение 14 декабря в 15:01.",
+      "refs": [
+        "nasz"
+      ],
+      "eventDate": "2026-12-15",
+      "publishedAt": "2026-12-14",
+      "image": {
+        "alt": "Редакционная схема: городской веб-кабинет, приложение и часы, указывающие на вечерние работы.",
+        "width": 960,
+        "height": 400,
+        "variants": [
+          {
+            "src": "assets/media/3c8efaaf652a3701d5b1e2ae7c96a84afa6f20596c0d83ce2c5fac91c6988356/640.webp",
+            "width": 640,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/3c8efaaf652a3701d5b1e2ae7c96a84afa6f20596c0d83ce2c5fac91c6988356/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "credit": "Оригинальная редакционная схема «Моего дня» по сообщению Wrocław.pl.",
+        "sourceUrl": "https://www.wroclaw.pl/nasz-wroclaw/prace-serwisowe-appka"
+      }
+    },
+    {
+      "category": "poland",
+      "id": "poland-cabinet-agenda-20261215",
+      "title": "Правительство Польши рассмотрит проект программы здоровья",
+      "summary": "В повестку заседания Совета министров на 15 декабря включили проект Национальной программы здоровья на 2027–2036 годы и законопроект о защите покупателей нового жилья. Повестку опубликовали 14 декабря.",
+      "why": "Это проекты на рассмотрении, а не новые действующие правила. Итоги нужно сверять с сообщением по итогам заседания.",
+      "refs": [
+        "gov"
+      ],
+      "eventDate": "2026-12-15",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "category": "world",
+      "id": "un-ai-debate-extra-session",
+      "title": "ООН добавила дневное заседание о правилах для ИИ",
+      "summary": "Генассамблея ООН продолжит неформальную встречу об ответственном ИИ во второй половине 15 декабря по времени Нью-Йорка. Офис председателя сообщил 14 декабря, что заседание расширили из-за числа записавшихся выступающих.",
+      "why": "Трансляция даёт возможность сравнить позиции стран, не принимая обсуждение за принятый международный стандарт.",
+      "refs": [
+        "un",
+        "untv"
+      ],
+      "eventDate": "2026-12-15",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "category": "ai",
+      "id": "openai-skydive",
+      "title": "OpenAI представила Skydive для macOS",
+      "summary": "Skydive выполняет действия в приложениях Mac по текстовым или голосовым указаниям. Стартовый доступ заявлен для Business Premium по всему миру и Pro за пределами ЕЭЗ, Великобритании и Швейцарии.",
+      "why": "Для Польши компания не заявила доступ по плану Pro на старте; версия для Windows также пока не вышла.",
+      "refs": [
+        "skydive"
+      ],
+      "eventDate": "2026-12-14",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "category": "3d",
+      "id": "blender-526-planned",
+      "title": "Blender 5.2.6 LTS запланирован на 15 декабря",
+      "summary": "В графике Blender Projects на 15 декабря стоит технический выпуск ветки 5.2 LTS. На момент проверки это дата в плане, а не подтверждение публикации сборки.",
+      "why": "Если ведёшь проект на LTS, полезно сверить доступность патча и тестировать его на копии сцены, не меняя основную установку.",
+      "refs": [
+        "blender"
+      ],
+      "eventDate": "2026-12-15",
+      "publishedAt": "2026-11-24"
+    },
+    {
+      "category": "motion",
+      "id": "autograph-windows-hotfix",
+      "title": "Maxon исправила подпись Autograph для Windows",
+      "summary": "Autograph 2027.1.1 от 14 декабря исправляет проблему с подписью исполняемого файла Windows. Новых функций в этом выпуске нет.",
+      "why": "Имеет смысл проверить версию, если установку Autograph блокировала проверка подписи.",
+      "refs": [
+        "maxon"
+      ],
+      "eventDate": "2026-12-14",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "category": "stock_video",
+      "status": "no_update",
+      "reason": "В проверенных каналах Adobe Stock, Shutterstock и Pond5 не нашлось свежих официальных изменений правил или условий для авторов видео."
+    },
+    {
+      "category": "games",
+      "id": "sandcastle-steam-release",
+      "title": "Sandcastle выходит в Steam",
+      "summary": "Bubblebird Studio назначила релиз Sandcastle на 15 декабря. Это спокойный конструктор: лепишь башни и стены из песка, вырезаешь рвы и добавляешь детали из ракушек или дерева.",
+      "why": "Хороший пример игры, где удовольствие создают сама работа с материалом и звук прибоя, а не темп прохождения.",
+      "refs": [
+        "steam",
+        "steam-announce"
+      ],
+      "eventDate": "2026-12-15",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "category": "anime",
+      "id": "cr-anime-music-videos",
+      "title": "Crunchyroll добавила клипы к Jujutsu Kaisen",
+      "summary": "Crunchyroll объявила подборку музыкальных видео, связанных с Jujutsu Kaisen и The Vermilion Mask. Среди музыкантов в анонсе названы jo0ji и yutori.",
+      "why": "Это отдельные музыкальные видео, а не новый эпизод. Их интересно сравнить по тому, как концертный и клиповый монтаж работают с музыкой аниме.",
+      "refs": [
+        "cr"
+      ],
+      "eventDate": "2026-12-14",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "category": "cinema",
+      "id": "oscars-99-shortlist-date",
+      "title": "Американская киноакадемия объявит шорт-листы 15 декабря",
+      "summary": "Объявление шорт-листов 99-й премии запланировано на 15 декабря. Речь о предварительном отборе в отдельных категориях, а не о номинациях или победителях.",
+      "why": "Шорт-лист сокращает круг претендентов, но не равен списку номинантов. По нему удобно собрать собственную подборку короткометражек и документального кино.",
+      "refs": [
+        "oscars"
+      ],
+      "eventDate": "2026-12-15",
+      "publishedAt": "2026-11-23"
+    },
+    {
+      "category": "series",
+      "id": "letterman-season-seven",
+      "title": "Netflix запланировал седьмой сезон интервью Леттермана",
+      "summary": "Седьмой сезон My Next Guest Needs No Introduction заявлен на 15 декабря. В списке гостей Мэтт Деймон, Джулия Робертс, Джимми Киммел и скалолаз Алекс Хоннольд.",
+      "why": "Разговор с Хоннольдом особенно интересен как история о дисциплине и принятии решений, а не только о рекордах.",
+      "refs": [
+        "tudum"
+      ],
+      "eventDate": "2026-12-15",
+      "publishedAt": "2026-12-11"
+    }
+  ]
+}

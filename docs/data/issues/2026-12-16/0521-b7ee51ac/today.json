@@ -1,0 +1,180 @@
+{
+  "v": 1,
+  "date": "2026-12-16",
+  "revision": "0521-b7ee51ac",
+  "sources": {
+    "cityweather": {
+      "title": "Текущая погода и ощущаемая температура",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/pogoda-wroclaw/",
+      "kind": "weather",
+      "checkedAt": "2026-12-16T05:21:41+01:00"
+    },
+    "hours": {
+      "title": "Почасовой прогноз на 16 декабря, данные MET Norway",
+      "publisher": "Meteo Atlas",
+      "url": "https://meteoatlas.pl/artykuly/pogoda-dzis-we-wroclawiu-temperatura-i-opady-16-grudnia-2026",
+      "kind": "weather",
+      "checkedAt": "2026-12-16T05:21:41+01:00",
+      "publishedAt": "2026-12-16"
+    },
+    "tagore": {
+      "title": "Stray Birds · английский текст",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/6524/6524-h/6524-h.htm",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00"
+    }
+  },
+  "greeting": "Доброе утро",
+  "brief": "Во Вроцлаве к полудню около +7 °C, по прогнозу без дождя. Новые визиты в мэрию нельзя бронировать онлайн сегодня и завтра. В выпуске: границы InstancedMesh и «Космическая прачечная» на вечер.",
+  "focus": "Упростить сцену, не меняя того, что видит зритель",
+  "weather": {
+    "status": "ok",
+    "city": "Вроцлав",
+    "asOf": "2026-12-16T05:21:41+01:00",
+    "tempC": 6,
+    "feelsC": 4,
+    "condition": "cloudy",
+    "sunrise": "2026-12-16T07:50:00+01:00",
+    "sunset": "2026-12-16T15:45:00+01:00",
+    "hours": [
+      {
+        "at": "2026-12-16T08:00:00+01:00",
+        "tempC": 4,
+        "precipPct": null,
+        "windKmh": 9,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-16T09:00:00+01:00",
+        "tempC": 5,
+        "precipPct": null,
+        "windKmh": 10,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-16T10:00:00+01:00",
+        "tempC": 5,
+        "precipPct": null,
+        "windKmh": 13,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-16T11:00:00+01:00",
+        "tempC": 6,
+        "precipPct": null,
+        "windKmh": 14,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-16T12:00:00+01:00",
+        "tempC": 7,
+        "precipPct": null,
+        "windKmh": 14,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-16T13:00:00+01:00",
+        "tempC": 7,
+        "precipPct": null,
+        "windKmh": 13,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-16T14:00:00+01:00",
+        "tempC": 7,
+        "precipPct": null,
+        "windKmh": 13,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-16T15:00:00+01:00",
+        "tempC": 6,
+        "precipPct": null,
+        "windKmh": 11,
+        "condition": "clear"
+      },
+      {
+        "at": "2026-12-16T16:00:00+01:00",
+        "tempC": 4,
+        "precipPct": null,
+        "windKmh": 9,
+        "condition": "clear"
+      },
+      {
+        "at": "2026-12-16T17:00:00+01:00",
+        "tempC": 3,
+        "precipPct": null,
+        "windKmh": 8,
+        "condition": "clear"
+      },
+      {
+        "at": "2026-12-16T18:00:00+01:00",
+        "tempC": 2,
+        "precipPct": null,
+        "windKmh": 8,
+        "condition": "cloudy"
+      }
+    ],
+    "tips": [
+      "Около 12:00–14:00 прогноз обещает +7 °C и отсутствие осадков. Это самое тёплое окно для прогулки.",
+      "Для съёмки с мягким светом попробуй 11:00–12:00, пока облачно. После 15:45 дневного света уже не будет."
+    ],
+    "refs": [
+      "cityweather",
+      "hours"
+    ]
+  },
+  "calendar": {
+    "status": "unavailable",
+    "items": []
+  },
+  "plans": {
+    "status": "unavailable",
+    "items": []
+  },
+  "advice": [
+    {
+      "id": "check-hero-shape",
+      "title": "Сравнить один кадр в двух масштабах",
+      "why": "Уменьши превью до размера карточки. Проверь, что главный объект читается без мелких бликов и подписей.",
+      "minutes": 10,
+      "kind": "quick"
+    },
+    {
+      "id": "check-batch-bounds",
+      "title": "Проверить границы пакета объектов",
+      "why": "Проведи камеру мимо крайних элементов и посмотри, не исчезает ли пакет раньше, чем нужно.",
+      "minutes": 40,
+      "kind": "growth"
+    }
+  ],
+  "quote": {
+    "text": "Срывая лепестки, не соберёшь красоты цветка.",
+    "original": "By plucking her petals you do not gather the beauty of the flower.",
+    "author": "Рабиндранат Тагор",
+    "work": "Залётные птицы (Stray Birds)",
+    "context": "Короткая запись из сборника о том, что красоту нельзя присвоить, разобрав её на части. Перевод редакции.",
+    "refs": [
+      "tagore"
+    ]
+  },
+  "highlights": [
+    {
+      "section": "news",
+      "id": "city-booking-break",
+      "title": "Мэрия: онлайн-запись закрыта 16–17 декабря"
+    },
+    {
+      "section": "learn",
+      "id": "three-instanced-bounds",
+      "title": "InstancedMesh без исчезающих объектов"
+    },
+    {
+      "section": "evening",
+      "id": "cosmos-laundromat-2015",
+      "title": "«Космическая прачечная»: 12 минут"
+    }
+  ]
+}

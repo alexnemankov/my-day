@@ -1,0 +1,170 @@
+{
+  "v": 1,
+  "date": "2026-12-16",
+  "revision": "0521-b7ee51ac",
+  "sources": {
+    "inst": {
+      "title": "InstancedMesh: матрицы и границы",
+      "publisher": "Three.js",
+      "url": "https://threejs.org/docs/pages/InstancedMesh.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00"
+    },
+    "render": {
+      "title": "WebGLRenderer.info: статистика кадра",
+      "publisher": "Three.js",
+      "url": "https://threejs.org/docs/pages/WebGLRenderer.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00"
+    },
+    "jpf": {
+      "title": "Irodori Starter · Урок 3: знакомство, аудио",
+      "publisher": "The Japan Foundation",
+      "url": "https://www.irodori.jpf.go.jp/en/starter/audio/lesson03.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00"
+    }
+  },
+  "course": {
+    "id": "three-instanced-bounds",
+    "category": "course",
+    "title": "InstancedMesh без исчезающих объектов",
+    "summary": "Сравни две одинаковые сцены: 144 отдельных Mesh и один InstancedMesh. Измерь вызовы отрисовки и воспроизведи исчезновение пакета из-за устаревшей ограничивающей сферы.",
+    "why": "Инстансинг сокращает число вызовов отрисовки, но одна устаревшая граница может скрыть все экземпляры сразу.",
+    "refs": [
+      "inst",
+      "render"
+    ],
+    "url": "https://threejs.org/docs/pages/InstancedMesh.html",
+    "language": "Документация на английском, задание на русском",
+    "level": "Средний и выше: Three.js и матрицы объектов",
+    "minutes": 40,
+    "outcome": "Два одинаковых снимка, измерение render.calls и короткое сравнение поведения после обновления bounds.",
+    "exercise": "Сделай сетку 12×12 из одной геометрии и материала. Замерь renderer.info.render.calls после одного render без теней и постобработки. Повтори для InstancedMesh. После первого кадра перемести один экземпляр заметно дальше, отметь instanceMatrix.needsUpdate и наведи камеру только на него. Сравни до и после computeBoundingSphere(). Если экземпляры двигаются постоянно, сравни пересчёт с заранее консервативной границей.",
+    "detail": "Самостоятельный практикум. Документация открыта без регистрации и оплаты, сертификата нет. Сравнивай одинаковый ракурс и устройство; одной цифры draw calls недостаточно для оценки производительности.",
+    "image": {
+      "alt": "Две одинаковые сетки деталей: слева отдельные Mesh, справа один пакет InstancedMesh. Числа иллюстративные.",
+      "width": 960,
+      "height": 408,
+      "variants": [
+        {
+          "src": "assets/media/f2336ffa9df3ec19b9e3dd1d68fc791072198a0bb89d3eaa43429860b7d3fab9/480.webp",
+          "width": 480,
+          "type": "image/webp"
+        },
+        {
+          "src": "assets/media/f2336ffa9df3ec19b9e3dd1d68fc791072198a0bb89d3eaa43429860b7d3fab9/960.webp",
+          "width": 960,
+          "type": "image/webp"
+        }
+      ],
+      "credit": "Оригинальная редакционная схема «Моего дня».",
+      "sourceUrl": "https://threejs.org/docs/pages/InstancedMesh.html"
+    }
+  },
+  "lessons": [
+    {
+      "id": "pl-reschedule",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A2–B1",
+      "title": "Перенести встречу на другой день",
+      "story": "Пять минут: как предложить новый день и оставить собеседнику выбор. Для повторения добавь вчерашнее około południa, «около полудня».",
+      "words": [
+        {
+          "term": "przełożyć spotkanie",
+          "translation": "перенести встречу"
+        },
+        {
+          "term": "czy możemy spotkać się w czwartek?",
+          "translation": "можем встретиться в четверг?"
+        },
+        {
+          "term": "nie dam rady",
+          "translation": "я не смогу"
+        },
+        {
+          "term": "pasuje mi po południu",
+          "translation": "мне подходит после обеда"
+        },
+        {
+          "term": "dziękuję za elastyczność",
+          "translation": "спасибо за гибкость"
+        }
+      ],
+      "rule": "С днём недели говори przełożyć na czwartek, «перенести на четверг». Для «в четверг» без переноса используй w czwartek, не w czwartku.",
+      "dialogue": [
+        "Nie dam rady jutro. Czy możemy przełożyć spotkanie na czwartek?",
+        "Tak, pasuje mi po południu."
+      ],
+      "exercise": "Скажи: «Я не смогу завтра. Можем перенести встречу на четверг?»",
+      "answer": "Nie dam rady jutro. Czy możemy przełożyć spotkanie na czwartek?",
+      "refs": []
+    },
+    {
+      "id": "en-hold-constant",
+      "track": "en",
+      "language": "Английский",
+      "level": "B2–C1",
+      "title": "Объясни, что сравниваешь в тесте",
+      "story": "Пять минут на короткое объяснение теста: что меняется, что остаётся постоянным и какие выводы пока рано делать.",
+      "words": [
+        {
+          "term": "hold everything else constant",
+          "translation": "оставить все остальные условия неизменными"
+        },
+        {
+          "term": "rule out a camera issue",
+          "translation": "исключить проблему с камерой"
+        },
+        {
+          "term": "a like-for-like comparison",
+          "translation": "сравнение в одинаковых условиях"
+        }
+      ],
+      "rule": "Rule out означает исключить возможную причину, а не исправить её. Для честного сравнения держи остальные условия constant.",
+      "dialogue": [
+        "What are you changing in the second pass?",
+        "Only the mesh setup. I’m holding everything else constant to rule out a camera issue."
+      ],
+      "exercise": "Объясни одним предложением, зачем дать обеим версиям одинаковый фон и освещение.",
+      "answer": "I’d keep the background and lighting the same for a like-for-like comparison.",
+      "refs": []
+    },
+    {
+      "id": "ja-intro",
+      "track": "discovery",
+      "language": "Японский",
+      "level": "A0",
+      "title": "Японский: первое знакомство",
+      "story": "В уроке Japan Foundation о первом знакомстве имя произносят после приветствия. Перед ним повтори вчерашнее すみません в значении «извините», но само знакомство начни с はじめまして.",
+      "words": [
+        {
+          "term": "はじめまして",
+          "translation": "приятно познакомиться",
+          "pronunciation": "hajimemashite"
+        },
+        {
+          "term": "です",
+          "translation": "вежливая связка после имени",
+          "pronunciation": "desu"
+        },
+        {
+          "term": "よろしくお願いします",
+          "translation": "формула вежливости при знакомстве",
+          "pronunciation": "yoroshiku onegaishimasu"
+        }
+      ],
+      "rule": "Поставь имя перед です. В обычном знакомстве не обязательно начинать с わたしは, если и так понятно, что ты говоришь о себе.",
+      "dialogue": [
+        "はじめまして。マヤです。",
+        "はじめまして。よろしくお願いします。"
+      ],
+      "exercise": "Подставь своё имя между はじめまして и です.",
+      "answer": "Например: はじめまして。マヤです。 (Hajimemashite. Maya desu.)",
+      "refs": [
+        "jpf"
+      ]
+    }
+  ]
+}

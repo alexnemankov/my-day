@@ -1,0 +1,188 @@
+{
+  "v": 1,
+  "date": "2026-12-16",
+  "revision": "0521-b7ee51ac",
+  "sources": {
+    "city": {
+      "title": "Перерыв в работе записи на визиты в мэрию",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/dla-mieszkanca/16-17-grudnia-przerwa-w-dzialaniu-systemu-internetowej-rezerwacji-wizyt",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00",
+      "publishedAt": "2026-12-15T19:00:00+01:00"
+    },
+    "health": {
+      "title": "Принятие Национальной программы здоровья",
+      "publisher": "Министерство здравоохранения Польши",
+      "url": "https://www.gov.pl/web/zdrowie/rada-ministrow-przyjela-narodowy-program-zdrowia-na-lata-20272036",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00",
+      "publishedAt": "2026-12-15"
+    },
+    "tripo": {
+      "title": "H3.5: описание полной версии",
+      "publisher": "Tripo",
+      "url": "https://www.tripo3d.ai/blog/tripo-h3-5",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00",
+      "publishedAt": "2026-12-15"
+    },
+    "layton": {
+      "title": "Сотрудничество с QuizKnock и дата премьеры",
+      "publisher": "LEVEL5",
+      "url": "https://www.layton.jp/jouki/en-gb/topics/261210/",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00",
+      "publishedAt": "2026-12-10"
+    },
+    "anime": {
+      "title": "Официальный список зимнего сезона",
+      "publisher": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00",
+      "publishedAt": "2026-12-15"
+    },
+    "oscars": {
+      "title": "Шорт-листы в 12 категориях",
+      "publisher": "Американская киноакадемия",
+      "url": "https://press.oscars.org/news/99th-oscarsr-shortlists-12-award-categories-announced",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00",
+      "publishedAt": "2026-12-15"
+    },
+    "who": {
+      "title": "HorizonX: план международных учений",
+      "publisher": "Всемирная организация здравоохранения",
+      "url": "https://www.who.int/news/item/15-12-2026-who-launches-horizonx-to-test-health-emergency-preparedness-before-the-next-crisis-strikes",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00",
+      "publishedAt": "2026-12-15"
+    }
+  },
+  "items": [
+    {
+      "category": "wroclaw",
+      "id": "city-booking-break",
+      "title": "Запись в мэрию онлайн недоступна 16–17 декабря",
+      "summary": "В среду и четверг городской сайт не будет принимать новые записи на визит в Urząd Miejski Wrocławia: систему обновляют. Ранее назначенные визиты состоятся по плану.",
+      "why": "Если запись уже есть, ничего менять или бронировать заново не нужно. Если только собираешься записаться через сайт, учти два дня перерыва.",
+      "refs": [
+        "city"
+      ],
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-15",
+      "image": {
+        "alt": "Схема: новые онлайн-записи 16 и 17 декабря недоступны, назначенные визиты сохраняются.",
+        "width": 960,
+        "height": 408,
+        "variants": [
+          {
+            "src": "assets/media/67f63371fbcca01e71760947975e4efa9c2ae89a2a935968b15ca3003e0dd680/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/67f63371fbcca01e71760947975e4efa9c2ae89a2a935968b15ca3003e0dd680/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "credit": "Оригинальная редакционная схема «Моего дня» по сообщению Wrocław.pl.",
+        "sourceUrl": "https://www.wroclaw.pl/dla-mieszkanca/16-17-grudnia-przerwa-w-dzialaniu-systemu-internetowej-rezerwacji-wizyt"
+      }
+    },
+    {
+      "category": "poland",
+      "id": "poland-health-program",
+      "title": "Польша утвердила программу здоровья до 2036 года",
+      "summary": "Совет министров 15 декабря принял Национальную программу здоровья на 2027–2036 годы. Министерство опубликовало сообщение по итогам заседания.",
+      "why": "Это уже принятое решение, а не вчерашний проект повестки. Документ задаёт направление профилактики на десять лет.",
+      "refs": [
+        "health"
+      ],
+      "eventDate": "2026-12-15",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "category": "world",
+      "id": "who-horizonx-plan",
+      "title": "ВОЗ раскрыла план международных учений HorizonX",
+      "summary": "В публикации от 15 декабря ВОЗ описала HorizonX, программу для проверки готовности стран к чрезвычайным ситуациям в здравоохранении. Программу представили 7 декабря, первые совместные учения планируют на 2027 год.",
+      "why": "Странам предлагают проверять, как в реальности работают обмен информацией и координация, а не только сверять планы на бумаге.",
+      "refs": [
+        "who"
+      ],
+      "eventDate": "2026-12-07",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "category": "ai",
+      "id": "tripo-h35-production",
+      "title": "Tripo описала полную версию генератора 3D H3.5",
+      "summary": "В обновлении от 15 декабря Tripo описала H3.5 вместе с инструментами создания текстур и ретопологии. Ранее модель была доступна как превью.",
+      "why": "Для оценки результата стоит сравнить на одной модели исходную и упрощённую сетку, отдельно проверив тонкие части. Это не независимый тест качества.",
+      "refs": [
+        "tripo"
+      ],
+      "eventDate": "2026-12-15",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "category": "3d",
+      "status": "no_update",
+      "reason": "Свежий самостоятельный 3D-релиз не подтверждён: дата в плане Blender ещё не доказывает, что опубликована сборка."
+    },
+    {
+      "category": "motion",
+      "status": "no_update",
+      "reason": "Не нашлось нового подтверждённого релиза или обновления для моушен-дизайна после уже освещённого патча Autograph."
+    },
+    {
+      "category": "stock_video",
+      "status": "no_update",
+      "reason": "Свежих официальных изменений правил подачи или условий для авторов видео не подтверждено."
+    },
+    {
+      "category": "games",
+      "id": "layton-quizknock",
+      "title": "Для нового Professor Layton покажут выпуск QuizKnock",
+      "summary": "LEVEL5 назначила на 16 декабря премьеры совместного ролика с QuizKnock, командой, участвовавшей в создании головоломок для New World of Steam. Сама игра вышла 10 декабря.",
+      "why": "Это новый материал о головоломках, не релиз самой игры. Его удобно смотреть отдельно от прохождения.",
+      "refs": [
+        "layton"
+      ],
+      "eventDate": "2026-12-16",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "category": "anime",
+      "id": "cr-winter27-lineup",
+      "title": "Crunchyroll объявила зимнее аниме на 2027 год",
+      "summary": "Платформа 15 декабря опубликовала список зимних премьер и продолжений. Для части названий есть отдельные сведения о дубляже.",
+      "why": "Удобно собрать короткий список на сезон. Доступность конкретного тайтла и озвучки в Польше стоит сверять отдельно.",
+      "refs": [
+        "anime"
+      ],
+      "eventDate": "2026-12-15",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "category": "cinema",
+      "id": "oscars-99-shortlists-live",
+      "title": "Опубликованы шорт-листы «Оскара» в 12 категориях",
+      "summary": "Американская киноакадемия 15 декабря опубликовала списки предварительного отбора, в том числе по анимационным и документальным короткометражкам, звуку и визуальным эффектам.",
+      "why": "Это не номинации. Список короткометражек даёт названия для собственной программы, а подборка по звуку помогает найти фильмы для внимательного просмотра.",
+      "refs": [
+        "oscars"
+      ],
+      "eventDate": "2026-12-15",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "category": "series",
+      "status": "no_update",
+      "reason": "Не найдено достаточно свежего подтверждения премьеры сериала на сегодня, которую можно уверенно рекомендовать читателю в Польше."
+    }
+  ]
+}

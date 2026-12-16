@@ -1,0 +1,325 @@
+{
+  "v": 1,
+  "date": "2026-12-16",
+  "revision": "0521-b7ee51ac",
+  "sources": {
+    "columbus": {
+      "title": "«Колумбус»: обложка, синопсис и издание",
+      "publisher": "Oscilloscope Laboratories",
+      "url": "https://store.oscilloscope.net/products/columbus",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00"
+    },
+    "columbus-trailer": {
+      "title": "Трейлер от режиссёра",
+      "publisher": "Когонада",
+      "url": "https://www.youtube.com/watch?v=RShisCcdOUI",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00"
+    },
+    "cosmos": {
+      "title": "«Космическая прачечная»: проект и авторы",
+      "publisher": "Blender Studio",
+      "url": "https://studio.blender.org/projects/cosmos-laundromat/",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00"
+    },
+    "cosmos-watch": {
+      "title": "Короткометражка целиком",
+      "publisher": "Blender Foundation",
+      "url": "https://www.youtube.com/watch?v=Y-rmzh0PI3c",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00"
+    },
+    "cosmos-portrait": {
+      "title": "Оригинальный портрет Франка, источник и лицензия",
+      "publisher": "Blender Foundation / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:CosmosLaundromatFranck.jpg",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00"
+    },
+    "cc-by": {
+      "title": "Лицензия CC BY 3.0",
+      "publisher": "Creative Commons",
+      "url": "https://creativecommons.org/licenses/by/3.0/",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00"
+    },
+    "eizouken": {
+      "title": "Аниме, эпизоды и официальный арт",
+      "publisher": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GY0X54Q96/keep-your-hands-off-eizouken",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00"
+    },
+    "cleaners": {
+      "title": "«Чистильщики»: видео и карточка фильма",
+      "publisher": "PBS Independent Lens",
+      "url": "https://www.pbs.org/independentlens/documentaries/the-cleaners/",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00"
+    },
+    "cleaners-festival": {
+      "title": "Карточка, продолжительность и иллюстрации",
+      "publisher": "Международный кинофестиваль в Роттердаме",
+      "url": "https://iffr.com/en/iffr/2018/films/the-cleaners",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00"
+    },
+    "leguin": {
+      "title": "Роман в собрании и обложка издания",
+      "publisher": "Library of America / Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/738879/ursula-k-le-guin-five-novels-loa-379-by-ursula-k-le-guin--brian-attebery-editor/",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00"
+    },
+    "here": {
+      "title": "«Здесь»: обложка, объём и описание",
+      "publisher": "Pantheon / Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/111690/here-by-richard-mcguire/",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00"
+    },
+    "bride": {
+      "title": "Книга и оригинальная обложка первого тома",
+      "publisher": "Yen Press",
+      "url": "https://yenpress.com/titles/9780316180993-a-bride-s-story-vol-1",
+      "kind": "primary",
+      "checkedAt": "2026-12-16T05:21:41+01:00"
+    },
+    "columbus-review": {
+      "title": "Рецензия Мэтта Золлера Сайтца",
+      "publisher": "RogerEbert.com",
+      "url": "https://www.rogerebert.com/reviews/columbus-2017",
+      "kind": "review",
+      "checkedAt": "2026-12-16T05:21:41+01:00"
+    },
+    "here-ware": {
+      "title": "Разбор Криса Уэра",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/2014/dec/17/chris-ware-here-richard-mcguire-review-graphic-novel",
+      "kind": "review",
+      "checkedAt": "2026-12-16T05:21:41+01:00"
+    },
+    "here-kirkus": {
+      "title": "Рецензия на графический роман",
+      "publisher": "Kirkus Reviews",
+      "url": "https://www.kirkusreviews.com/book-reviews/richard-mcguire/here-mcguire/",
+      "kind": "review",
+      "checkedAt": "2026-12-16T05:21:41+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "columbus-2017",
+      "category": "film",
+      "title": "Колумбус",
+      "originalTitle": "Columbus",
+      "year": 2017,
+      "creators": [
+        "Когонада"
+      ],
+      "genres": [
+        "Драма"
+      ],
+      "summary": "Кейси, которая знает каждое интересное здание своего города, знакомится с Джином, приехавшим к заболевшему отцу. На прогулках они понемногу рассказывают друг другу то, о чём дома говорить труднее.",
+      "why": "Архитектура здесь не фон: она помогает понять, когда герои готовы приблизиться, а когда им нужна дистанция.",
+      "watchFor": "Заметь, как часто разговор начинается не с лица, а с фасада, окна или отражения.",
+      "refs": [
+        "columbus",
+        "columbus-trailer",
+        "columbus-review"
+      ],
+      "critics": {
+        "summary": "Мэтт Золлер Сайтц отмечает, что фильм стирает границу между фоном и передним планом: здания становятся частью того, как герои смотрят на мир.",
+        "refs": [
+          "columbus-review"
+        ]
+      },
+      "video": {
+        "provider": "youtube",
+        "url": "https://www.youtube.com/watch?v=RShisCcdOUI",
+        "id": "RShisCcdOUI"
+      },
+      "minutes": 104
+    },
+    {
+      "id": "cosmos-laundromat-2015",
+      "category": "animation",
+      "title": "Космическая прачечная: первый цикл",
+      "originalTitle": "Cosmos Laundromat: First Cycle",
+      "year": 2015,
+      "creators": [
+        "Матьё Оврэ"
+      ],
+      "genres": [
+        "3D-анимация",
+        "Фэнтези"
+      ],
+      "summary": "На ветреном острове баран Франк встречает незнакомца с неожиданным предложением. То, что начинается как почти неподвижная камерная сцена, постепенно превращается в настоящее цветовое представление.",
+      "why": "За одну короткометражку видно, как смена палитры и фактуры может ощущаться как смена мира.",
+      "watchFor": "Сравни движение травы и шерсти в начале с движением цвета позднее: масштаб меняется, но глаз всегда находит героя.",
+      "refs": [
+        "cosmos",
+        "cosmos-watch",
+        "cosmos-portrait",
+        "cc-by"
+      ],
+      "critics": null,
+      "minutes": 12,
+      "video": {
+        "provider": "youtube",
+        "url": "https://www.youtube.com/watch?v=Y-rmzh0PI3c",
+        "id": "Y-rmzh0PI3c"
+      },
+      "formatInfo": "Самостоятельный пилот Blender Foundation · около 12 минут с титрами",
+      "image": {
+        "alt": "Франк, баран с густой тёмной шерстью из короткометражки «Космическая прачечная».",
+        "width": 960,
+        "height": 705,
+        "variants": [
+          {
+            "src": "assets/media/83ea3f8978a77c45ac5ccfd3e09583b76d67825e65f559b673b27fd51a7d6d29/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/83ea3f8978a77c45ac5ccfd3e09583b76d67825e65f559b673b27fd51a7d6d29/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "credit": "Портрет Франка, Blender Foundation / Gooseberry Open Movie Project, CC BY 3.0. Уменьшен без обрезки и перекодирован в WebP.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CosmosLaundromatFranck.jpg"
+      }
+    },
+    {
+      "id": "eizouken-2020",
+      "category": "anime",
+      "title": "Руки прочь от киноклуба!",
+      "originalTitle": "Keep Your Hands Off Eizouken!",
+      "year": 2020,
+      "creators": [
+        "Масааки Юаса",
+        "Science SARU"
+      ],
+      "genres": [
+        "Комедия",
+        "О создании анимации"
+      ],
+      "summary": "Три школьницы пробуют снять собственное аниме. Одна придумывает миры, вторая знает, как двигать персонажей, третья следит за сроками и не даёт проекту расползтись.",
+      "why": "Здесь увлекательно смотреть именно на процесс: спор о том, что можно нарисовать вовремя, становится частью приключения.",
+      "watchFor": "Прислушайся к звукам в сценах, где набросок вдруг оживает: они часто нарочито похожи на голоса людей, а не на настоящий мотор.",
+      "refs": [
+        "eizouken"
+      ],
+      "critics": null,
+      "video": {
+        "provider": "link",
+        "url": "https://www.crunchyroll.com/series/GY0X54Q96/keep-your-hands-off-eizouken"
+      },
+      "formatInfo": "Завершённый сезон · 12 серий"
+    },
+    {
+      "id": "the-cleaners-2018",
+      "category": "documentary",
+      "title": "Чистильщики",
+      "originalTitle": "The Cleaners",
+      "year": 2018,
+      "creators": [
+        "Ханс Блок",
+        "Мориц Ризевик"
+      ],
+      "genres": [
+        "Документальный",
+        "Технологии"
+      ],
+      "summary": "Фильм знакомит с филиппинскими модераторами, которые решают, что останется в социальных сетях. Их рабочие истории сопоставлены с решениями цифровых платформ.",
+      "why": "После фильма лента перестаёт казаться продуктом одного алгоритма: за ней виден человеческий труд, о котором редко думаешь.",
+      "watchFor": "Обрати внимание, как монтаж меняет масштаб: от одной кнопки на рабочем экране до последствий для публичной дискуссии.",
+      "refs": [
+        "cleaners",
+        "cleaners-festival"
+      ],
+      "critics": null,
+      "minutes": 88,
+      "video": {
+        "provider": "link",
+        "url": "https://www.pbs.org/independentlens/documentaries/the-cleaners/"
+      }
+    },
+    {
+      "id": "lathe-of-heaven-1971",
+      "category": "book",
+      "title": "Резец небесный",
+      "originalTitle": "The Lathe of Heaven",
+      "year": 1971,
+      "creators": [
+        "Урсула Ле Гуин"
+      ],
+      "genres": [
+        "Научная фантастика"
+      ],
+      "summary": "Сны Джорджа Орра меняют реальность, причём большинство людей помнит только её новую версию. Врач пытается направить эту способность на благо общества.",
+      "why": "Короткий роман о цене благих намерений, который работает как серия странных и очень конкретных мысленных экспериментов.",
+      "watchFor": "Отмечай маленькие бытовые следы перемены, прежде чем рассказчик объяснит, что произошло.",
+      "refs": [
+        "leguin"
+      ],
+      "critics": null,
+      "formatInfo": "Самостоятельный роман; ссылка ведёт к сборнику Library of America"
+    },
+    {
+      "id": "here-2014",
+      "category": "comic",
+      "title": "Здесь",
+      "originalTitle": "Here",
+      "year": 2014,
+      "creators": [
+        "Ричард Макгуайр"
+      ],
+      "genres": [
+        "Графический роман",
+        "Эксперимент"
+      ],
+      "summary": "Точка зрения почти не меняется: перед нами один угол комнаты. Меняется время, и в пределах одного разворота сходятся моменты, между которыми могут лежать десятилетия.",
+      "why": "Редкий графический роман, который можно читать в разном темпе: один разворот воспринимается и как коллаж, и как монтаж.",
+      "watchFor": "Найди маленькие рамки внутри большого кадра и проверь, что связывает их: цвет, поза, предмет или привычка занимать то же место.",
+      "refs": [
+        "here",
+        "here-ware",
+        "here-kirkus"
+      ],
+      "critics": {
+        "summary": "Крис Уэр видит в пересекающихся эпохах модель человеческой памяти. Kirkus обращает внимание на форму: большие развороты дают вложенным кадрам больше пространства, чем в исходном коротком комиксе.",
+        "refs": [
+          "here-ware",
+          "here-kirkus"
+        ]
+      },
+      "formatInfo": "Графический роман · 304 страницы в издании Pantheon"
+    },
+    {
+      "id": "a-brides-story-v1",
+      "category": "manga",
+      "title": "История невесты, том 1",
+      "originalTitle": "A Bride’s Story",
+      "year": 2011,
+      "creators": [
+        "Каору Мори"
+      ],
+      "genres": [
+        "Историческая манга",
+        "Повседневность"
+      ],
+      "summary": "В Центральной Азии XIX века Амир переезжает в дом семьи мужа. Первый том знакомит с новым окружением через работу, привычки и небольшие семейные сцены.",
+      "why": "Хороший выбор, когда хочется истории, которая показывает мир через вещи и ремесло, а не через длинные объяснения.",
+      "watchFor": "Посмотри, где художница тщательно прорисовывает узор ткани, а где оставляет фон пустым, чтобы не потерялась эмоция.",
+      "refs": [
+        "bride"
+      ],
+      "critics": null,
+      "formatInfo": "Первый том · 2011 год английского издания Yen Press"
+    }
+  ]
+}

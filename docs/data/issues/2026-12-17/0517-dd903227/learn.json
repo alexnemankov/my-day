@@ -1,0 +1,163 @@
+{
+  "v": 1,
+  "date": "2026-12-17",
+  "revision": "0517-dd903227",
+  "sources": {
+    "curve": {
+      "title": "Resample Curve Node",
+      "publisher": "Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/curve/operations/resample_curve.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-17T05:17:15+01:00"
+    },
+    "jp": {
+      "title": "О курсе Marugoto",
+      "publisher": "Japan Foundation",
+      "url": "https://www.marugoto.org/en/about/",
+      "kind": "primary",
+      "checkedAt": "2026-12-17T05:17:15+01:00"
+    }
+  },
+  "course": {
+    "id": "equal-distance-curve",
+    "category": "course",
+    "title": "Равный шаг по кривой в Geometry Nodes",
+    "summary": "Собери S-образный конвейер и сравни шаг одинаковых деталей вдоль кривой и по горизонтали.",
+    "why": "Равномерность по длине пути даёт предсказуемый ритм на изгибах. Кадр перестаёт выглядеть так, будто детали там скучиваются.",
+    "refs": [
+      "curve"
+    ],
+    "url": "https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/curve/operations/resample_curve.html",
+    "language": "Документация на английском, упражнение на русском",
+    "level": "Средний: Blender Geometry Nodes",
+    "minutes": 35,
+    "outcome": "Один граф Geometry Nodes и два контрольных кадра: равный шаг по X и равный шаг по длине кривой.",
+    "exercise": "Нарисуй S-образный сплайн в плоскости XY. Сделай эталон из 12 меток с равным шагом по X. В другой ветке подай сплайн в Resample Curve (Count: 12), затем через Curve to Points (Evaluated) и Instance on Points расставь одинаковые детали. Передай Rotation из Curve to Points в поворот инстансов и проверь направление локальных осей. Сравни шаг на дугах и отдельно замерь два промежутка по длине пути, а не по прямой.",
+    "detail": "Бесплатный самостоятельный практикум. В режиме Length расстояние между точками приблизительное. Для точного шага сначала обрежь кривую узлом Trim Curve до длины, кратной шагу.",
+    "image": {
+      "alt": "Две волнистые кривые: сверху точки с одинаковым шагом по горизонтали, снизу с одинаковым шагом по длине.",
+      "width": 960,
+      "height": 408,
+      "variants": [
+        {
+          "src": "assets/media/91458ff13322316c344d717da519881896928d8cddcb0788d2ee01faf82ec91d/480.webp",
+          "width": 480,
+          "type": "image/webp"
+        },
+        {
+          "src": "assets/media/91458ff13322316c344d717da519881896928d8cddcb0788d2ee01faf82ec91d/960.webp",
+          "width": 960,
+          "type": "image/webp"
+        }
+      ],
+      "sourceUrl": "https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/curve/operations/resample_curve.html",
+      "credit": "Оригинальная редакционная схема «Моего дня»."
+    }
+  },
+  "lessons": [
+    {
+      "id": "pl-confirm-pickup",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A2–B1",
+      "title": "Подтвердить время встречи",
+      "story": "Пять минут: как подтвердить предложенное время и попросить предупредить о задержке.",
+      "words": [
+        {
+          "term": "potwierdzam",
+          "translation": "подтверждаю"
+        },
+        {
+          "term": "o wpół do szóstej",
+          "translation": "в половине шестого"
+        },
+        {
+          "term": "daj znać",
+          "translation": "дай знать"
+        },
+        {
+          "term": "jeśli się spóźnisz",
+          "translation": "если опоздаешь"
+        }
+      ],
+      "rule": "Wpół do szóstej означает 05:30 или 17:30, а не 06:30. Время суток уточняется контекстом.",
+      "dialogue": [
+        "Potwierdzasz spotkanie o 17:30?",
+        "Tak, potwierdzam. Daj znać, jeśli się spóźnisz."
+      ],
+      "exercise": "Скажи: «Подтверждаю. Дай знать, если опоздаешь».",
+      "answer": "Potwierdzam. Daj znać, jeśli się spóźnisz.",
+      "refs": []
+    },
+    {
+      "id": "en-motion-feedback",
+      "track": "en",
+      "language": "Английский",
+      "level": "B2–C1",
+      "title": "Отзыв о движении без двусмысленности",
+      "story": "Пять минут: дай конкретную правку к анимации, которую не перепутают с изменением камеры.",
+      "words": [
+        {
+          "term": "keep the camera locked",
+          "translation": "оставь камеру неподвижной"
+        },
+        {
+          "term": "hold the final pose",
+          "translation": "задержи финальную позу"
+        },
+        {
+          "term": "ease into the stop",
+          "translation": "плавно замедлись перед остановкой"
+        },
+        {
+          "term": "the handoff reads clearly",
+          "translation": "момент передачи ясно читается"
+        }
+      ],
+      "rule": "Add a hold — добавь паузу в позе. Slow it down — замедли движение. Это разные правки.",
+      "dialogue": [
+        "The handoff reads clearly. Can we hold the final pose for six frames?",
+        "Sure. I’ll keep the camera locked."
+      ],
+      "exercise": "Попроси сохранить неподвижную камеру и задержать финальную позу на шесть кадров.",
+      "answer": "Keep the camera locked and hold the final pose for six frames.",
+      "refs": []
+    },
+    {
+      "id": "ja-menu-order",
+      "track": "discovery",
+      "language": "Японский",
+      "level": "A0",
+      "title": "Заказать одну вещь",
+      "story": "Пять минут: покажи на пункт меню и вежливо попроси одну порцию.",
+      "words": [
+        {
+          "term": "これ (kore)",
+          "translation": "это"
+        },
+        {
+          "term": "ひとつ (hitotsu)",
+          "translation": "одна штука"
+        },
+        {
+          "term": "ください (kudasai)",
+          "translation": "дайте, пожалуйста"
+        },
+        {
+          "term": "みず (mizu)",
+          "translation": "вода"
+        }
+      ],
+      "rule": "これをひとつください: частица を здесь произносится «о» и отмечает предмет просьбы.",
+      "dialogue": [
+        "これをひとつください。",
+        "はい。"
+      ],
+      "exercise": "Скажи: «Одну штуку этого, пожалуйста».",
+      "answer": "これをひとつください。 (Kore o hitotsu kudasai.)",
+      "refs": [
+        "jp"
+      ]
+    }
+  ]
+}

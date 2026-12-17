@@ -1,0 +1,173 @@
+{
+  "v": 1,
+  "date": "2026-12-17",
+  "revision": "0517-dd903227",
+  "sources": {
+    "mpk": {
+      "title": "Праздничное расписание городского транспорта",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/komunikacja/rozklad-jazdy-mpk-wroclaw-swieta-bozego-narodzenia-2026-i-nowy-rok-2027-tramwaje-i-autobusy",
+      "kind": "primary",
+      "checkedAt": "2026-12-17T05:17:15+01:00",
+      "publishedAt": "2026-12-15T13:27:00+01:00"
+    },
+    "poland": {
+      "title": "Рекомендации по безопасности ИИ",
+      "publisher": "Министерство цифровизации Польши",
+      "url": "https://www.gov.pl/web/cyfryzacja/rekomendacja-pelnomocnika-rzadu-ds-cyberbezpieczenstwa-dotyczaca-sztucznej-inteligencji",
+      "kind": "primary",
+      "checkedAt": "2026-12-17T05:17:15+01:00",
+      "publishedAt": "2026-12-16"
+    },
+    "energy": {
+      "title": "Первичное энергопотребление в ЕС в 2025 году",
+      "publisher": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261216-1",
+      "kind": "primary",
+      "checkedAt": "2026-12-17T05:17:15+01:00",
+      "publishedAt": "2026-12-16"
+    },
+    "tech": {
+      "title": "Команда Вроцлавской политехники в Кремниевой долине",
+      "publisher": "Wrocław Tech",
+      "url": "https://pwr.edu.pl/en/university/news/wroclaw-tech-researchers-and-startups-in-silicon-valley-10857.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-17T05:17:15+01:00",
+      "publishedAt": "2026-12-16"
+    },
+    "steam": {
+      "title": "Tinsel Gang: Spruce It Up!",
+      "publisher": "Steam / разработчик",
+      "url": "https://store.steampowered.com/app/5638870/Tinsel_Gang_Spruce_It_Up/",
+      "kind": "primary",
+      "checkedAt": "2026-12-17T05:17:15+01:00",
+      "publishedAt": "2026-12-16"
+    },
+    "anime": {
+      "title": "Расписание аниме на зиму 2027",
+      "publisher": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/pl/news/seasonal-lineup/2026/12/15/winter-2027-anime-crunchyroll",
+      "kind": "primary",
+      "checkedAt": "2026-12-17T05:17:15+01:00",
+      "publishedAt": "2026-12-15"
+    }
+  },
+  "items": [
+    {
+      "category": "wroclaw",
+      "id": "mpk-christmas-2026",
+      "title": "24 декабря трамваи пойдут каждые 30 минут",
+      "summary": "В сочельник во Вроцлаве действует праздничный график: трамваи ходят с интервалом 30 минут, а десять линий прекращают работу в 15:00. На части автобусных маршрутов также отменят поздние рейсы.",
+      "why": "Перед поездкой после 15:00 стоит проверить конкретную линию и обратный маршрут.",
+      "refs": [
+        "mpk"
+      ],
+      "publishedAt": "2026-12-15",
+      "eventDate": "2026-12-24",
+      "image": {
+        "alt": "Трамвай, дата 24 декабря и интервал в 30 минут. У части линий сокращён день; подробности в карточке.",
+        "width": 960,
+        "height": 408,
+        "variants": [
+          {
+            "src": "assets/media/b6cf44e88dd9ba82be4598ed6d818cec6b981954c59da24e56631074f9b2f5a9/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/b6cf44e88dd9ba82be4598ed6d818cec6b981954c59da24e56631074f9b2f5a9/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "sourceUrl": "https://www.wroclaw.pl/komunikacja/rozklad-jazdy-mpk-wroclaw-swieta-bozego-narodzenia-2026-i-nowy-rok-2027-tramwaje-i-autobusy",
+        "credit": "Оригинальная редакционная схема «Моего дня» по сообщению Wrocław.pl."
+      }
+    },
+    {
+      "category": "poland",
+      "id": "pwr-silicon-valley-robotics",
+      "title": "Вроцлавская политехника покажет разработки в Калифорнии",
+      "summary": "17 декабря делегация университета участвует в презентациях для потенциальных партнёров в Маунтин-Вью. В программе — робототехника, космические разработки и пищевые покрытия.",
+      "why": "Это показ разработок и поиск партнёров, а не сообщение о заключённых сделках.",
+      "refs": [
+        "tech"
+      ],
+      "publishedAt": "2026-12-16",
+      "eventDate": "2026-12-17"
+    },
+    {
+      "category": "world",
+      "id": "eu-primary-energy-2025",
+      "title": "Первичное энергопотребление ЕС выросло на 0,9%",
+      "summary": "По данным Eurostat, в 2025 году ЕС потребил 1 213 млн тонн нефтяного эквивалента первичной энергии, на 0,9% больше, чем годом ранее.",
+      "why": "Это показатель всей энергии до преобразования, а не только электричества из розетки.",
+      "refs": [
+        "energy"
+      ],
+      "publishedAt": "2026-12-16",
+      "eventDate": "2026-12-16"
+    },
+    {
+      "category": "ai",
+      "id": "pl-ai-cyber-recommendation",
+      "title": "Польша выпустила рекомендации по безопасности ИИ",
+      "summary": "Министерство цифровизации опубликовало рекомендации для организаций национальной системы кибербезопасности. Среди них — вести реестр ИИ-инструментов, ограничивать доступ агентов и проверять важные действия человеком.",
+      "why": "Это практические рекомендации для организаций, не новый закон.",
+      "refs": [
+        "poland"
+      ],
+      "publishedAt": "2026-12-16",
+      "eventDate": "2026-12-16"
+    },
+    {
+      "category": "3d",
+      "status": "no_update",
+      "reason": "Версия 5.2.6 видна в каталоге ежедневных сборок Blender, но официальный релиз LTS отдельно не подтверждён."
+    },
+    {
+      "category": "motion",
+      "status": "no_update",
+      "reason": "Не подтверждён новый релиз инструмента моушен-дизайна за последние два дня."
+    },
+    {
+      "category": "stock_video",
+      "status": "no_update",
+      "reason": "Не подтверждено новое официальное изменение правил или выплат для авторов стокового видео."
+    },
+    {
+      "category": "games",
+      "id": "tinsel-gang-steam",
+      "title": "Tinsel Gang: Spruce It Up! вышла в Steam",
+      "summary": "16 декабря стартовала компактная игра про украшение ёлки. Действие строится вокруг выбора и размещения праздничных украшений.",
+      "why": "Пример того, как одна простая механика может держать игру без перегруженного интерфейса.",
+      "refs": [
+        "steam"
+      ],
+      "publishedAt": "2026-12-16",
+      "eventDate": "2026-12-16"
+    },
+    {
+      "category": "anime",
+      "id": "crunchyroll-winter-2027",
+      "title": "Crunchyroll показал расписание зимнего аниме",
+      "summary": "Сервис опубликовал список зимних премьер, включая сериалы с началом показа в конце декабря и в январе. График и доступность зависят от региона.",
+      "why": "На польской странице можно проверить пометки о территориях у конкретного тайтла.",
+      "refs": [
+        "anime"
+      ],
+      "publishedAt": "2026-12-15",
+      "eventDate": "2026-12-15"
+    },
+    {
+      "category": "cinema",
+      "status": "no_update",
+      "reason": "Не подтверждена новая кинопремьера с нужной датой и ясной доступностью для польского зрителя."
+    },
+    {
+      "category": "series",
+      "status": "no_update",
+      "reason": "Не подтверждена подходящая новая премьера сериала с ясной доступностью в Польше."
+    }
+  ]
+}

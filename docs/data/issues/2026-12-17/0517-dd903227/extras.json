@@ -1,0 +1,28 @@
+{
+  "v": 1,
+  "date": "2026-12-17",
+  "revision": "0517-dd903227",
+  "sources": {
+    "curve": {
+      "title": "Resample Curve Node",
+      "publisher": "Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/curve/operations/resample_curve.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-17T05:17:15+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "rhythm-test",
+      "category": "challenge",
+      "title": "Одна кривая, два ритма",
+      "summary": "Собери две дорожки из двенадцати одинаковых деталей: с ровным шагом и с одним сознательно удлинённым промежутком.",
+      "why": "Сравнение покажет, где сбой выглядит как ошибка, а где направляет взгляд к главному объекту.",
+      "refs": [
+        "curve"
+      ],
+      "minutes": 15,
+      "detail": "Сделай два кадра с одной неподвижной камеры. Уменьши до 320 px и проверь, виден ли акцент без стрелок и текста."
+    }
+  ]
+}

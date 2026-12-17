@@ -1,0 +1,274 @@
+{
+  "v": 1,
+  "date": "2026-12-17",
+  "revision": "0517-dd903227",
+  "sources": {
+    "pat": {
+      "title": "Paterson",
+      "publisher": "BFI Player",
+      "url": "https://player.bfi.org.uk/rentals/film/watch-paterson-2016-online",
+      "kind": "primary",
+      "checkedAt": "2026-12-17T05:17:15+01:00"
+    },
+    "patcrit": {
+      "title": "Paterson в подборке Каннского фестиваля",
+      "publisher": "BFI",
+      "url": "https://www.bfi.org.uk/lists/cannes-2016-15-favourites",
+      "kind": "review",
+      "checkedAt": "2026-12-17T05:17:15+01:00"
+    },
+    "spring": {
+      "title": "Spring: проект фильма",
+      "publisher": "Blender Studio",
+      "url": "https://studio.blender.org/projects/spring/",
+      "kind": "primary",
+      "checkedAt": "2026-12-17T05:17:15+01:00"
+    },
+    "springvideo": {
+      "title": "Spring: полный фильм",
+      "publisher": "Blender Studio",
+      "url": "https://www.youtube.com/watch?v=WhWc3b3KhnY",
+      "kind": "primary",
+      "checkedAt": "2026-12-17T05:17:15+01:00"
+    },
+    "springframe": {
+      "title": "Исходник кадра и условия CC BY 4.0",
+      "publisher": "Wikimedia Commons / Blender Foundation",
+      "url": "https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm",
+      "kind": "primary",
+      "checkedAt": "2026-12-17T05:17:15+01:00"
+    },
+    "eiz": {
+      "title": "Keep Your Hands Off Eizouken!",
+      "publisher": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/pl/series/GY0X54Q96/keep-your-hands-off-eizouken",
+      "kind": "primary",
+      "checkedAt": "2026-12-17T05:17:15+01:00"
+    },
+    "eizvideo": {
+      "title": "Keep Your Hands Off Eizouken! — официальный трейлер",
+      "publisher": "Crunchyroll",
+      "url": "https://www.youtube.com/watch?v=b95pvNfDv8M",
+      "kind": "primary",
+      "checkedAt": "2026-12-17T05:17:15+01:00"
+    },
+    "helv": {
+      "title": "Helvetica: фильм и материалы",
+      "publisher": "Гэри Хаствит",
+      "url": "https://www.hustwit.com/helvetica",
+      "kind": "primary",
+      "checkedAt": "2026-12-17T05:17:15+01:00"
+    },
+    "rubin": {
+      "title": "The Creative Act: A Way of Being",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/717356/the-creative-act-by-rick-rubin/",
+      "kind": "primary",
+      "checkedAt": "2026-12-17T05:17:15+01:00"
+    },
+    "tan": {
+      "title": "The Arrival: книга и рисунки",
+      "publisher": "Шон Тан",
+      "url": "https://www.shauntan.net/arrival-book",
+      "kind": "primary",
+      "checkedAt": "2026-12-17T05:17:15+01:00"
+    },
+    "witch": {
+      "title": "Witch Hat Atelier: серия и ознакомительная глава",
+      "publisher": "Kodansha",
+      "url": "https://kodansha.us/book/witch-hat-atelier/",
+      "kind": "primary",
+      "checkedAt": "2026-12-17T05:17:15+01:00"
+    },
+    "spring-license": {
+      "title": "Лицензия CC BY 4.0",
+      "publisher": "Creative Commons",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "primary",
+      "checkedAt": "2026-12-17T05:17:15+01:00"
+    }
+  },
+  "items": [
+    {
+      "category": "film",
+      "id": "paterson-2016",
+      "title": "Патерсон",
+      "originalTitle": "Paterson",
+      "year": 2016,
+      "creators": [
+        "Джим Джармуш"
+      ],
+      "genres": [
+        "Драма"
+      ],
+      "summary": "Водитель автобуса пишет стихи между поездками, разговорами и прогулками с собакой. Неделя складывается из обычных дней, которые при внимательном взгляде не так уж похожи.",
+      "why": "Спокойный фильм о том, как замечать материал для творчества в повседневности.",
+      "watchFor": "Сравни утренние кадры: небольшие изменения в повторе задают ритм всему фильму.",
+      "refs": [
+        "pat",
+        "patcrit"
+      ],
+      "critics": {
+        "summary": "BFI выделяет любовное внимание фильма к городу, поэзии и повседневности.",
+        "refs": [
+          "patcrit"
+        ]
+      },
+      "minutes": 118
+    },
+    {
+      "category": "animation",
+      "id": "spring-2019",
+      "title": "Весна",
+      "originalTitle": "Spring",
+      "year": 2019,
+      "creators": [
+        "Энди Горальчик"
+      ],
+      "genres": [
+        "Фэнтези"
+      ],
+      "summary": "Девочка-пастушка и её пёс идут в горы, где смена зимы и весны зависит от встречи с древними духами.",
+      "why": "Фильм рассказывает историю без диалогов, через жест, звук и смену света.",
+      "watchFor": "Посмотри, как тёплый свет на лице выделяет героиню на фоне холодной скалы.",
+      "refs": [
+        "spring",
+        "springvideo",
+        "springframe",
+        "spring-license"
+      ],
+      "critics": null,
+      "minutes": 8,
+      "video": {
+        "provider": "youtube",
+        "url": "https://www.youtube.com/watch?v=WhWc3b3KhnY",
+        "id": "WhWc3b3KhnY"
+      },
+      "image": {
+        "alt": "Кадр из фильма Spring: девочка держит посох с тёплым оранжевым светом.",
+        "width": 960,
+        "height": 402,
+        "variants": [
+          {
+            "src": "assets/media/0cac60d2c13bf112ff66cec6369013a6ff2b97c0b707f67e54219180e532672c/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/0cac60d2c13bf112ff66cec6369013a6ff2b97c0b707f67e54219180e532672c/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm",
+        "credit": "© Blender Foundation / Blender Animation Studio, Spring (2019), реж. Энди Горальчик. Кадр из фильма, уменьшен и перекодирован. CC BY 4.0."
+      }
+    },
+    {
+      "category": "anime",
+      "id": "eizouken-2020",
+      "title": "Руки прочь от кинокружка!",
+      "originalTitle": "Keep Your Hands Off Eizouken!",
+      "year": 2020,
+      "creators": [
+        "Масааки Юаса"
+      ],
+      "genres": [
+        "Комедия"
+      ],
+      "summary": "Три школьницы пробуют снять собственное аниме: одна придумывает миры, другая любит анимировать движение, третья следит за тем, чтобы всё это стало проектом.",
+      "why": "Весёлый сериал о том, что фантазия, ремесло и организация полезны друг другу.",
+      "watchFor": "Заметь, как набросок прямо в кадре превращается в рабочий мир со звуковыми эффектами.",
+      "refs": [
+        "eiz",
+        "eizvideo"
+      ],
+      "critics": null,
+      "video": {
+        "provider": "youtube",
+        "url": "https://www.youtube.com/watch?v=b95pvNfDv8M",
+        "id": "b95pvNfDv8M"
+      }
+    },
+    {
+      "category": "documentary",
+      "id": "helvetica-2007",
+      "title": "Гельветика",
+      "originalTitle": "Helvetica",
+      "year": 2007,
+      "creators": [
+        "Гэри Хаствит"
+      ],
+      "genres": [
+        "Дизайн"
+      ],
+      "summary": "Дизайнеры спорят о гарнитуре Helvetica, а камера ищет её на улицах, вывесках и плакатах.",
+      "why": "После фильма привычные надписи на транспорте и в магазинах начинают выглядеть как решения, а не случайности.",
+      "watchFor": "Приглядись, как одна и та же гарнитура меняет характер от знака к знаку за счёт масштаба и окружения.",
+      "refs": [
+        "helv"
+      ],
+      "critics": null
+    },
+    {
+      "category": "book",
+      "id": "creative-act-2023",
+      "title": "Творческий акт",
+      "originalTitle": "The Creative Act: A Way of Being",
+      "year": 2023,
+      "creators": [
+        "Рик Рубин"
+      ],
+      "genres": [
+        "Нон-фикшн"
+      ],
+      "summary": "Продюсер пишет о внимании, привычках и том, как дать идеям время, прежде чем отбирать и упрощать их.",
+      "why": "Удобная книга на один короткий вечер: можно выбрать один фрагмент, не читая по порядку.",
+      "watchFor": "Выдели разницу между сбором идей и редактированием: на этих этапах нужен разный тип внимания.",
+      "refs": [
+        "rubin"
+      ],
+      "critics": null
+    },
+    {
+      "category": "comic",
+      "id": "the-arrival-tan-2006",
+      "title": "Прибытие",
+      "originalTitle": "The Arrival",
+      "year": 2006,
+      "creators": [
+        "Шон Тан"
+      ],
+      "genres": [
+        "Графический роман"
+      ],
+      "summary": "Мужчина с чемоданом приезжает в неизвестный город. В этой истории без слов даже язык на вывесках непонятен и герою, и читателю.",
+      "why": "Редкий пример того, как читателю дают почувствовать чужой опыт вместо объяснения за кадром.",
+      "watchFor": "Обрати внимание, как сетка мелких кадров растягивает простой бытовой жест во времени.",
+      "refs": [
+        "tan"
+      ],
+      "critics": null
+    },
+    {
+      "category": "manga",
+      "id": "witch-hat-atelier-2016",
+      "title": "Ателье колдовских колпаков",
+      "originalTitle": "Witch Hat Atelier",
+      "year": 2016,
+      "creators": [
+        "Камомэ Сирахама"
+      ],
+      "genres": [
+        "Фэнтези"
+      ],
+      "summary": "Коко мечтает о магии и узнаёт, что заклинание можно нарисовать. Любопытство быстро становится поводом освоить точное ремесло.",
+      "why": "Подходит ради рисунка: правила магии буквально становятся частью композиции страницы.",
+      "watchFor": "Разгляди, как орнамент и штриховка задают форму и ритм магических кругов.",
+      "refs": [
+        "witch"
+      ],
+      "critics": null
+    }
+  ]
+}

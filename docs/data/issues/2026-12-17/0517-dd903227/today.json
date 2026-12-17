@@ -1,0 +1,158 @@
+{
+  "v": 1,
+  "date": "2026-12-17",
+  "revision": "0517-dd903227",
+  "sources": {
+    "weather": {
+      "title": "Почасовой прогноз на 17 декабря",
+      "publisher": "MeteoAtlas",
+      "url": "https://meteoatlas.pl/artykuly/wroclaw-jaka-pogoda-w-czwartek-17-grudnia-2026",
+      "kind": "weather",
+      "checkedAt": "2026-12-17T05:17:15+01:00",
+      "publishedAt": "2026-12-17"
+    },
+    "dawn": {
+      "title": "Почасовой прогноз: 05:00 и температура по ощущениям",
+      "publisher": "Mam Pogodę",
+      "url": "https://mampogode.pl/pogoda/wroclaw/godzinowa",
+      "kind": "weather",
+      "checkedAt": "2026-12-17T05:17:15+01:00"
+    }
+  },
+  "greeting": "Доброе утро",
+  "brief": "Во Вроцлаве к 13:00 около +7 °C, без дождя по прогнозу. Город опубликовал рождественский график транспорта. В практикуме распределяем объекты по длине кривой, а на вечер — короткая анимация «Весна».",
+  "focus": "Проверить расстояния между деталями, а не только их количество",
+  "weather": {
+    "status": "ok",
+    "city": "Вроцлав",
+    "asOf": "2026-12-17T05:17:15+01:00",
+    "tempC": 1,
+    "feelsC": -2,
+    "condition": "cloudy",
+    "sunrise": "2026-12-17T07:50:00+01:00",
+    "sunset": "2026-12-17T15:45:00+01:00",
+    "hours": [
+      {
+        "at": "2026-12-17T08:00:00+01:00",
+        "tempC": 0,
+        "precipPct": null,
+        "windKmh": 12,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-17T09:00:00+01:00",
+        "tempC": 1,
+        "precipPct": null,
+        "windKmh": 12,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-17T10:00:00+01:00",
+        "tempC": 3,
+        "precipPct": null,
+        "windKmh": 13,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-17T11:00:00+01:00",
+        "tempC": 4,
+        "precipPct": null,
+        "windKmh": 10,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-17T12:00:00+01:00",
+        "tempC": 6,
+        "precipPct": null,
+        "windKmh": 9,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-17T13:00:00+01:00",
+        "tempC": 7,
+        "precipPct": null,
+        "windKmh": 10,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-17T14:00:00+01:00",
+        "tempC": 7,
+        "precipPct": null,
+        "windKmh": 8,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-17T15:00:00+01:00",
+        "tempC": 6,
+        "precipPct": null,
+        "windKmh": 8,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-17T16:00:00+01:00",
+        "tempC": 4,
+        "precipPct": null,
+        "windKmh": 8,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-17T17:00:00+01:00",
+        "tempC": 3,
+        "precipPct": null,
+        "windKmh": 8,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-17T18:00:00+01:00",
+        "tempC": 2,
+        "precipPct": null,
+        "windKmh": 9,
+        "condition": "cloudy"
+      }
+    ],
+    "tips": [
+      "Около 13:00–14:00 будет теплее всего: +7 °C, осадки не ожидаются. Утром к 08:00 около нуля.",
+      "Для съёмки на улице лучше оставить время до 15:45: это прогнозируемое время заката.",
+      "Температура в шапке — почасовой прогноз на 05:00."
+    ],
+    "refs": [
+      "weather",
+      "dawn"
+    ]
+  },
+  "calendar": {
+    "status": "unavailable",
+    "items": []
+  },
+  "plans": {
+    "status": "unavailable",
+    "items": []
+  },
+  "advice": [
+    {
+      "id": "spacing-proof",
+      "title": "Проверить шаг на двух изгибах",
+      "why": "Разложи одинаковые детали на прямом и изогнутом участке. Если ритм сбивается только на изгибе, проверь расстояния вдоль пути.",
+      "minutes": 10,
+      "kind": "quick"
+    }
+  ],
+  "quote": null,
+  "highlights": [
+    {
+      "section": "news",
+      "id": "mpk-christmas-2026",
+      "title": "Трамваи 24 декабря: каждые 30 минут"
+    },
+    {
+      "section": "learn",
+      "id": "equal-distance-curve",
+      "title": "Разложи объекты по кривой без сгущений"
+    },
+    {
+      "section": "evening",
+      "id": "spring-2019",
+      "title": "«Весна»: восемь минут Blender-анимации"
+    }
+  ]
+}

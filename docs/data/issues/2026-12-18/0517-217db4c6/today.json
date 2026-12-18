@@ -1,0 +1,148 @@
+{
+  "v": 1,
+  "date": "2026-12-18",
+  "revision": "0517-217db4c6",
+  "sources": {
+    "weather": {
+      "title": "Почасовой прогноз на 18 декабря",
+      "publisher": "Weather Underground",
+      "url": "https://www.wunderground.com/hourly/pl/wroc%C5%82aw/date/2026-12-18",
+      "kind": "weather",
+      "checkedAt": "2026-12-18T05:17:00+01:00"
+    }
+  },
+  "greeting": "Доброе утро",
+  "brief": "Во Вроцлаве утром туман, после 14:00 около +4 °C. Город утвердил бюджет на 2027 год. Сегодня разбираем ритм покадровой анимации, а на вечер — короткометражка про ламу и пингвина.",
+  "focus": "Измени паузу, не перерисовывая движение",
+  "weather": {
+    "status": "ok",
+    "city": "Вроцлав",
+    "asOf": "2026-12-18T05:17:00+01:00",
+    "tempC": -2,
+    "feelsC": -4,
+    "condition": "fog",
+    "sunrise": "2026-12-18T07:51:00+01:00",
+    "sunset": "2026-12-18T15:45:00+01:00",
+    "hours": [
+      {
+        "at": "2026-12-18T08:00:00+01:00",
+        "tempC": -2,
+        "precipPct": 15,
+        "windKmh": 6,
+        "condition": "fog"
+      },
+      {
+        "at": "2026-12-18T09:00:00+01:00",
+        "tempC": -1,
+        "precipPct": 15,
+        "windKmh": 10,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-18T10:00:00+01:00",
+        "tempC": 0,
+        "precipPct": 15,
+        "windKmh": 11,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-18T11:00:00+01:00",
+        "tempC": 1,
+        "precipPct": 3,
+        "windKmh": 11,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-18T12:00:00+01:00",
+        "tempC": 2,
+        "precipPct": 5,
+        "windKmh": 11,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-18T13:00:00+01:00",
+        "tempC": 3,
+        "precipPct": 8,
+        "windKmh": 11,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-18T14:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 8,
+        "windKmh": 10,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-18T15:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 18,
+        "windKmh": 8,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-18T16:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 20,
+        "windKmh": 10,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-18T17:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 9,
+        "windKmh": 8,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-18T18:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 12,
+        "windKmh": 10,
+        "condition": "cloudy"
+      }
+    ],
+    "tips": [
+      "Утром около −2 °C и туман. Для прогулки при свете лучше 13:00–15:00: по прогнозу +3…+4 °C.",
+      "Закат в 15:45. При утреннем тумане учитывай видимость."
+    ],
+    "refs": [
+      "weather"
+    ]
+  },
+  "calendar": {
+    "status": "unavailable",
+    "items": []
+  },
+  "plans": {
+    "status": "unavailable",
+    "items": []
+  },
+  "advice": [
+    {
+      "id": "hold-one-frame",
+      "title": "Сдвинь паузу, не меняя рисунки",
+      "why": "Сделай две версии одного движения. Сравни, где задержка готовит зрителя к действию, а где выглядит как зависание.",
+      "minutes": 10,
+      "kind": "quick"
+    }
+  ],
+  "quote": null,
+  "highlights": [
+    {
+      "section": "news",
+      "id": "wroclaw-budget-2027",
+      "title": "Вроцлав утвердил бюджет на 2027 год"
+    },
+    {
+      "section": "learn",
+      "id": "paperpop-bounce-timing",
+      "title": "Сделай два отскока из шести рисунков"
+    },
+    {
+      "section": "evening",
+      "id": "caminandes-llamigos",
+      "title": "Лама и пингвин в снежной Патагонии"
+    }
+  ]
+}

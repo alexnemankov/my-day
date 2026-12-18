@@ -1,0 +1,249 @@
+{
+  "v": 1,
+  "date": "2026-12-18",
+  "revision": "0517-217db4c6",
+  "sources": {
+    "the-holdovers-2023": {
+      "title": "The Holdovers",
+      "publisher": "Focus Features",
+      "url": "https://www.focusfeatures.com/the-holdovers",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00"
+    },
+    "caminandes-llamigos": {
+      "title": "Caminandes: Llamigos",
+      "publisher": "Blender Studio",
+      "url": "https://studio.blender.org/projects/api/assets/2417/",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00"
+    },
+    "tokyo-godfathers-2003": {
+      "title": "Tokyo Godfathers",
+      "publisher": "GKIDS",
+      "url": "https://gkids.com/films/tokyo-godfathers/",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00"
+    },
+    "biggest-little-farm-2018": {
+      "title": "The Biggest Little Farm",
+      "publisher": "ro*co films",
+      "url": "https://rocofilms.com/films/the-biggest-little-farm/",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00"
+    },
+    "the-employees-ravn": {
+      "title": "The Employees",
+      "publisher": "New Directions",
+      "url": "https://www.ndbooks.com/book/the-employees/",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00"
+    },
+    "ducks-kate-beaton": {
+      "title": "Ducks: Two Years in the Oil Sands",
+      "publisher": "Drawn & Quarterly",
+      "url": "https://drawnandquarterly.com/books/ducks/",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00"
+    },
+    "yokohama-kaidashi-kikou": {
+      "title": "Yokohama Kaidashi Kikou: Deluxe Edition 1",
+      "publisher": "Seven Seas Entertainment",
+      "url": "https://sevenseasentertainment.com/books/yokohama-kaidashi-kikou-deluxe-edition-1/",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00"
+    },
+    "llamigos-video": {
+      "title": "Официальный полный фильм",
+      "publisher": "Blender Studio",
+      "url": "https://www.youtube.com/watch?v=SkVqJ1SGeL0",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00"
+    },
+    "llamigos-frame": {
+      "title": "Исходник кадра и условия использования",
+      "publisher": "Wikimedia Commons / Blender Foundation",
+      "url": "https://commons.wikimedia.org/wiki/File:Blender_Foundation_-_Caminandes_-_Episode_3_-_Llamigos_-_Koro_and_Oti_share_more_food_to_eat_at_night.png",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00"
+    },
+    "llamigos-license": {
+      "title": "Лицензия CC BY 4.0",
+      "publisher": "Creative Commons",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00"
+    }
+  },
+  "items": [
+    {
+      "category": "film",
+      "id": "the-holdovers-2023",
+      "title": "Оставленные",
+      "originalTitle": "The Holdovers",
+      "year": 2023,
+      "creators": [
+        "Александр Пэйн"
+      ],
+      "genres": [
+        "Драма"
+      ],
+      "summary": "В рождественские каникулы в школе-пансионе остаются строгий преподаватель, ученик и повар.",
+      "why": "Несентиментальная история о людях, которым приходится провести праздники вместе.",
+      "watchFor": "Послушай, как музыка и звук пустых коридоров создают ощущение зимы.",
+      "refs": [
+        "the-holdovers-2023"
+      ],
+      "critics": null,
+      "minutes": 133
+    },
+    {
+      "category": "animation",
+      "id": "caminandes-llamigos",
+      "title": "Камина́ндес: Ламигос",
+      "originalTitle": "Caminandes: Llamigos",
+      "year": 2016,
+      "creators": [
+        "Пабло Васкес"
+      ],
+      "genres": [
+        "Комедия"
+      ],
+      "summary": "Лама Коро и пингвин Оти соперничают за ягоду посреди патагонской зимы.",
+      "why": "Две с половиной минуты анимационной комедии без объясняющих реплик.",
+      "watchFor": "Заметь, как короткая пауза перед движением подготавливает шутку.",
+      "refs": [
+        "caminandes-llamigos",
+        "llamigos-video",
+        "llamigos-frame",
+        "llamigos-license"
+      ],
+      "critics": null,
+      "video": {
+        "provider": "youtube",
+        "url": "https://www.youtube.com/watch?v=SkVqJ1SGeL0",
+        "id": "SkVqJ1SGeL0"
+      },
+      "image": {
+        "alt": "Лама Коро и пингвин Оти около фонаря в снежной Патагонии.",
+        "width": 960,
+        "height": 540,
+        "variants": [
+          {
+            "src": "assets/media/c5ffdf53500bc66bca4a18a7e88a14995419de065cdf1b811538d2ce13748bf4/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/c5ffdf53500bc66bca4a18a7e88a14995419de065cdf1b811538d2ce13748bf4/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blender_Foundation_-_Caminandes_-_Episode_3_-_Llamigos_-_Koro_and_Oti_share_more_food_to_eat_at_night.png",
+        "credit": "Blender Foundation / caminandes.com, CC BY 4.0; уменьшено и конвертировано в WebP."
+      }
+    },
+    {
+      "category": "anime",
+      "id": "tokyo-godfathers-2003",
+      "title": "Однажды в Токио",
+      "originalTitle": "Tokyo Godfathers",
+      "year": 2003,
+      "creators": [
+        "Сатоси Кон"
+      ],
+      "genres": [
+        "Трагикомедия"
+      ],
+      "summary": "Трое бездомных находят младенца в рождественскую ночь и отправляются искать его семью.",
+      "why": "Праздничная комедия, где негламурный Токио играет не меньшую роль, чем герои.",
+      "watchFor": "Заметь, как вывески и свет меняют настроение каждого квартала.",
+      "refs": [
+        "tokyo-godfathers-2003"
+      ],
+      "critics": null,
+      "minutes": 92
+    },
+    {
+      "category": "documentary",
+      "id": "biggest-little-farm-2018",
+      "title": "Ферма нашей мечты",
+      "originalTitle": "The Biggest Little Farm",
+      "year": 2018,
+      "creators": [
+        "Джон Честер"
+      ],
+      "genres": [
+        "Документальное кино"
+      ],
+      "summary": "Супруги пытаются восстановить истощённую землю в Калифорнии.",
+      "why": "Смотри как на наблюдение за системой, где решение одной проблемы меняет другую.",
+      "watchFor": "Отследи сезонные повторы кадров и что меняется в знакомом пейзаже.",
+      "refs": [
+        "biggest-little-farm-2018"
+      ],
+      "critics": null,
+      "minutes": 91
+    },
+    {
+      "category": "book",
+      "id": "the-employees-ravn",
+      "title": "Сотрудники",
+      "originalTitle": "The Employees",
+      "year": 2018,
+      "creators": [
+        "Ольга Равн"
+      ],
+      "genres": [
+        "Научная фантастика"
+      ],
+      "summary": "На корабле экипаж привязывается к странным предметам с далёкой планеты.",
+      "why": "Короткий роман о работе, доме и памяти, сделанный из показаний членов экипажа.",
+      "watchFor": "Прислушайся, как личные чувства прорываются сквозь служебные формулировки.",
+      "refs": [
+        "the-employees-ravn"
+      ],
+      "critics": null
+    },
+    {
+      "category": "comic",
+      "id": "ducks-kate-beaton",
+      "title": "Утки: два года в нефтяных песках",
+      "originalTitle": "Ducks: Two Years in the Oil Sands",
+      "year": 2022,
+      "creators": [
+        "Кейт Битон"
+      ],
+      "genres": [
+        "Графический мемуар"
+      ],
+      "summary": "Кейт устраивается на работу в нефтяных песках Альберты.",
+      "why": "Мемуар показывает, что стоит за индустриальным пейзажем и кто в нём работает.",
+      "watchFor": "Заметь, как на широких панелях меняется масштаб человека рядом с техникой.",
+      "refs": [
+        "ducks-kate-beaton"
+      ],
+      "critics": null
+    },
+    {
+      "category": "manga",
+      "id": "yokohama-kaidashi-kikou",
+      "title": "Поездка за покупками в Иокогаму",
+      "originalTitle": "Yokohama Kaidashi Kikou: Deluxe Edition 1",
+      "year": 2022,
+      "creators": [
+        "Хитоси Асинано"
+      ],
+      "genres": [
+        "Повседневность"
+      ],
+      "summary": "Робот Альфа держит маленькое кафе в прибрежном мире, который меняется очень неспешно.",
+      "why": "Фантастика про наблюдение и маленькие радости, которую не хочется читать залпом.",
+      "watchFor": "Посмотри, сколько места на страницах отдано морю и молчанию между репликами.",
+      "refs": [
+        "yokohama-kaidashi-kikou"
+      ],
+      "critics": null
+    }
+  ]
+}

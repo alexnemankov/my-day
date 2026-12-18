@@ -1,0 +1,36 @@
+{
+  "v": 1,
+  "date": "2026-12-18",
+  "revision": "0517-217db4c6",
+  "sources": {
+    "paper": {
+      "title": "PaperPop: бесплатный режим",
+      "publisher": "Creature Art Teacher",
+      "url": "https://creatureartteacher.com/paperpop/",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00"
+    },
+    "hubble": {
+      "title": "Календарь на 2027 год",
+      "publisher": "ESA/Hubble",
+      "url": "https://esahubble.org/forscientists/announcements/sci26008/",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00",
+      "publishedAt": "2026-12-17"
+    }
+  },
+  "items": [
+    {
+      "id": "pause-without-redrawing",
+      "category": "challenge",
+      "title": "Пауза до действия или после?",
+      "summary": "Выбери одно движение в тесте отскока и переставь паузу, не меняя рисунков и общей длительности.",
+      "why": "Сможешь отделить эффект ритма от эффекта дополнительной позы.",
+      "refs": [
+        "paper"
+      ],
+      "minutes": 15,
+      "detail": "Покажи обе версии в случайном порядке и спроси, где движение ощущается тяжелее."
+    }
+  ]
+}

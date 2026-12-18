@@ -1,0 +1,173 @@
+{
+  "v": 1,
+  "date": "2026-12-18",
+  "revision": "0517-217db4c6",
+  "sources": {
+    "wroclaw-budget-2027": {
+      "title": "Вроцлав утвердил бюджет на 2027 год",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/dla-mieszkanca/budzet-wroclawia-2027-uchwalony-jakie-inwestycje-i-wydatki",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00",
+      "publishedAt": "2026-12-17T17:07:00+01:00"
+    },
+    "esa-warsaw-agreement": {
+      "title": "ESA одобрила подписание соглашения о центре в Варшаве",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00",
+      "publishedAt": "2026-12-17"
+    },
+    "epica-climate-archive": {
+      "title": "В Антарктиде извлекли ледяной архив на 1,2 млн лет",
+      "publisher": "Еврокомиссия",
+      "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/eu-funded-project-beyond-epica-wins-change-award-2026-reaching-least-12-million-years-climate-2026-12-17_en",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00",
+      "publishedAt": "2026-12-17"
+    },
+    "google-research-activation": {
+      "title": "Девять команд проверят гипотезы, предложенные с помощью ИИ",
+      "publisher": "Google.org",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00",
+      "publishedAt": "2026-12-17"
+    },
+    "three-multiclip-fixture": {
+      "title": "Тестовый GLB с пятью анимациями для Three.js",
+      "publisher": "Three.js Forum / автор модели",
+      "url": "https://discourse.threejs.org/t/testing-multi-clip-glb-exports-with-three-js/99296",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00",
+      "publishedAt": "2026-12-17"
+    },
+    "paperpop-launch": {
+      "title": "PaperPop: покадровая анимация в браузере",
+      "publisher": "Creature Art Teacher",
+      "url": "https://creatureartteacher.com/paperpop/",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00",
+      "publishedAt": "2026-12-17"
+    }
+  },
+  "items": [
+    {
+      "category": "wroclaw",
+      "id": "wroclaw-budget-2027",
+      "title": "Вроцлав утвердил бюджет на 2027 год",
+      "summary": "17 декабря городской совет одобрил план: 10,551 млрд злотых расходов и 9,077 млрд доходов. На образование запланировано 3,71 млрд, на транспорт и связь — 2,055 млрд.",
+      "why": "Это план на 2027 год, а не отчёт о потраченных деньгах.",
+      "refs": [
+        "wroclaw-budget-2027"
+      ],
+      "publishedAt": "2026-12-17",
+      "eventDate": "2026-12-17",
+      "image": {
+        "alt": "План бюджета: 10,55 млрд злотых расходов и 9,08 млрд доходов.",
+        "width": 960,
+        "height": 408,
+        "variants": [
+          {
+            "src": "assets/media/ac35db7f518b61dbe0a2c1a56f1d046ce99eea2fc1647c0cfd2bdb5caf03f28a/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/ac35db7f518b61dbe0a2c1a56f1d046ce99eea2fc1647c0cfd2bdb5caf03f28a/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "sourceUrl": "https://www.wroclaw.pl/dla-mieszkanca/budzet-wroclawia-2027-uchwalony-jakie-inwestycje-i-wydatki",
+        "credit": "Оригинальная редакционная схема, данные Wrocław.pl."
+      }
+    },
+    {
+      "category": "poland",
+      "id": "esa-warsaw-agreement",
+      "title": "ESA одобрила подписание соглашения о центре в Варшаве",
+      "summary": "Совет Европейского космического агентства разрешил подписание соглашения о размещении центра в Варшаве. Это шаг к его созданию, а не объявление об открытии.",
+      "why": "Следующее, что стоит отслеживать, — подписание соглашения и уточнение задач центра.",
+      "refs": [
+        "esa-warsaw-agreement"
+      ],
+      "publishedAt": "2026-12-17",
+      "eventDate": "2026-12-17"
+    },
+    {
+      "category": "world",
+      "id": "epica-climate-archive",
+      "title": "В Антарктиде извлекли ледяной архив на 1,2 млн лет",
+      "summary": "Еврокомиссия сообщила о награде Beyond EPICA. Керн длиной около 2,8 км извлекли в январе 2025 года; он сохраняет непрерывную климатическую запись как минимум за 1,2 млн лет.",
+      "why": "Воздух в пузырьках позволяет анализировать состав древней атмосферы.",
+      "refs": [
+        "epica-climate-archive"
+      ],
+      "publishedAt": "2026-12-17",
+      "eventDate": "2026-12-16"
+    },
+    {
+      "category": "ai",
+      "id": "google-research-activation",
+      "title": "Девять команд проверят гипотезы, предложенные с помощью ИИ",
+      "summary": "Google.org объявила о поддержке девяти команд: они получат ресурсы для экспериментальных проверок гипотез.",
+      "why": "Это финансирование проверок, а не доказательство того, что предложенные гипотезы верны.",
+      "refs": [
+        "google-research-activation"
+      ],
+      "publishedAt": "2026-12-17",
+      "eventDate": "2026-12-17"
+    },
+    {
+      "category": "3d",
+      "id": "three-multiclip-fixture",
+      "title": "Тестовый GLB с пятью анимациями для Three.js",
+      "summary": "Автор поделился моделью CC0 с пятью клипами для проверки экспорта и импорта GLB. Это ассет сообщества, не релиз Three.js.",
+      "why": "Удобно проверить, что загрузчик видит все клипы и не теряет имена.",
+      "refs": [
+        "three-multiclip-fixture"
+      ],
+      "publishedAt": "2026-12-17",
+      "eventDate": "2026-12-17"
+    },
+    {
+      "category": "motion",
+      "id": "paperpop-launch",
+      "title": "PaperPop: покадровая анимация в браузере",
+      "summary": "Creature Art Teacher представил браузерный редактор покадровой анимации с бесплатным режимом, просветом соседних рисунков и экспортом.",
+      "why": "Можно сравнить тайминг коротких сцен без установки отдельной программы.",
+      "refs": [
+        "paperpop-launch"
+      ],
+      "publishedAt": "2026-12-17",
+      "eventDate": "2026-12-17"
+    },
+    {
+      "category": "stock_video",
+      "status": "no_update",
+      "reason": "Не нашлось свежего обновления, которое удалось подтвердить первоисточником и стоило выделить в этом выпуске."
+    },
+    {
+      "category": "games",
+      "status": "no_update",
+      "reason": "Не нашлось свежего обновления, которое удалось подтвердить первоисточником и стоило выделить в этом выпуске."
+    },
+    {
+      "category": "anime",
+      "status": "no_update",
+      "reason": "Не нашлось свежего обновления, которое удалось подтвердить первоисточником и стоило выделить в этом выпуске."
+    },
+    {
+      "category": "cinema",
+      "status": "no_update",
+      "reason": "Не нашлось свежего обновления, которое удалось подтвердить первоисточником и стоило выделить в этом выпуске."
+    },
+    {
+      "category": "series",
+      "status": "no_update",
+      "reason": "Не нашлось свежего обновления, которое удалось подтвердить первоисточником и стоило выделить в этом выпуске."
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "v": 1,
+  "date": "2026-12-18",
+  "revision": "0517-217db4c6",
+  "sources": {
+    "paper": {
+      "title": "Условия бесплатного режима PaperPop",
+      "publisher": "Creature Art Teacher",
+      "url": "https://creatureartteacher.com/paperpop/",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00"
+    },
+    "paper-app": {
+      "title": "Открыть редактор PaperPop",
+      "publisher": "Creature Art Teacher",
+      "url": "https://animation.creatureartteacher.com/",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00"
+    },
+    "jp": {
+      "title": "О курсе Marugoto",
+      "publisher": "Japan Foundation",
+      "url": "https://www.marugoto.org/en/about/",
+      "kind": "primary",
+      "checkedAt": "2026-12-18T05:17:00+01:00"
+    }
+  },
+  "course": {
+    "id": "paperpop-bounce-timing",
+    "category": "course",
+    "title": "Шесть рисунков, два характера отскока",
+    "summary": "Упражнение в бесплатном браузерном PaperPop: одна и та же последовательность рисунков, но две разные длительности поз.",
+    "why": "Проверишь, насколько характер движения меняется одним таймингом, без новых рисунков.",
+    "refs": [
+      "paper",
+      "paper-app"
+    ],
+    "url": "https://animation.creatureartteacher.com/",
+    "language": "Интерфейс на английском, упражнение на русском",
+    "level": "Средний: покадровый моушен-дизайн",
+    "minutes": 25,
+    "outcome": "Два коротких теста отскока шарика с одинаковыми рисунками, но разной паузой.",
+    "exercise": "Нарисуй шесть поз: верх, падение, касание, сжатие, отрыв и возвращение. Включи просвет соседних кадров. На таймлайне 12 fps собери версию на 12 кадров с каждой позой по два кадра. Затем оставь 12 кадров, но удлини верхнюю позу на два кадра, сократив по одному кадру падение и отрыв. Сравни оба экспорта.",
+    "detail": "Смотри оба теста на одинаковом размере и без звука. Проверь, читается ли контакт и кажется ли пауза намеренной.",
+    "image": {
+      "alt": "Шесть поз отскока и две дорожки тайминга: равные выдержки и удлинённая верхняя поза.",
+      "width": 960,
+      "height": 408,
+      "variants": [
+        {
+          "src": "assets/media/24df0005ddb48c878d822846c9bc1b62734d41e2df2f61407b2f26c08a0c8447/480.webp",
+          "width": 480,
+          "type": "image/webp"
+        },
+        {
+          "src": "assets/media/24df0005ddb48c878d822846c9bc1b62734d41e2df2f61407b2f26c08a0c8447/960.webp",
+          "width": 960,
+          "type": "image/webp"
+        }
+      ],
+      "sourceUrl": "https://creatureartteacher.com/paperpop/",
+      "credit": "Оригинальная редакционная схема упражнения."
+    }
+  },
+  "lessons": [
+    {
+      "id": "pl-slip-wet-sidewalk",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A2–B1",
+      "title": "Предупредить о скользком тротуаре",
+      "story": "Короткие фразы для зимней прогулки.",
+      "words": [
+        {
+          "term": "ślisko",
+          "translation": "скользко"
+        },
+        {
+          "term": "chodnik",
+          "translation": "тротуар"
+        },
+        {
+          "term": "uważaj",
+          "translation": "будь осторожен"
+        },
+        {
+          "term": "na zakręcie",
+          "translation": "на повороте"
+        }
+      ],
+      "rule": "Uważaj, bo… означает «осторожно, потому что…».",
+      "dialogue": [
+        "Uważaj, bo na zakręcie jest ślisko.",
+        "Dzięki, pójdę wolniej."
+      ],
+      "exercise": "Скажи: «Осторожно, на тротуаре скользко».",
+      "answer": "Uważaj, bo na chodniku jest ślisko.",
+      "refs": []
+    },
+    {
+      "id": "en-frame-contact",
+      "track": "en",
+      "language": "Английский",
+      "level": "B2–C1",
+      "title": "Объяснить, где теряется контакт",
+      "story": "Какая небольшая правка делает приземление читаемым?",
+      "words": [
+        {
+          "term": "contact frame",
+          "translation": "кадр контакта"
+        },
+        {
+          "term": "hang time",
+          "translation": "время в воздухе"
+        },
+        {
+          "term": "drag out",
+          "translation": "затягивать"
+        },
+        {
+          "term": "read as a bounce",
+          "translation": "считываться как отскок"
+        }
+      ],
+      "rule": "Hold the contact for one more frame — задержи именно позу контакта, а не весь шот.",
+      "dialogue": [
+        "The contact gets lost at full speed.",
+        "Let’s hold it for one more frame."
+      ],
+      "exercise": "Попроси задержать контакт на один кадр, не меняя время в воздухе.",
+      "answer": "Hold the contact for one more frame without changing the hang time.",
+      "refs": []
+    },
+    {
+      "id": "ja-find-station",
+      "track": "discovery",
+      "language": "Японский",
+      "level": "A0",
+      "title": "Спросить, где станция",
+      "story": "Один вопрос, который пригодится в дороге.",
+      "words": [
+        {
+          "term": "えき (eki)",
+          "translation": "станция"
+        },
+        {
+          "term": "どこ (doko)",
+          "translation": "где"
+        },
+        {
+          "term": "すみません (sumimasen)",
+          "translation": "извините"
+        },
+        {
+          "term": "あそこ (asoko)",
+          "translation": "вон там"
+        }
+      ],
+      "rule": "Шаблон X は どこですか? Частица は здесь произносится «ва».",
+      "dialogue": [
+        "すみません、えきはどこですか。",
+        "あそこです。"
+      ],
+      "exercise": "Спроси: «Извините, где станция?»",
+      "answer": "すみません、えきはどこですか。 (Sumimasen, eki wa doko desu ka.)",
+      "refs": [
+        "jp"
+      ]
+    }
+  ]
+}

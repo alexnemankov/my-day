@@ -1,0 +1,143 @@
+{
+  "v": 1,
+  "date": "2026-12-19",
+  "revision": "0517-86c1e49a",
+  "sources": {
+    "piekna-zmudzka-two-way": {
+      "title": "Piękna и Żmudzka снова двусторонние",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/inwestycje-wroclaw/koniec-remontow-ulic-pieknej-i-zmudzkiej-od-19-grudnia-pojedziemy-nimi-w-dwoch-kierunkach",
+      "kind": "primary",
+      "checkedAt": "2026-12-19T05:17:00+01:00",
+      "publishedAt": "2026-12-17T20:20:00+01:00"
+    },
+    "gddkia-road-alerts-senate": {
+      "title": "Сенат рассмотрел поправки к закону о дорогах",
+      "publisher": "Сенат Польши",
+      "url": "https://www.senat.gov.pl/aktualnoscilista/art,18011,71-posiedzenie-senatu-trzeci-dzien.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-19T05:17:00+01:00",
+      "publishedAt": "2026-12-18"
+    },
+    "eu-steel-quotas-december": {
+      "title": "Еврокомиссия обновила распределение квот на сталь",
+      "publisher": "Еврокомиссия",
+      "url": "https://policy.trade.ec.europa.eu/enforcement-and-protection/protecting-eu-steelmaking_en?prefLang=pl",
+      "kind": "primary",
+      "checkedAt": "2026-12-19T05:17:00+01:00",
+      "publishedAt": "2026-12-18"
+    },
+    "chatgpt-voice-live12": {
+      "title": "OpenAI начала внедрять Live 1.2 в голосовом режиме",
+      "publisher": "OpenAI",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "kind": "primary",
+      "checkedAt": "2026-12-19T05:17:00+01:00",
+      "publishedAt": "2026-12-18"
+    }
+  },
+  "items": [
+    {
+      "category": "wroclaw",
+      "id": "piekna-zmudzka-two-way",
+      "title": "Piękna и Żmudzka снова двусторонние",
+      "summary": "С 19 декабря возвращается движение в обе стороны на Piękna между Nyska и Bardzka и на Żmudzka между Kiełczowska и Litewska. Раньше эти участки пропускали машины только в одном направлении из-за ремонта.",
+      "why": "Если навигатор ещё ведёт в объезд, проверь маршрут: односторонний режим действовал на время ремонта.",
+      "publishedAt": "2026-12-17T20:20:00+01:00",
+      "eventDate": "2026-12-19",
+      "refs": [
+        "piekna-zmudzka-two-way"
+      ],
+      "image": {
+        "alt": "Двустороннее движение: Piękna между Nyska и Bardzka, Żmudzka между Kiełczowska и Litewska.",
+        "width": 960,
+        "height": 408,
+        "variants": [
+          {
+            "src": "assets/media/5cb6463033ae14a579c22f879540c614c41b074f98f667d750ea8ba72eec133f/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/5cb6463033ae14a579c22f879540c614c41b074f98f667d750ea8ba72eec133f/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "sourceUrl": "https://www.wroclaw.pl/inwestycje-wroclaw/koniec-remontow-ulic-pieknej-i-zmudzkiej-od-19-grudnia-pojedziemy-nimi-w-dwoch-kierunkach",
+        "credit": "Оригинальная редакционная схема."
+      }
+    },
+    {
+      "category": "poland",
+      "id": "gddkia-road-alerts-senate",
+      "title": "Сенат рассмотрел поправки к закону о дорогах",
+      "summary": "В материалах заседания 18 декабря описана бесплатная служба GDDKiA, которая будет сообщать о дорожных происшествиях и рисках как минимум на польских участках сети TEN-T.",
+      "why": "Это новость о рассмотрении закона, а не о запуске сервиса.",
+      "publishedAt": "2026-12-18",
+      "eventDate": "2026-12-18",
+      "refs": [
+        "gddkia-road-alerts-senate"
+      ]
+    },
+    {
+      "category": "world",
+      "id": "eu-steel-quotas-december",
+      "title": "Еврокомиссия обновила распределение квот на сталь",
+      "summary": "18 декабря Еврокомиссия опубликовала акт, который меняет распределение тарифных квот на импорт стали между торговыми партнёрами ЕС.",
+      "why": "Меняется распределение квот между поставщиками. Это не объявление о запрете на ввоз стали.",
+      "publishedAt": "2026-12-18",
+      "eventDate": "2026-12-18",
+      "refs": [
+        "eu-steel-quotas-december"
+      ]
+    },
+    {
+      "category": "ai",
+      "id": "chatgpt-voice-live12",
+      "title": "OpenAI начала внедрять Live 1.2 в голосовом режиме",
+      "summary": "На Free и Go обновляется голосовое общение без видео. На Plus и Pro в мобильных приложениях доступны камера и демонстрация экрана для голосового чата.",
+      "why": "Это поэтапное обновление: наличие функции зависит от тарифа и приложения.",
+      "publishedAt": "2026-12-18",
+      "eventDate": "2026-12-18",
+      "refs": [
+        "chatgpt-voice-live12"
+      ]
+    },
+    {
+      "category": "3d",
+      "status": "no_update",
+      "reason": "Не удалось подтвердить свежую новость для этой рубрики по первоисточнику."
+    },
+    {
+      "category": "motion",
+      "status": "no_update",
+      "reason": "Не удалось подтвердить свежую новость для этой рубрики по первоисточнику."
+    },
+    {
+      "category": "stock_video",
+      "status": "no_update",
+      "reason": "Не удалось подтвердить свежую новость для этой рубрики по первоисточнику."
+    },
+    {
+      "category": "games",
+      "status": "no_update",
+      "reason": "Не удалось подтвердить свежую новость для этой рубрики по первоисточнику."
+    },
+    {
+      "category": "anime",
+      "status": "no_update",
+      "reason": "Не удалось подтвердить свежую новость для этой рубрики по первоисточнику."
+    },
+    {
+      "category": "cinema",
+      "status": "no_update",
+      "reason": "Не удалось подтвердить свежую новость для этой рубрики по первоисточнику."
+    },
+    {
+      "category": "series",
+      "status": "no_update",
+      "reason": "Не удалось подтвердить свежую новость для этой рубрики по первоисточнику."
+    }
+  ]
+}

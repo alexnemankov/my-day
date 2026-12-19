@@ -1,0 +1,209 @@
+{
+  "v": 1,
+  "date": "2026-12-19",
+  "revision": "0517-86c1e49a",
+  "sources": {
+    "tampopo-1985": {
+      "title": "Официальная страница: Tampopo",
+      "publisher": "The Criterion Collection",
+      "url": "https://www.criterion.com/films/28880-tampopo",
+      "kind": "primary",
+      "checkedAt": "2026-12-19T05:17:00+01:00"
+    },
+    "ernest-celestine": {
+      "title": "Официальная страница: Ernest & Celestine",
+      "publisher": "GKIDS",
+      "url": "https://gkids.com/films/ernest-celestine/",
+      "kind": "primary",
+      "checkedAt": "2026-12-19T05:17:00+01:00"
+    },
+    "night-is-short-2017": {
+      "title": "Официальная страница: The Night Is Short, Walk On Girl",
+      "publisher": "GKIDS",
+      "url": "https://gkids.com/films/night-is-short-walk-on-girl/",
+      "kind": "primary",
+      "checkedAt": "2026-12-19T05:17:00+01:00"
+    },
+    "the-gleaners-and-i": {
+      "title": "Официальная страница: The Gleaners and I",
+      "publisher": "The Criterion Collection",
+      "url": "https://www.criterion.com/films/30368-the-gleaners-and-i",
+      "kind": "primary",
+      "checkedAt": "2026-12-19T05:17:00+01:00"
+    },
+    "housekeeper-professor": {
+      "title": "Официальная страница: The Housekeeper and the Professor",
+      "publisher": "Macmillan",
+      "url": "https://us.macmillan.com/books/9780312427801/thehousekeeperandtheprofessor/",
+      "kind": "primary",
+      "checkedAt": "2026-12-19T05:17:00+01:00"
+    },
+    "customer-always-wrong": {
+      "title": "Официальная страница: The Customer Is Always Wrong",
+      "publisher": "Drawn & Quarterly",
+      "url": "https://drawnandquarterly.com/books/customer-always-wrong/",
+      "kind": "primary",
+      "checkedAt": "2026-12-19T05:17:00+01:00"
+    },
+    "sunny-taiyo-matsumoto": {
+      "title": "Официальная страница: Sunny",
+      "publisher": "VIZ",
+      "url": "https://www.viz.com/manga-books/manga/sunny-volume-1/product/3216",
+      "kind": "primary",
+      "checkedAt": "2026-12-19T05:17:00+01:00"
+    },
+    "tampopo-trailer": {
+      "title": "Официальный трейлер «Тампопо»",
+      "publisher": "Criterion Channel",
+      "url": "https://www.criterionchannel.com/supplements/9IrUGJHI/tampopo-trailer",
+      "kind": "primary",
+      "checkedAt": "2026-12-19T05:17:00+01:00"
+    }
+  },
+  "items": [
+    {
+      "category": "film",
+      "id": "tampopo-1985",
+      "title": "Тампопо",
+      "originalTitle": "Tampopo",
+      "year": 1985,
+      "creators": [
+        "Дзюдзо Итами"
+      ],
+      "genres": [
+        "Комедия"
+      ],
+      "summary": "Владелица маленькой лапшичной собирает команду, чтобы научиться готовить рамен, за которым хочется возвращаться.",
+      "why": "Это вестерн, где вместо дуэли учатся варить бульон. Лучший выбор вечера, если хочется чего-то одновременно тёплого и странного.",
+      "watchFor": "Посмотри, как Итами снимает миску рамена: крупные планы меняют темп сцены так же сильно, как реплики.",
+      "refs": [
+        "tampopo-1985",
+        "tampopo-trailer"
+      ],
+      "critics": null,
+      "minutes": 114
+    },
+    {
+      "category": "animation",
+      "id": "ernest-celestine",
+      "title": "Эрнест и Селестина",
+      "originalTitle": "Ernest & Celestine",
+      "year": 2012,
+      "creators": [
+        "Бенжамен Реннер",
+        "Стефан Обье",
+        "Венсан Патар"
+      ],
+      "genres": [
+        "Анимация"
+      ],
+      "summary": "Мышка, которая хочет рисовать, знакомится с медведем-музыкантом, хотя их общества считают такую дружбу невозможной.",
+      "why": "Тёплая история, которая оставляет место тишине и не объясняет чувства за героев.",
+      "watchFor": "Заметь, где контур заканчивается, а форму продолжает лёгкая акварельная заливка.",
+      "refs": [
+        "ernest-celestine"
+      ],
+      "critics": null
+    },
+    {
+      "category": "anime",
+      "id": "night-is-short-2017",
+      "title": "Ночь коротка, гуляй, девчонка",
+      "originalTitle": "The Night Is Short, Walk On Girl",
+      "year": 2017,
+      "creators": [
+        "Масааки Юаса"
+      ],
+      "genres": [
+        "Аниме"
+      ],
+      "summary": "Девушка отправляется гулять по Киото, а студент пытается устроить якобы случайную встречу с ней.",
+      "why": "Хороший выбор, когда хочется, чтобы обычная прогулка превратилась в визуальный карнавал.",
+      "watchFor": "Следи, как меняется походка героини, когда вокруг неё меняются цвет, перспектива и темп.",
+      "refs": [
+        "night-is-short-2017"
+      ],
+      "critics": null
+    },
+    {
+      "category": "documentary",
+      "id": "the-gleaners-and-i",
+      "title": "Собиратели и собирательница",
+      "originalTitle": "The Gleaners and I",
+      "year": 2000,
+      "creators": [
+        "Аньес Варда"
+      ],
+      "genres": [
+        "Документальное кино"
+      ],
+      "summary": "Варда встречает людей, которые подбирают оставшееся после сбора урожая и находят применение вещам, выброшенным другими.",
+      "why": "Фильм о внимании: режиссёр замечает ценность там, где остальные уже отводят взгляд.",
+      "watchFor": "Присмотрись, как Варда использует маленькую ручную камеру: случайные детали становятся частью дневника.",
+      "refs": [
+        "the-gleaners-and-i"
+      ],
+      "critics": null
+    },
+    {
+      "category": "book",
+      "id": "housekeeper-professor",
+      "title": "Домработница и профессор",
+      "originalTitle": "The Housekeeper and the Professor",
+      "year": 2003,
+      "creators": [
+        "Ёко Огава"
+      ],
+      "genres": [
+        "Роман"
+      ],
+      "summary": "Домработница и её сын знакомятся с математиком, который удерживает новые воспоминания лишь около 80 минут.",
+      "why": "Негромкий роман о заботе, в котором числа становятся способом установить контакт.",
+      "watchFor": "Следи, как меняется смысл одних и тех же вопросов, когда их приходится задавать заново.",
+      "refs": [
+        "housekeeper-professor"
+      ],
+      "critics": null
+    },
+    {
+      "category": "comic",
+      "id": "customer-always-wrong",
+      "title": "Клиент всегда неправ",
+      "originalTitle": "The Customer Is Always Wrong",
+      "year": 2017,
+      "creators": [
+        "Мими Понд"
+      ],
+      "genres": [
+        "Графический роман"
+      ],
+      "summary": "Молодая художница работает в закусочной Окленда, среди завсегдатаев и коллег со своими странными историями.",
+      "why": "Читается как живая смена в общепите: много смешных деталей, но за прилавком не всегда смешно.",
+      "watchFor": "Посмотри, как смена масштаба между групповой сценой и одним лицом расставляет акценты.",
+      "refs": [
+        "customer-always-wrong"
+      ],
+      "critics": null
+    },
+    {
+      "category": "manga",
+      "id": "sunny-taiyo-matsumoto",
+      "title": "Санни",
+      "originalTitle": "Sunny",
+      "year": 2010,
+      "creators": [
+        "Тайё Мацумото"
+      ],
+      "genres": [
+        "Манга"
+      ],
+      "summary": "Дети из приюта превращают старую машину во дворе в место для игр, разговоров и воображаемых поездок.",
+      "why": "Мацумото показывает детство без назидания: большая эмоция часто умещается в маленьком жесте.",
+      "watchFor": "Обрати внимание, как тесный салон машины на рисунках то сближает детей, то отделяет их от двора.",
+      "refs": [
+        "sunny-taiyo-matsumoto"
+      ],
+      "critics": null
+    }
+  ]
+}

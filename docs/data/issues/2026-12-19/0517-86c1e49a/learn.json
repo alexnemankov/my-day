@@ -1,0 +1,163 @@
+{
+  "v": 1,
+  "date": "2026-12-19",
+  "revision": "0517-86c1e49a",
+  "sources": {
+    "three": {
+      "title": "Render Targets: руководство и примеры с исходным кодом",
+      "publisher": "Three.js Manual",
+      "url": "https://threejs.org/manual/pages/rendertargets.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-19T05:17:00+01:00"
+    },
+    "jp": {
+      "title": "Marugoto: вводные материалы по японскому",
+      "publisher": "Japan Foundation",
+      "url": "https://www.marugoto.jpf.go.jp/",
+      "kind": "primary",
+      "checkedAt": "2026-12-19T05:17:00+01:00"
+    }
+  },
+  "course": {
+    "id": "three-render-target-monitor",
+    "category": "course",
+    "title": "Живой экран внутри Three.js-сцены",
+    "summary": "Бесплатное руководство Three.js по рендеру во вспомогательную текстуру; упражнение превращает пример в интерактивный экран внутри сцены.",
+    "why": "Так можно добавить работающую камеру наблюдения или панель телеметрии без видеофайла.",
+    "refs": [
+      "three"
+    ],
+    "url": "https://threejs.org/manual/pages/rendertargets.html",
+    "language": "Руководство на английском, упражнение на русском",
+    "level": "Средний: нужно уметь собрать сцену Three.js",
+    "minutes": 35,
+    "outcome": "Вращающийся объект и экран, показывающий его с неподвижной второй камеры.",
+    "exercise": "Возьми открытый пример с render target. Отрисуй объект второй камерой во вспомогательную текстуру 512×512 через setRenderTarget(target). Верни вывод на холст через setRenderTarget(null), подай target.texture на материал плоскости и отрисуй главную сцену. Держи монитор вне вспомогательной сцены, чтобы он не считывал собственный кадр.",
+    "detail": "Сравни 256×256 и 512×512 при одинаковом размере монитора. Проверь, что изображение обновляется и пропорции не меняются при ресайзе.",
+    "image": {
+      "alt": "Вторая камера передаёт изображение в текстуру, а текстура выводится на экран в 3D-сцене.",
+      "width": 960,
+      "height": 408,
+      "variants": [
+        {
+          "src": "assets/media/c622a415b5ee49f8f6279e21440d18325dd22d24715670f8a8e74726ef5871a7/480.webp",
+          "width": 480,
+          "type": "image/webp"
+        },
+        {
+          "src": "assets/media/c622a415b5ee49f8f6279e21440d18325dd22d24715670f8a8e74726ef5871a7/960.webp",
+          "width": 960,
+          "type": "image/webp"
+        }
+      ],
+      "sourceUrl": "https://threejs.org/manual/pages/rendertargets.html",
+      "credit": "Оригинальная редакционная схема."
+    }
+  },
+  "lessons": [
+    {
+      "id": "pl-zamiast",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A2–B1",
+      "title": "Предложить замену: zamiast",
+      "story": "Короткий разговор, когда первый вариант не подходит.",
+      "words": [
+        {
+          "term": "zamiast",
+          "translation": "вместо"
+        },
+        {
+          "term": "wpaść",
+          "translation": "заскочить"
+        },
+        {
+          "term": "przełożyć",
+          "translation": "перенести"
+        },
+        {
+          "term": "pasuje mi",
+          "translation": "мне подходит"
+        }
+      ],
+      "rule": "После zamiast перед существительным обычно нужен родительный падеж: zamiast kawy. С глаголом употребляется инфинитив: zamiast czekać.",
+      "dialogue": [
+        "Może herbata zamiast kawy?",
+        "Jasne, herbata mi pasuje."
+      ],
+      "exercise": "Предложи встретиться в воскресенье вместо субботы.",
+      "answer": "Może spotkamy się w niedzielę zamiast w sobotę?",
+      "refs": []
+    },
+    {
+      "id": "en-render-scope",
+      "track": "en",
+      "language": "Английский",
+      "level": "B2–C1",
+      "title": "Уточнить границы правки",
+      "story": "Фразы для обратной связи, когда композиция устраивает, а сам эффект нужно изменить.",
+      "words": [
+        {
+          "term": "dial back",
+          "translation": "убавить"
+        },
+        {
+          "term": "leave intact",
+          "translation": "оставить без изменений"
+        },
+        {
+          "term": "bleed into",
+          "translation": "заходить на соседнюю область"
+        },
+        {
+          "term": "confine to",
+          "translation": "ограничить областью"
+        }
+      ],
+      "rule": "Назови изменение и неизменяемую часть в одном предложении: Dial back the glow, but leave the silhouette intact.",
+      "dialogue": [
+        "The glow bleeds into the background.",
+        "Let’s confine it to the inner edges."
+      ],
+      "exercise": "Попроси ослабить свечение, не меняя силуэт.",
+      "answer": "Could you dial back the glow without changing the silhouette?",
+      "refs": []
+    },
+    {
+      "id": "ja-order-one",
+      "track": "discovery",
+      "language": "Японский",
+      "level": "A0",
+      "title": "Заказать одну порцию",
+      "story": "Фраза для простого заказа без названия сложного счётного суффикса.",
+      "words": [
+        {
+          "term": "おちゃ (ocha)",
+          "translation": "чай"
+        },
+        {
+          "term": "ひとつ (hitotsu)",
+          "translation": "одна штука"
+        },
+        {
+          "term": "ふたつ (futatsu)",
+          "translation": "две штуки"
+        },
+        {
+          "term": "ください (kudasai)",
+          "translation": "пожалуйста, дайте"
+        }
+      ],
+      "rule": "Шаблон: предмет + を + количество + ください. Частица を произносится «о».",
+      "dialogue": [
+        "おちゃをひとつください。",
+        "はい。"
+      ],
+      "exercise": "Попроси один чай.",
+      "answer": "おちゃをひとつください。 (Ocha o hitotsu kudasai.)",
+      "refs": [
+        "jp"
+      ]
+    }
+  ]
+}

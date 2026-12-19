@@ -1,0 +1,44 @@
+{
+  "v": 1,
+  "date": "2026-12-19",
+  "revision": "0517-86c1e49a",
+  "sources": {
+    "fair": {
+      "title": "Sztuka z pierwszej ręki: расписание и площадки",
+      "publisher": "Академия изящных искусств Вроцлава",
+      "url": "https://www.asp.wroc.pl/pl/wydarzenia/sztuka-z-pierwszej-reki-targi-sztuki",
+      "kind": "primary",
+      "checkedAt": "2026-12-19T05:17:00+01:00"
+    },
+    "three": {
+      "title": "Render Targets: руководство и примеры с исходным кодом",
+      "publisher": "Three.js Manual",
+      "url": "https://threejs.org/manual/pages/rendertargets.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-19T05:17:00+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "asp-paper-weekend",
+      "category": "event",
+      "title": "Вроцлавская академия проводит ярмарку искусства",
+      "summary": "19 и 20 декабря с 11:00 до 17:00, pl. Polski 3/4 и ul. Traugutta 19/21. Вход свободный.",
+      "why": "Можно посмотреть печатные работы и поговорить с авторами о том, как они их делают.",
+      "refs": [
+        "fair"
+      ]
+    },
+    {
+      "id": "two-passes-thumbnail",
+      "category": "challenge",
+      "title": "Считывается ли экран в миниатюре?",
+      "summary": "Сделай два кадра с живым монитором: главный объект на экране крупно и мелко. Уменьши оба до ширины 360 px.",
+      "why": "Проверишь, какое обрамление помогает быстрее понять, что на мониторе происходит.",
+      "refs": [
+        "three"
+      ],
+      "minutes": 15
+    }
+  ]
+}

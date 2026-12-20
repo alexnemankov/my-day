@@ -1,0 +1,214 @@
+{
+  "v": 1,
+  "date": "2026-12-20",
+  "revision": "0521-73125581",
+  "sources": {
+    "city-weather": {
+      "title": "Прогноз погоды во Вроцлаве",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/dla-mieszkanca/weather/weather",
+      "kind": "weather",
+      "checkedAt": "2026-12-20T05:21:26+01:00"
+    },
+    "imgw": {
+      "title": "Синоптический прогноз на 20 декабря",
+      "publisher": "IMGW-PIB",
+      "url": "https://imgw.pl/synoptyczna-prognoza-pogody-od-18-12-2026-do-20-12-2026-r/",
+      "kind": "weather",
+      "checkedAt": "2026-12-20T05:21:26+01:00",
+      "publishedAt": "2026-12-18"
+    },
+    "sun": {
+      "title": "Расчёт восхода и заката во Вроцлаве",
+      "publisher": "timeanddate.com",
+      "url": "https://www.timeanddate.com/astronomy/poland/wroclaw",
+      "kind": "report",
+      "checkedAt": "2026-12-20T05:21:26+01:00"
+    }
+  },
+  "greeting": "Доброе утро",
+  "brief": "Вечером по Вроцлаву пройдёт бесплатный световой трамвай. Днём около +8…+9 °C и облачно. В уроке собираем бесшовную петлю в After Effects, а на вечер выбираем «Клауса».",
+  "focus": "Проверь переход между кадрами 47 и 0",
+  "weather": {
+    "status": "ok",
+    "city": "Вроцлав",
+    "asOf": "2026-12-20T05:21:26+01:00",
+    "condition": "fog",
+    "tempC": 1,
+    "feelsC": null,
+    "sunrise": "2026-12-20T07:52:00+01:00",
+    "sunset": "2026-12-20T15:46:00+01:00",
+    "hours": [
+      {
+        "at": "2026-12-20T06:00:00+01:00",
+        "tempC": 1,
+        "precipPct": null,
+        "windKmh": null,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-20T07:00:00+01:00",
+        "tempC": 4,
+        "precipPct": null,
+        "windKmh": null,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-20T08:00:00+01:00",
+        "tempC": 4,
+        "precipPct": null,
+        "windKmh": null,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-20T09:00:00+01:00",
+        "tempC": 4,
+        "precipPct": null,
+        "windKmh": null,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-20T10:00:00+01:00",
+        "tempC": 5,
+        "precipPct": null,
+        "windKmh": null,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-20T11:00:00+01:00",
+        "tempC": 6,
+        "precipPct": null,
+        "windKmh": null,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-20T12:00:00+01:00",
+        "tempC": 8,
+        "precipPct": null,
+        "windKmh": null,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-20T13:00:00+01:00",
+        "tempC": 9,
+        "precipPct": null,
+        "windKmh": null,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-20T14:00:00+01:00",
+        "tempC": 9,
+        "precipPct": null,
+        "windKmh": null,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-20T15:00:00+01:00",
+        "tempC": 9,
+        "precipPct": null,
+        "windKmh": null,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-20T16:00:00+01:00",
+        "tempC": 9,
+        "precipPct": null,
+        "windKmh": null,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-20T17:00:00+01:00",
+        "tempC": 9,
+        "precipPct": null,
+        "windKmh": null,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-20T18:00:00+01:00",
+        "tempC": 9,
+        "precipPct": null,
+        "windKmh": null,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-20T19:00:00+01:00",
+        "tempC": 10,
+        "precipPct": null,
+        "windKmh": null,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-20T20:00:00+01:00",
+        "tempC": 10,
+        "precipPct": null,
+        "windKmh": null,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-20T21:00:00+01:00",
+        "tempC": 10,
+        "precipPct": null,
+        "windKmh": null,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-20T22:00:00+01:00",
+        "tempC": 10,
+        "precipPct": null,
+        "windKmh": null,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-20T23:00:00+01:00",
+        "tempC": 9,
+        "precipPct": null,
+        "windKmh": null,
+        "condition": "cloudy"
+      }
+    ],
+    "tips": [
+      "Днём теплее около 12:00–15:00: +8…+9 °C. В городском прогнозе возможен слабый дождь.",
+      "Закат в 15:46. Световой трамвай стартует уже после заката."
+    ],
+    "refs": [
+      "city-weather",
+      "imgw",
+      "sun"
+    ]
+  },
+  "calendar": {
+    "status": "unavailable",
+    "items": []
+  },
+  "plans": {
+    "status": "unavailable",
+    "items": []
+  },
+  "advice": [
+    {
+      "id": "loop-47-0",
+      "title": "Проверь петлю на трёх повторах",
+      "why": "Скачок или лишняя пауза виднее в движении, чем на двух стоп-кадрах.",
+      "minutes": 10,
+      "kind": "quick"
+    }
+  ],
+  "quote": null,
+  "highlights": [
+    {
+      "section": "news",
+      "id": "light-tram",
+      "title": "Световой трамвай в 16:50"
+    },
+    {
+      "section": "learn",
+      "id": "ae-loop-scale",
+      "title": "Собери бесшовный луп"
+    },
+    {
+      "section": "evening",
+      "id": "klaus-2019",
+      "title": "«Клаус»: свет и снежный город"
+    }
+  ]
+}

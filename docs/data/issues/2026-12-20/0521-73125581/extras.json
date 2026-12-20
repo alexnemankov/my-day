@@ -1,0 +1,63 @@
+{
+  "v": 1,
+  "date": "2026-12-20",
+  "revision": "0521-73125581",
+  "sources": {
+    "minesto": {
+      "title": "Планы Minesto по приливной энергетике Уэльса",
+      "publisher": "Minesto",
+      "url": "https://www.minesto.com/news/minesto-expands-commercial-project-build-out-plan-for-wales-beyond-100-mw/",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00",
+      "publishedAt": "2026-12-16"
+    },
+    "nasa-niac": {
+      "title": "NASA: вторая стадия NIAC, 11 концепций",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00",
+      "publishedAt": "2026-12-18"
+    },
+    "bus133": {
+      "title": "Торговые воскресенья: автобус 133",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/komunikacja/niedziele-handlowe-w-grudniu-2026-jak-kursuje-autobus-133",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00",
+      "publishedAt": "2026-12-05"
+    }
+  },
+  "items": [
+    {
+      "category": "city",
+      "id": "sunday-bus-133",
+      "title": "Автобус 133 идёт по субботнему расписанию",
+      "summary": "20 декабря в Польше торговое воскресенье. Во Вроцлаве на линии 133 сегодня действуют субботние рейсы до Aleja Bielany и Auchan.",
+      "why": "Проверь время отправления, если планируешь покупки на этой линии.",
+      "refs": [
+        "bus133"
+      ]
+    },
+    {
+      "category": "science",
+      "id": "niac-eleven-concepts",
+      "title": "NASA поддержит проработку 11 концепций",
+      "summary": "NASA объявила о втором этапе NIAC: среди проектов прыгающие роботы для Энцелада и сеть телескопов на Луне.",
+      "why": "Это финансирование исследований, а не утверждение или запуск миссий.",
+      "refs": [
+        "nasa-niac"
+      ]
+    },
+    {
+      "category": "inspiration",
+      "id": "morlais-tidal-scale",
+      "title": "Minesto оценивает потенциал двух зон у Уэльса",
+      "summary": "В заявлении Minesto от 16 декабря совокупный потенциальный масштаб Morlais и Holyhead Deep превышает 100 МВт. Подписан меморандум с Menter Môn Morlais.",
+      "why": "Это оценка потенциала, а не установленная мощность или решение о строительстве.",
+      "refs": [
+        "minesto"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "v": 1,
+  "date": "2026-12-20",
+  "revision": "0521-73125581",
+  "sources": {
+    "the-apartment-1960": {
+      "title": "Официальная страница: The Apartment",
+      "publisher": "Kino Lorber",
+      "url": "https://kinolorber.com/film/the-apartment",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00"
+    },
+    "klaus-2019": {
+      "title": "Официальная страница: Klaus",
+      "publisher": "Netflix",
+      "url": "https://www.netflix.com/pl-en/title/80183187",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00"
+    },
+    "fire-of-love-2022": {
+      "title": "Официальная страница: Fire of Love",
+      "publisher": "National Geographic Documentary Films",
+      "url": "https://films.nationalgeographic.com/fire-of-love",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00"
+    },
+    "gentleman-in-moscow": {
+      "title": "Официальная страница: A Gentleman in Moscow",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/311564/a-gentleman-in-moscow-by-amor-towles/",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00"
+    },
+    "daytripper": {
+      "title": "Официальная страница: Daytripper",
+      "publisher": "DC",
+      "url": "https://www.dc.com/graphic-novels/daytripper-2010/daytripper",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00"
+    },
+    "silver-spoon": {
+      "title": "Официальная страница: Silver Spoon",
+      "publisher": "Yen Press",
+      "url": "https://yenpress.com/titles/9780316416191-silver-spoon-vol-1",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00"
+    },
+    "klaus-trailer": {
+      "title": "Официальный трейлер «Клауса»",
+      "publisher": "Netflix",
+      "url": "https://www.youtube.com/watch?v=taE3PwurhYM",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00"
+    },
+    "barakamon-2014": {
+      "title": "Официальный каталог: Barakamon",
+      "publisher": "Nippon TV",
+      "url": "https://www.ntv.co.jp/english/pc/2014/05/barakamon.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00"
+    }
+  },
+  "items": [
+    {
+      "category": "film",
+      "id": "the-apartment-1960",
+      "title": "Квартира",
+      "summary": "Офисный служащий одалживает начальникам ключ от своей квартиры, рассчитывая на повышение.",
+      "why": "Острая комедия о том, сколько стоит готовность всем угождать.",
+      "refs": [
+        "the-apartment-1960"
+      ],
+      "originalTitle": "The Apartment",
+      "year": 1960,
+      "creators": [
+        "Билли Уайлдер"
+      ],
+      "genres": [
+        "Трагикомедия"
+      ],
+      "watchFor": "Сравни тесную квартиру с бесконечными рядами столов в офисе.",
+      "critics": null
+    },
+    {
+      "category": "animation",
+      "id": "klaus-2019",
+      "title": "Клаус",
+      "summary": "Почтальон прибывает в заснеженный город и знакомится с нелюдимым мастером игрушек.",
+      "why": "Праздничный фильм, в котором тепло соседствует с ехидным юмором.",
+      "refs": [
+        "klaus-2019",
+        "klaus-trailer"
+      ],
+      "originalTitle": "Klaus",
+      "year": 2019,
+      "creators": [
+        "Серхио Паблос"
+      ],
+      "genres": [
+        "Праздничная анимация"
+      ],
+      "watchFor": "Заметь, как свет на рисованных лицах создаёт ощущение объёма.",
+      "critics": null
+    },
+    {
+      "category": "anime",
+      "id": "barakamon-2014",
+      "title": "Баракамон",
+      "summary": "Молодой каллиграф из города отправляется на небольшой остров, где привычный ему порядок быстро рассыпается.",
+      "why": "Тёплая комедия о том, как люди и новая среда меняют творческий почерк.",
+      "refs": [
+        "barakamon-2014"
+      ],
+      "originalTitle": "Barakamon",
+      "year": 2014,
+      "creators": [
+        "Масаки Татибана"
+      ],
+      "genres": [
+        "Аниме"
+      ],
+      "watchFor": "Заметь, что происходит с ритмом и нажимом кисти, когда герой пробует писать не по правилам.",
+      "critics": null
+    },
+    {
+      "category": "documentary",
+      "id": "fire-of-love-2022",
+      "title": "Огонь любви",
+      "summary": "История вулканологов Кати и Мориса Краффт, рассказанная через их собственные съёмки.",
+      "why": "Архив даёт увидеть, как выглядит работа у вулкана глазами тех, кто к нему подошёл.",
+      "refs": [
+        "fire-of-love-2022"
+      ],
+      "originalTitle": "Fire of Love",
+      "year": 2022,
+      "creators": [
+        "Сара Доса"
+      ],
+      "genres": [
+        "Документальное кино"
+      ],
+      "watchFor": "Заметь, как маленькая фигура в кадре меняет ощущение масштаба.",
+      "critics": null
+    },
+    {
+      "category": "book",
+      "id": "gentleman-in-moscow",
+      "title": "Джентльмен в Москве",
+      "summary": "Граф под домашним арестом обживает московскую гостиницу, которую ему теперь нельзя покидать.",
+      "why": "Уютное и остроумное чтение про маленькие способы сохранять свободу.",
+      "refs": [
+        "gentleman-in-moscow"
+      ],
+      "originalTitle": "A Gentleman in Moscow",
+      "year": 2016,
+      "creators": [
+        "Амор Тоулз"
+      ],
+      "genres": [
+        "Роман"
+      ],
+      "watchFor": "Посмотри, сколько о людях рассказывают их повседневные ритуалы.",
+      "critics": null
+    },
+    {
+      "category": "comic",
+      "id": "daytripper",
+      "title": "Дэйтриппер",
+      "summary": "Бразильский автор некрологов в разные годы своей жизни сталкивается с обычными и решающими событиями.",
+      "why": "Книга о весе самого обычного дня, а не только о вехах биографии.",
+      "refs": [
+        "daytripper"
+      ],
+      "originalTitle": "Daytripper",
+      "year": 2010,
+      "creators": [
+        "Фабио Мун",
+        "Габриэл Ба"
+      ],
+      "genres": [
+        "Графический роман"
+      ],
+      "watchFor": "Обрати внимание, как цвет отделяет эпизоды из разных периодов.",
+      "critics": null
+    },
+    {
+      "category": "manga",
+      "id": "silver-spoon",
+      "title": "Серебряная ложка",
+      "summary": "Городской отличник поступает в сельскохозяйственную школу, не представляя, чему учит ферма.",
+      "why": "Весёлая история о навыках, которые невозможно вызубрить.",
+      "refs": [
+        "silver-spoon"
+      ],
+      "originalTitle": "Silver Spoon",
+      "year": 2011,
+      "creators": [
+        "Хирому Аракава"
+      ],
+      "genres": [
+        "Манга"
+      ],
+      "watchFor": "Сравни его уверенность над учебником и в первый день практической работы.",
+      "critics": null
+    }
+  ]
+}

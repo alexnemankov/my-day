@@ -1,0 +1,189 @@
+{
+  "v": 1,
+  "date": "2026-12-20",
+  "revision": "0521-73125581",
+  "sources": {
+    "ae-loop": {
+      "title": "Справочник выражений: loopOut и cycle",
+      "publisher": "Adobe",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-language-reference/expression-language-reference.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00"
+    },
+    "pl-mimo": {
+      "title": "mimo: предлог",
+      "publisher": "Большой словарь польского языка PAN",
+      "url": "https://wsjp.pl/haslo/podglad/47091/mimo",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00"
+    },
+    "pl-spojnik": {
+      "title": "mimo że: союз",
+      "publisher": "Большой словарь польского языка PAN",
+      "url": "https://wsjp.pl/haslo/podglad/9066/mimo-ze",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00"
+    },
+    "en-inversion": {
+      "title": "Inversion after negative adverbials",
+      "publisher": "British Council",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-after-negative-adverbials",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00"
+    },
+    "ja-ni": {
+      "title": "Irodori Starter: направление движения",
+      "publisher": "Japan Foundation",
+      "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L18.pdf#page=17",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00"
+    }
+  },
+  "course": {
+    "category": "course",
+    "id": "ae-loop-scale",
+    "title": "Бесшовный луп в After Effects",
+    "summary": "Бесплатный справочник Adobe и самостоятельный практикум: анимируем кольцо и находим стык, который не нужно прятать монтажом.",
+    "why": "На повторе между последним и первым кадрами не должно быть ни рывка, ни лишней остановки.",
+    "refs": [
+      "ae-loop"
+    ],
+    "url": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-language-reference/expression-language-reference.html",
+    "language": "Справочник на английском, упражнение на русском",
+    "level": "Средний: понадобится установленный After Effects и знакомство с ключами",
+    "minutes": 35,
+    "outcome": "Двухсекундная петля в 24 кадра/с, готовая к повтору.",
+    "exercise": "Создай композицию на 6 секунд, 24 кадра/с. Поставь ключи масштаба кольца 100%, 112%, 100% на 0, 1 и 2 секундах. Применяй Easy Ease и выражение loopOut(\"cycle\") к Scale. Просмотри три повтора, затем выведи кадры 0–47.",
+    "detail": "Не включай кадр 48: это уже начало следующего цикла. Проверь переход 47 → 0 → 1 и сравни ключевые кадры в 2 и 4 секунды.",
+    "image": {
+      "alt": "Масштаб кольца 100% на нулевой и второй секундах, 112% на первой. После стыка движение повторяется.",
+      "width": 960,
+      "height": 408,
+      "variants": [
+        {
+          "src": "assets/media/00ed00a5e975d0867e2067f70e644c589a277fe632daa550d785aedbf5945c23/480.webp",
+          "width": 480,
+          "type": "image/webp"
+        },
+        {
+          "src": "assets/media/00ed00a5e975d0867e2067f70e644c589a277fe632daa550d785aedbf5945c23/960.webp",
+          "width": 960,
+          "type": "image/webp"
+        }
+      ],
+      "sourceUrl": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-language-reference/expression-language-reference.html",
+      "credit": "Оригинальная редакционная схема."
+    }
+  },
+  "lessons": [
+    {
+      "id": "pl-mimo-mrozu",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A2–B1",
+      "title": "Сказать «несмотря на»: mimo",
+      "story": "Даже дождь не отменяет короткую прогулку.",
+      "words": [
+        {
+          "term": "mimo",
+          "translation": "несмотря на"
+        },
+        {
+          "term": "mróz",
+          "translation": "мороз"
+        },
+        {
+          "term": "spacer",
+          "translation": "прогулка"
+        },
+        {
+          "term": "padało",
+          "translation": "шёл дождь"
+        }
+      ],
+      "rule": "После mimo ставим существительное в родительном падеже: mimo mrozu. После mimo że идёт целое предложение.",
+      "dialogue": [
+        "Mimo mrozu poszliśmy na spacer.",
+        "Poszliśmy na spacer, mimo że było zimno."
+      ],
+      "exercise": "Перефразируй Mimo deszczu wyszliśmy z psem с mimo że.",
+      "answer": "Wyszliśmy z psem, mimo że padało.",
+      "refs": [
+        "pl-mimo",
+        "pl-spojnik"
+      ]
+    },
+    {
+      "id": "en-only-after",
+      "track": "en",
+      "language": "Английский",
+      "level": "B2–C1",
+      "title": "Only after: переносим акцент",
+      "story": "Фраза для отчёта, когда проблема стала видна только при повторной проверке.",
+      "words": [
+        {
+          "term": "only after",
+          "translation": "только после"
+        },
+        {
+          "term": "preview",
+          "translation": "предпросмотр"
+        },
+        {
+          "term": "flicker",
+          "translation": "мерцание"
+        },
+        {
+          "term": "seam",
+          "translation": "стык"
+        }
+      ],
+      "rule": "Если Only after вынесено вперёд, в главной части меняем порядок слов: did + подлежащее + начальная форма глагола.",
+      "dialogue": [
+        "Only after the second preview did I notice the flicker.",
+        "Only after the edit did the loop feel seamless."
+      ],
+      "exercise": "Начни с Only after: I spotted the seam only after I slowed the clip down.",
+      "answer": "Only after I slowed the clip down did I spot the seam.",
+      "refs": [
+        "en-inversion"
+      ]
+    },
+    {
+      "id": "ja-doko-ni",
+      "track": "discovery",
+      "language": "Японский",
+      "level": "A0",
+      "title": "Куда идёшь?",
+      "story": "Короткий вопрос о месте назначения.",
+      "words": [
+        {
+          "term": "どこ (doko)",
+          "translation": "куда, где"
+        },
+        {
+          "term": "えき (eki)",
+          "translation": "вокзал"
+        },
+        {
+          "term": "こうえん (kōen)",
+          "translation": "парк"
+        },
+        {
+          "term": "いきます (ikimasu)",
+          "translation": "иду, еду"
+        }
+      ],
+      "rule": "に после места указывает направление. か в конце делает фразу вопросом.",
+      "dialogue": [
+        "どこに いきますか。 (Doko ni ikimasu ka?)",
+        "えきに いきます。 (Eki ni ikimasu.)"
+      ],
+      "exercise": "Ответь, что идёшь в парк.",
+      "answer": "こうえんに いきます。 (Kōen ni ikimasu.)",
+      "refs": [
+        "ja-ni"
+      ]
+    }
+  ]
+}

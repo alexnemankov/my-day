@@ -1,0 +1,173 @@
+{
+  "v": 1,
+  "date": "2026-12-20",
+  "revision": "0521-73125581",
+  "sources": {
+    "light-tram": {
+      "title": "Маршрут светового трамвая 20 декабря",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/dla-mieszkanca/swiatelkowy-tramwaj-wroclaw-20-grudnia-trasa-rozklad-jazdy-i-darmowe-przejazdy",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00",
+      "publishedAt": "2026-12-18T08:00:00+01:00"
+    },
+    "tram-pdf": {
+      "title": "Расписание светового трамвая",
+      "publisher": "Stowarzyszenie Klub Sympatyków Transportu Miejskiego",
+      "url": "https://www.stz.info.pl/st2026.pdf",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00"
+    },
+    "pl-nov-cpi": {
+      "title": "Индексы цен в ноябре 2026 года",
+      "publisher": "GUS",
+      "url": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-w-listopadzie-2026-r-,2,181.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00",
+      "publishedAt": "2026-12-15"
+    },
+    "eu-ukraine-clusters": {
+      "title": "Вступительные переговоры: два оставшихся блока",
+      "publisher": "Совет ЕС",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-opens-accession-negotiations-with-ukraine-on-the-remaining-two-clusters/",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00",
+      "publishedAt": "2026-12-18"
+    },
+    "gemini-helium": {
+      "title": "Google представила Gemini Helium",
+      "publisher": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00",
+      "publishedAt": "2026-12-18"
+    },
+    "three-188-guide": {
+      "title": "Руководство по миграции: 187 → 188",
+      "publisher": "Three.js",
+      "url": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#187--188",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00"
+    },
+    "three-release": {
+      "title": "Последний опубликованный релиз",
+      "publisher": "Three.js",
+      "url": "https://github.com/mrdoob/three.js/releases/latest",
+      "kind": "primary",
+      "checkedAt": "2026-12-20T05:21:26+01:00"
+    }
+  },
+  "items": [
+    {
+      "category": "wroclaw",
+      "id": "light-tram",
+      "title": "Световой трамвай отправится в 16:50",
+      "summary": "Сегодня бесплатный исторический трамвай с гирляндами отправится с Oławska у Szewska примерно в 16:50. В маршруте Klecina, Stadion Olimpijski и Nowy Dwór; финиш в депо на Legnicka около 21:10.",
+      "why": "Если идёшь к конкретной остановке, сверь время в расписании: оно ориентировочное.",
+      "refs": [
+        "light-tram",
+        "tram-pdf"
+      ],
+      "publishedAt": "2026-12-18T08:00:00+01:00",
+      "eventDate": "2026-12-20",
+      "image": {
+        "alt": "Схема маршрута: Oławska, Klecina, Stadion Olimpijski, Nowy Dwór, депо Legnicka.",
+        "width": 960,
+        "height": 408,
+        "variants": [
+          {
+            "src": "assets/media/0754429554cf8aefc351d16e6badc0294eb94f79a55ac964e69fff326213bf09/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/0754429554cf8aefc351d16e6badc0294eb94f79a55ac964e69fff326213bf09/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "sourceUrl": "https://www.wroclaw.pl/dla-mieszkanca/swiatelkowy-tramwaj-wroclaw-20-grudnia-trasa-rozklad-jazdy-i-darmowe-przejazdy",
+        "credit": "Оригинальная редакционная схема."
+      }
+    },
+    {
+      "category": "poland",
+      "id": "pl-nov-cpi",
+      "title": "Услуги в Польше дорожали быстрее товаров",
+      "summary": "По ноябрьским данным GUS, цены выросли на 3,1% год к году: услуги на 5,3%, товары на 2,3%. Общий индекс снизился на 0,2% к октябрю.",
+      "why": "Разница по группам объясняет, почему одни регулярные расходы могут расти быстрее общего индекса.",
+      "refs": [
+        "pl-nov-cpi"
+      ],
+      "publishedAt": "2026-12-15",
+      "eventDate": "2026-11-30"
+    },
+    {
+      "category": "world",
+      "id": "eu-ukraine-clusters",
+      "title": "ЕС открыл все шесть блоков переговоров с Украиной",
+      "summary": "18 декабря открыли два последних блока: транспорт и окружающая среда, а также ресурсы, сельское хозяйство и региональная политика.",
+      "why": "Открытие блока позволяет перейти к предметным переговорам; оно не означает завершения переговоров или вступления.",
+      "refs": [
+        "eu-ukraine-clusters"
+      ],
+      "publishedAt": "2026-12-18",
+      "eventDate": "2026-12-18"
+    },
+    {
+      "category": "ai",
+      "id": "gemini-helium",
+      "title": "Google начала развёртывать Gemini Helium",
+      "summary": "Google представила модель для многошаговых задач с параллельной работой субагентов и объявила развёртывание в нескольких своих продуктах для разработчиков.",
+      "why": "Скорость и стоимость в анонсе основаны на тестах Google. Доступность на отдельных аккаунтах может отличаться.",
+      "refs": [
+        "gemini-helium"
+      ],
+      "publishedAt": "2026-12-18",
+      "eventDate": "2026-12-18"
+    },
+    {
+      "category": "3d",
+      "id": "three-188-guide",
+      "title": "В гайде Three.js описано удаление WebGL ProgressiveLightMap",
+      "summary": "Переход 187 → 188 уже описан в гайде: оставшийся GPU-вариант требует WebGPURenderer. Последний опубликованный релиз на момент проверки — r187.",
+      "why": "Если используешь старый аддон, проверь зависимость перед обновлением. Изменение в гайде не означает, что r188 уже вышла.",
+      "refs": [
+        "three-188-guide",
+        "three-release"
+      ],
+      "publishedAt": "2026-12-18",
+      "eventDate": "2026-12-18"
+    },
+    {
+      "category": "motion",
+      "status": "no_update",
+      "reason": "Свежей новости по рубрике с подтверждённым первоисточником не нашлось."
+    },
+    {
+      "category": "stock_video",
+      "status": "no_update",
+      "reason": "Свежей новости по рубрике с подтверждённым первоисточником не нашлось."
+    },
+    {
+      "category": "games",
+      "status": "no_update",
+      "reason": "Свежей новости по рубрике с подтверждённым первоисточником не нашлось."
+    },
+    {
+      "category": "anime",
+      "status": "no_update",
+      "reason": "Свежей новости по рубрике с подтверждённым первоисточником не нашлось."
+    },
+    {
+      "category": "cinema",
+      "status": "no_update",
+      "reason": "Свежей новости по рубрике с подтверждённым первоисточником не нашлось."
+    },
+    {
+      "category": "series",
+      "status": "no_update",
+      "reason": "Свежей новости по рубрике с подтверждённым первоисточником не нашлось."
+    }
+  ]
+}

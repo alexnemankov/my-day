@@ -1,0 +1,37 @@
+{
+  "v": 1,
+  "date": "2026-12-21",
+  "revision": "0518-03fee846",
+  "sources": {
+    "printcard": {
+      "title": "PrintCard Wrocław 2026: Transformacja",
+      "publisher": "ASP Wrocław",
+      "url": "https://asp.wroc.pl/pl/wydarzenia/printcard-wroclaw-2026-transformacja",
+      "kind": "primary",
+      "checkedAt": "2026-12-21T05:18:53+01:00",
+      "publishedAt": "2026-12-12"
+    }
+  },
+  "items": [
+    {
+      "category": "city",
+      "id": "printcard-wroclaw",
+      "title": "PrintCard: маленькие оттиски из 30 стран",
+      "summary": "Выставка художественной графики в Galeria za Szkłem, pl. Polski 3/4, заявлена до 9 января. Академия сообщает об участии свыше 350 художников.",
+      "why": "Выбери оттиск, который читается первым с расстояния. А перед визитом уточни часы работы площадки.",
+      "refs": [
+        "printcard"
+      ]
+    },
+    {
+      "category": "inspiration",
+      "id": "one-print-shape",
+      "title": "Один силуэт, три оттиска",
+      "summary": "Выбери простую форму и за 20 минут сделай три варианта: плашку, контур и негатив.",
+      "why": "Уменьши каждый вариант до 160 px и сравни, где лучше считывается жест.",
+      "refs": [
+        "printcard"
+      ]
+    }
+  ]
+}

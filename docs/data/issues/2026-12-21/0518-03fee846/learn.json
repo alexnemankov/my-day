@@ -1,0 +1,177 @@
+{
+  "v": 1,
+  "date": "2026-12-21",
+  "revision": "0518-03fee846",
+  "sources": {
+    "blender": {
+      "title": "Cryptomatte Node",
+      "publisher": "Blender Foundation",
+      "url": "https://docs.blender.org/manual/en/latest/compositing/types/mask/cryptomatte.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-21T05:18:53+01:00"
+    },
+    "zanim": {
+      "title": "zanim: словарная статья",
+      "publisher": "WSJP PAN",
+      "url": "https://wsjp.pl/haslo/podglad/1230/zanim",
+      "kind": "primary",
+      "checkedAt": "2026-12-21T05:18:53+01:00"
+    },
+    "participles": {
+      "title": "Participle clauses",
+      "publisher": "British Council",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses",
+      "kind": "primary",
+      "checkedAt": "2026-12-21T05:18:53+01:00"
+    },
+    "irodori": {
+      "title": "Irodori Starter, урок 16: сколько это стоит?",
+      "publisher": "Japan Foundation",
+      "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L16.pdf#page=29",
+      "kind": "primary",
+      "checkedAt": "2026-12-21T05:18:53+01:00"
+    }
+  },
+  "course": {
+    "category": "course",
+    "id": "blender-cryptomatte",
+    "title": "Cryptomatte: две расцветки из одного рендера",
+    "summary": "Бесплатный практикум по документации Blender. Отдели деталь от окружения и сделай две цветовые версии прямо в композиторе.",
+    "why": "Так можно сравнить цвет детали, не пересчитывая геометрию, свет и отражения.",
+    "refs": [
+      "blender"
+    ],
+    "url": "https://docs.blender.org/manual/en/latest/compositing/types/mask/cryptomatte.html",
+    "language": "Документация на английском, упражнение на русском",
+    "level": "Средний: знакомство с композитором и проходами рендера",
+    "minutes": 40,
+    "outcome": "Два PNG одного кадра с разным цветом выбранной детали и визуальная проверка маски.",
+    "exercise": "Создай два частично перекрывающихся объекта, включи Object Cryptomatte в View Layer и отрендери кадр. В композиторе выбери объект пипеткой Cryptomatte, подай Matte в Factor узла Mix Color, а в два цветовых входа подай исходник и его копию после Hue/Saturation. Экспортируй две версии.",
+    "detail": "При 200% проверь мягкий край маски и перекрытие. Меняется изображение в зоне маски, а не физически отражённый цвет в других объектах. Документация открыта без регистрации.",
+    "image": {
+      "alt": "Исходный рендер, белая маска видимой части выбранной детали и её новая розовая версия.",
+      "width": 960,
+      "height": 408,
+      "variants": [
+        {
+          "src": "assets/media/f641190df350b2395c81d364632c1ff650f618a887fa87366eae93290ed54ebd/480.webp",
+          "width": 480,
+          "type": "image/webp"
+        },
+        {
+          "src": "assets/media/f641190df350b2395c81d364632c1ff650f618a887fa87366eae93290ed54ebd/960.webp",
+          "width": 960,
+          "type": "image/webp"
+        }
+      ],
+      "sourceUrl": "https://docs.blender.org/manual/en/latest/compositing/types/mask/cryptomatte.html",
+      "credit": "Оригинальная редакционная схема."
+    }
+  },
+  "lessons": [
+    {
+      "id": "pl-zanim",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A2–B1",
+      "title": "Zanim: что сделать до выхода",
+      "story": "Два действия: сначала проверить остановку, потом выйти.",
+      "words": [
+        {
+          "term": "zanim",
+          "translation": "прежде чем"
+        },
+        {
+          "term": "sprawdzić",
+          "translation": "проверить"
+        },
+        {
+          "term": "przystanek",
+          "translation": "остановка"
+        },
+        {
+          "term": "rozkład jazdy",
+          "translation": "расписание движения"
+        },
+        {
+          "term": "wyjść",
+          "translation": "выйти"
+        }
+      ],
+      "rule": "После zanim идёт часть предложения с глаголом: zanim wyjdziesz. Запятая отделяет её от главной части. Сравни: przed wyjściem, но zanim wyjdziesz.",
+      "dialogue": [
+        "Sprawdź rozkład, zanim wyjdziesz.",
+        "Dobrze, sprawdzę też przystanek."
+      ],
+      "exercise": "Перестрой Przed wyjściem sprawdź rozkład, начиная с Zanim.",
+      "answer": "Zanim wyjdziesz, sprawdź rozkład.",
+      "refs": [
+        "zanim"
+      ]
+    },
+    {
+      "id": "en-having-checked",
+      "track": "en",
+      "language": "Английский",
+      "level": "B2–C1",
+      "title": "Having checked: короче в отчёте",
+      "story": "Сожми две фразы о проверке версии в одну.",
+      "words": [
+        {
+          "term": "having checked",
+          "translation": "проверив"
+        },
+        {
+          "term": "spot an issue",
+          "translation": "заметить проблему"
+        },
+        {
+          "term": "send a revision",
+          "translation": "отправить новую версию"
+        }
+      ],
+      "rule": "У having + причастие и основного глагола один исполнитель. Having checked the render, I sent the revision: оба действия выполнил I.",
+      "dialogue": [
+        "Having checked the shadows, I kept the second version.",
+        "Did you change anything before sending it?"
+      ],
+      "exercise": "Сократи After I checked the export, I sent the revision.",
+      "answer": "Having checked the export, I sent the revision.",
+      "refs": [
+        "participles"
+      ]
+    },
+    {
+      "id": "ja-ikura",
+      "track": "discovery",
+      "language": "Японский",
+      "level": "A0",
+      "title": "Это сколько стоит?",
+      "story": "Фраза у витрины, когда спрашиваешь о предмете рядом.",
+      "words": [
+        {
+          "term": "これ (kore)",
+          "translation": "это"
+        },
+        {
+          "term": "いくら (ikura)",
+          "translation": "сколько стоит"
+        },
+        {
+          "term": "えん (en)",
+          "translation": "иена"
+        }
+      ],
+      "rule": "これ указывает на предмет рядом с говорящим, か в конце делает фразу вопросом.",
+      "dialogue": [
+        "これ、いくらですか。 (Kore, ikura desu ka?)",
+        "500えんです。 (Go-hyaku en desu.)"
+      ],
+      "exercise": "Спроси, сколько стоит вещь, которую держишь.",
+      "answer": "これ、いくらですか。 (Kore, ikura desu ka?)",
+      "refs": [
+        "irodori"
+      ]
+    }
+  ]
+}

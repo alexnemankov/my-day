@@ -1,0 +1,214 @@
+{
+  "v": 1,
+  "date": "2026-12-21",
+  "revision": "0518-03fee846",
+  "sources": {
+    "local-hero-1983": {
+      "title": "Официальная страница и материалы: Local Hero",
+      "publisher": "The Criterion Collection",
+      "url": "https://www.criterion.com/films/28709-local-hero",
+      "kind": "primary",
+      "checkedAt": "2026-12-21T05:18:53+01:00"
+    },
+    "wolfwalkers-2020": {
+      "title": "Официальная страница и материалы: Wolfwalkers",
+      "publisher": "Apple TV Press",
+      "url": "https://images.apple.com/tv-pr/originals/wolfwalkers/",
+      "kind": "primary",
+      "checkedAt": "2026-12-21T05:18:53+01:00"
+    },
+    "mushi-shi-2005": {
+      "title": "Официальная страница и материалы: MUSHI-SHI",
+      "publisher": "Crunchyroll Store",
+      "url": "https://store.crunchyroll.com/products/mushishi-the-complete-box-set-dvd-704400051142.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-21T05:18:53+01:00"
+    },
+    "objectified-2009": {
+      "title": "Официальная страница и материалы: Objectified",
+      "publisher": "Gary Hustwit",
+      "url": "https://www.hustwit.com/objectified",
+      "kind": "primary",
+      "checkedAt": "2026-12-21T05:18:53+01:00"
+    },
+    "summer-book-1972": {
+      "title": "Официальная страница и материалы: The Summer Book",
+      "publisher": "New York Review Books",
+      "url": "https://www.nyrb.com/products/the-summer-book",
+      "kind": "primary",
+      "checkedAt": "2026-12-21T05:18:53+01:00"
+    },
+    "berlin-lutes": {
+      "title": "Официальная страница и материалы: Berlin",
+      "publisher": "Penguin Books Australia / Drawn & Quarterly",
+      "url": "https://www.penguin.com.au/books/berlin-9781770463264",
+      "kind": "primary",
+      "checkedAt": "2026-12-21T05:18:53+01:00"
+    },
+    "planetes-omnibus": {
+      "title": "Официальная страница и материалы: Planetes Omnibus Volume 1",
+      "publisher": "Penguin Random House / Dark Horse",
+      "url": "https://www.penguinrandomhouse.com/books/532498/planetes-omnibus-volume-1-by-by-makoto-yukimura/9781616559212/",
+      "kind": "primary",
+      "checkedAt": "2026-12-21T05:18:53+01:00"
+    },
+    "local-hero-criterion-essay": {
+      "title": "Local Hero: Our Man in Ferness",
+      "publisher": "The Criterion Collection",
+      "url": "https://www.criterion.com/current/posts/6600-local-hero-our-man-in-ferness",
+      "checkedAt": "2026-12-21T05:18:53+01:00",
+      "kind": "review"
+    }
+  },
+  "items": [
+    {
+      "category": "film",
+      "id": "local-hero-1983",
+      "title": "Местный герой",
+      "summary": "Американец приезжает в шотландскую деревню, чтобы выкупить берег под нефтяной проект. Местные жители оценивают эту сделку совсем не так, как он ожидает.",
+      "why": "Тихо смешной фильм, где деловые переговоры оказываются историей о привязанности к месту.",
+      "refs": [
+        "local-hero-1983"
+      ],
+      "originalTitle": "Local Hero",
+      "year": 1983,
+      "creators": [
+        "Билл Форсайт"
+      ],
+      "genres": [
+        "Комедия"
+      ],
+      "watchFor": "Заметь, как звук ветра и моря постепенно вытесняет шум города.",
+      "critics": {
+        "summary": "В эссе Criterion Джонатан Мюррей пишет, что за мягкой комедией о поисках дома стоит вопрос об экологических последствиях. Форсайт не предлагает лёгкого ответа.",
+        "refs": [
+          "local-hero-criterion-essay"
+        ]
+      },
+      "minutes": 111
+    },
+    {
+      "category": "animation",
+      "id": "wolfwalkers-2020",
+      "title": "Легенда о волках",
+      "summary": "Юная Робин отправляется с отцом в Ирландию, где он должен выследить последних волков. За городской стеной Робин встречает девочку Мэб.",
+      "why": "Цвет и линия здесь передают разные способы видеть один и тот же мир.",
+      "refs": [
+        "wolfwalkers-2020"
+      ],
+      "originalTitle": "Wolfwalkers",
+      "year": 2020,
+      "creators": [
+        "Томм Мур",
+        "Росс Стюарт"
+      ],
+      "genres": [
+        "Рисованная сказка"
+      ],
+      "watchFor": "Сравни прямые, тесные улицы города с живым и неровным контуром леса.",
+      "critics": null
+    },
+    {
+      "category": "anime",
+      "id": "mushi-shi-2005",
+      "title": "Мастер муси",
+      "summary": "Странник Гинко изучает загадочные формы жизни, которые обычно остаются незаметны людям. Каждая история начинается с отдельной странности.",
+      "why": "Можно взять один эпизод на вечер: это не сериал, который требует марафона.",
+      "refs": [
+        "mushi-shi-2005"
+      ],
+      "originalTitle": "MUSHI-SHI",
+      "year": 2005,
+      "creators": [
+        "Хироси Нагахама"
+      ],
+      "genres": [
+        "Мистическая антология"
+      ],
+      "watchFor": "Прислушайся к паузам: лес и вода часто рассказывают больше диалога.",
+      "critics": null,
+      "formatInfo": "26 серий в первом сезоне."
+    },
+    {
+      "category": "documentary",
+      "id": "objectified-2009",
+      "title": "Объектифицированный",
+      "summary": "Гэри Хаствит разговаривает с дизайнерами о том, как принимаются решения о форме повседневных предметов. В объектив попадают и зубные щётки, и электроника.",
+      "why": "После фильма интересно рассмотреть один привычный предмет как набор решений, а не как данность.",
+      "refs": [
+        "objectified-2009"
+      ],
+      "originalTitle": "Objectified",
+      "year": 2009,
+      "creators": [
+        "Гэри Хаствит"
+      ],
+      "genres": [
+        "Документальное кино"
+      ],
+      "watchFor": "Смотри на переходы от руки, которая пользуется вещью, к крупному плану её формы.",
+      "critics": null,
+      "minutes": 75
+    },
+    {
+      "category": "book",
+      "id": "summer-book-1972",
+      "title": "Летняя книга",
+      "summary": "Девочка София и её бабушка проводят лето на маленьком острове. Их жизнь складывается из прогулок, разговоров и небольших споров.",
+      "why": "Короткие главы подходят для спокойного чтения без обязательства дочитать большой отрывок.",
+      "refs": [
+        "summer-book-1972"
+      ],
+      "originalTitle": "The Summer Book",
+      "year": 1972,
+      "creators": [
+        "Туве Янссон"
+      ],
+      "genres": [
+        "Проза"
+      ],
+      "watchFor": "Обрати внимание, как Янссон передаёт перемены настроения через ветер и воду.",
+      "critics": null
+    },
+    {
+      "category": "comic",
+      "id": "berlin-lutes",
+      "title": "Берлин",
+      "summary": "Молодая художница приезжает в Веймарский Берлин. Лютс показывает политические перемены через быт, улицы и разные голоса города.",
+      "why": "Это урок графического монтажа: коллективную историю можно рассказать через маленькие наблюдения.",
+      "refs": [
+        "berlin-lutes"
+      ],
+      "originalTitle": "Berlin",
+      "year": 2018,
+      "creators": [
+        "Джейсон Лютс"
+      ],
+      "genres": [
+        "Исторический графический роман"
+      ],
+      "watchFor": "Проследи, куда направлены взгляды прохожих и как этот вектор ведёт к следующей панели.",
+      "critics": null
+    },
+    {
+      "category": "manga",
+      "id": "planetes-omnibus",
+      "title": "Планетес",
+      "summary": "Команда собирает космический мусор, чтобы он не повредил корабли и станции. Для героев космос одновременно мечта и повседневная работа.",
+      "why": "Будущее показано через обслуживание инфраструктуры, а не через героические полёты.",
+      "refs": [
+        "planetes-omnibus"
+      ],
+      "originalTitle": "Planetes Omnibus Volume 1",
+      "year": 2015,
+      "creators": [
+        "Макото Юкимура"
+      ],
+      "genres": [
+        "Научная фантастика"
+      ],
+      "watchFor": "Сравни, сколько места на странице занимают крохотная гайка и огромная орбитальная машина.",
+      "critics": null
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "v": 1,
+  "date": "2026-12-21",
+  "revision": "0518-03fee846",
+  "sources": {
+    "mpk": {
+      "title": "Расписание транспорта на праздники",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/komunikacja/rozklad-jazdy-mpk-wroclaw-swieta-bozego-narodzenia-2026-i-nowy-rok-2027-tramwaje-i-autobusy",
+      "kind": "primary",
+      "checkedAt": "2026-12-21T05:18:53+01:00",
+      "publishedAt": "2026-12-15"
+    },
+    "mpk-index": {
+      "title": "Изменения действуют с 21 декабря",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/komunikacja/rozklady-jazdy",
+      "kind": "primary",
+      "checkedAt": "2026-12-21T05:18:53+01:00"
+    },
+    "albania": {
+      "title": "Переговоры ЕС и Албании о трансъевропейских сетях",
+      "publisher": "Совет ЕС",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-and-albania-provisionally-close-negotiations-on-trans-european-networks/",
+      "kind": "primary",
+      "checkedAt": "2026-12-21T05:18:53+01:00",
+      "publishedAt": "2026-12-18"
+    },
+    "live": {
+      "title": "Представление GPT-Live-1.2",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "kind": "primary",
+      "checkedAt": "2026-12-21T05:18:53+01:00",
+      "publishedAt": "2026-12-18"
+    },
+    "cave": {
+      "title": "DoDonPachi Resurrection Reignite 1.3.0",
+      "publisher": "CAVE",
+      "url": "https://www.cave.co.jp/press-release/en/20261217_01_en.pdf",
+      "kind": "primary",
+      "checkedAt": "2026-12-21T05:18:53+01:00",
+      "publishedAt": "2026-12-17"
+    },
+    "jump": {
+      "title": "Расписание Jump Festa 2027",
+      "publisher": "Shueisha",
+      "url": "https://www.jumpfesta.com/",
+      "kind": "primary",
+      "checkedAt": "2026-12-21T05:18:53+01:00"
+    },
+    "tudum": {
+      "title": "Декабрьские премьеры",
+      "publisher": "Netflix Tudum",
+      "url": "https://www.netflix.com/tudum/articles/what-to-watch-on-netflix-december-18-2026",
+      "kind": "primary",
+      "checkedAt": "2026-12-21T05:18:53+01:00",
+      "publishedAt": "2026-12-18"
+    },
+    "polregio": {
+      "title": "Зимний туристический билет",
+      "publisher": "Nasza Kolej / POLREGIO",
+      "url": "https://naszakolej.gov.pl/aktualnosci/wybierz-pociagi-polregio-na-swieta/",
+      "checkedAt": "2026-12-21T05:18:53+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-12-17"
+    },
+    "jump-video": {
+      "title": "Запись Jump Studio",
+      "publisher": "Shueisha / Shonen Jump Channel",
+      "url": "https://www.youtube.com/watch?v=kV4kGkuQ70s",
+      "checkedAt": "2026-12-21T05:18:53+01:00",
+      "kind": "primary",
+      "publishedAt": "2026-12-19"
+    },
+    "jump-info": {
+      "title": "Даты и программа Jump Festa 2027",
+      "publisher": "Naruto Official",
+      "url": "https://naruto-official.com/en/news/01_2742",
+      "checkedAt": "2026-12-21T05:18:53+01:00",
+      "kind": "primary"
+    }
+  },
+  "items": [
+    {
+      "category": "wroclaw",
+      "id": "mpk-before-wigilia",
+      "title": "MPK: сегодня будни, 24 декабря трамваи реже",
+      "summary": "21–22 декабря городские трамваи и автобусы идут по рабочему расписанию. 24 декабря трамваи переходят на 30-минутный интервал, а десять линий заканчивают работу в 15:00.",
+      "why": "На 24 декабря проверь не только маршрут, но и последний обратный рейс. У агломерационных автобусов отдельные ограничения.",
+      "refs": [
+        "mpk",
+        "mpk-index"
+      ],
+      "eventDate": "2026-12-21",
+      "image": {
+        "alt": "Календарная схема: 21–22 декабря городские будни, 23-го трамваи по будням, с 24-го праздничное расписание.",
+        "width": 960,
+        "height": 408,
+        "variants": [
+          {
+            "src": "assets/media/b3cbd2ee1ab1d2ab18da33f607854b262b4373574b3dc253ba0facd2b9f2adc1/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/b3cbd2ee1ab1d2ab18da33f607854b262b4373574b3dc253ba0facd2b9f2adc1/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "sourceUrl": "https://www.wroclaw.pl/komunikacja/rozklad-jazdy-mpk-wroclaw-swieta-bozego-narodzenia-2026-i-nowy-rok-2027-tramwaje-i-autobusy",
+        "credit": "Оригинальная редакционная схема."
+      },
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "category": "poland",
+      "id": "polregio-holiday",
+      "title": "POLREGIO продлевает туристический билет на праздники",
+      "summary": "Праздничное окно туристического билета объявлено с 18:00 23 декабря до 06:00 28 декабря; второе начнётся 31 декабря в 18:00.",
+      "why": "У билета есть варианты для разного набора перевозчиков. Проверь, подходит ли он для нужного маршрута.",
+      "refs": [
+        "polregio"
+      ],
+      "publishedAt": "2026-12-17",
+      "eventDate": "2026-12-23"
+    },
+    {
+      "category": "world",
+      "id": "albania-ten",
+      "title": "ЕС и Албания предварительно закрыли главу о сетях",
+      "summary": "18 декабря на конференции стороны предварительно закрыли переговоры по трансъевропейским сетям.",
+      "why": "Это шаг в переговорах по одной главе, а не решение о вступлении.",
+      "refs": [
+        "albania"
+      ],
+      "publishedAt": "2026-12-18",
+      "eventDate": "2026-12-18"
+    },
+    {
+      "category": "ai",
+      "id": "gpt-live-dec",
+      "title": "OpenAI показала голосовую модель с живым видео",
+      "summary": "OpenAI представила GPT-Live-1.2: модель может учитывать изображение с камеры или демонстрации экрана во время голосового разговора.",
+      "why": "Полезно различать живой разбор кадра и генерацию видео: это разные задачи.",
+      "refs": [
+        "live"
+      ],
+      "publishedAt": "2026-12-18",
+      "eventDate": "2026-12-18"
+    },
+    {
+      "category": "3d",
+      "status": "no_update",
+      "reason": "Свежего подтверждённого релиза 3D-инструментов с полезным изменением для выпуска не найдено."
+    },
+    {
+      "category": "motion",
+      "status": "no_update",
+      "reason": "Adobe описала план настроек ИИ для After Effects и Premiere на весну, но свежего релиза функций не подтверждено."
+    },
+    {
+      "category": "stock_video",
+      "status": "no_update",
+      "reason": "Не найдено свежего подтверждённого объявления о правилах или инструментах для авторов видеостоков."
+    },
+    {
+      "category": "games",
+      "id": "cave-black-label",
+      "title": "В DoDonPachi Reignite добавили Black Label",
+      "summary": "Обновление 1.3.0 для Steam вышло 17 декабря по японскому времени и добавило режим Black Label.",
+      "why": "Полезный референс для дизайна читаемых паттернов в перегруженном игровом кадре.",
+      "refs": [
+        "cave"
+      ],
+      "eventDate": "2026-12-17",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "category": "anime",
+      "id": "jump-festa-dec",
+      "title": "Jump Festa: официальные эфиры после фестиваля",
+      "summary": "Jump Festa 2027 прошла 19–20 декабря в Тибе. Программа включала отдельные сцены по манге и аниме.",
+      "why": "Официальный канал выложил многочасовую запись Jump Studio: можно выбрать интересующую сцену.",
+      "refs": [
+        "jump",
+        "jump-info",
+        "jump-video"
+      ],
+      "eventDate": "2026-12-20",
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "category": "cinema",
+      "id": "ray-gunn",
+      "title": "Ray Gunn: анимационный нуар Брэда Бёрда",
+      "summary": "Netflix включила в подборку от 18 декабря анимационный детектив о частном сыщике в ретрофутуристическом городе Метропия.",
+      "why": "Для визуального референса сравни геометрию города и мягкие силуэты персонажей.",
+      "refs": [
+        "tudum"
+      ],
+      "eventDate": "2026-12-18",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "category": "series",
+      "id": "maestro-blue-four",
+      "title": "Netflix представила четвёртый сезон «Маэстро»",
+      "summary": "В декабрьской подборке Netflix от 18 декабря появился новый сезон греческого сериала Maestro in Blue. Действие возвращается на остров Паксос.",
+      "why": "Подойдёт тем, кому хочется камерной драмы и средиземноморского пейзажа. Доступность в Польше отдельно не подтверждена.",
+      "refs": [
+        "tudum"
+      ],
+      "publishedAt": "2026-12-18",
+      "eventDate": "2026-12-18"
+    }
+  ]
+}

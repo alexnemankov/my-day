@@ -1,0 +1,221 @@
+{
+  "v": 1,
+  "date": "2026-12-21",
+  "revision": "0518-03fee846",
+  "sources": {
+    "hourly": {
+      "title": "Почасовой прогноз на 21 декабря",
+      "publisher": "Weather Underground",
+      "url": "https://www.wunderground.com/hourly/pl/wroc%C5%82aw/IWROCA187/date/2026-12-21",
+      "kind": "weather",
+      "checkedAt": "2026-12-21T05:18:53+01:00"
+    },
+    "city-weather": {
+      "title": "Городской прогноз погоды",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/dla-mieszkanca/weather/weather",
+      "kind": "weather",
+      "checkedAt": "2026-12-21T05:18:53+01:00"
+    },
+    "sonnet": {
+      "title": "Сонеты Шекспира: сонет 18",
+      "publisher": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/explore/shakespeares-works/shakespeares-sonnets/read/",
+      "kind": "primary",
+      "checkedAt": "2026-12-21T05:18:53+01:00"
+    }
+  },
+  "greeting": "Доброе утро",
+  "brief": "Во Вроцлаве пока будничное расписание, но на Сочельник лучше заранее проверить обратный рейс. В Blender меняем цвет одной детали без повторного рендера; на вечер выбрали тихую шотландскую комедию «Местный герой».",
+  "focus": "Сделай два цвета из одного рендера",
+  "weather": {
+    "status": "ok",
+    "city": "Вроцлав",
+    "asOf": "2026-12-21T05:18:53+01:00",
+    "condition": "cloudy",
+    "tempC": 6,
+    "feelsC": 6,
+    "sunrise": "2026-12-21T07:53:00+01:00",
+    "sunset": "2026-12-21T15:47:00+01:00",
+    "hours": [
+      {
+        "at": "2026-12-21T06:00:00+01:00",
+        "tempC": 6,
+        "precipPct": 4,
+        "windKmh": 5,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-21T07:00:00+01:00",
+        "tempC": 6,
+        "precipPct": 3,
+        "windKmh": 4,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-21T08:00:00+01:00",
+        "tempC": 5,
+        "precipPct": 3,
+        "windKmh": 4,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-21T09:00:00+01:00",
+        "tempC": 5,
+        "precipPct": 3,
+        "windKmh": 4,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-21T10:00:00+01:00",
+        "tempC": 6,
+        "precipPct": 3,
+        "windKmh": 6,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-21T11:00:00+01:00",
+        "tempC": 7,
+        "precipPct": 2,
+        "windKmh": 5,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-21T12:00:00+01:00",
+        "tempC": 7,
+        "precipPct": 3,
+        "windKmh": 6,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-21T13:00:00+01:00",
+        "tempC": 8,
+        "precipPct": 5,
+        "windKmh": 5,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-21T14:00:00+01:00",
+        "tempC": 8,
+        "precipPct": 5,
+        "windKmh": 5,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-21T15:00:00+01:00",
+        "tempC": 7,
+        "precipPct": 6,
+        "windKmh": 4,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-21T16:00:00+01:00",
+        "tempC": 6,
+        "precipPct": 7,
+        "windKmh": 3,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-21T17:00:00+01:00",
+        "tempC": 6,
+        "precipPct": 7,
+        "windKmh": 2,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-21T18:00:00+01:00",
+        "tempC": 5,
+        "precipPct": 7,
+        "windKmh": 2,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-21T19:00:00+01:00",
+        "tempC": 5,
+        "precipPct": 7,
+        "windKmh": 2,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-21T20:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 7,
+        "windKmh": 3,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-21T21:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 20,
+        "windKmh": 3,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-21T22:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 20,
+        "windKmh": 2,
+        "condition": "fog"
+      },
+      {
+        "at": "2026-12-21T23:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 20,
+        "windKmh": 2,
+        "condition": "fog"
+      }
+    ],
+    "tips": [
+      "Для прогулки лучше 11:00–14:00: по почасовому прогнозу +7…+8 °C и низкая вероятность осадков.",
+      "Городской прогноз допускает слабый дождь. После 22:00 возможен туман."
+    ],
+    "refs": [
+      "hourly",
+      "city-weather"
+    ]
+  },
+  "calendar": {
+    "status": "unavailable",
+    "items": []
+  },
+  "plans": {
+    "status": "unavailable",
+    "items": []
+  },
+  "advice": [
+    {
+      "id": "set-one-mask",
+      "title": "Проверь маску на перекрытии",
+      "why": "Силуэт проще оценить, если одна деталь частично перекрывает другую.",
+      "minutes": 10,
+      "kind": "quick"
+    }
+  ],
+  "quote": {
+    "text": "А лету отпущен слишком короткий срок.",
+    "original": "And summer’s lease hath all too short a date.",
+    "author": "Уильям Шекспир",
+    "work": "Сонет 18",
+    "context": "Редакционный перевод. Лето в сонете мимолётно, в отличие от красоты, которую сохраняет стих.",
+    "refs": [
+      "sonnet"
+    ]
+  },
+  "highlights": [
+    {
+      "section": "news",
+      "id": "mpk-before-wigilia",
+      "title": "MPK: что изменится к 24 декабря"
+    },
+    {
+      "section": "learn",
+      "id": "blender-cryptomatte",
+      "title": "Перекрась деталь без рендера"
+    },
+    {
+      "section": "evening",
+      "id": "local-hero-1983",
+      "title": "«Местный герой»: комедия у моря"
+    }
+  ]
+}

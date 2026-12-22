@@ -1,0 +1,63 @@
+{
+  "v": 1,
+  "date": "2026-12-22",
+  "revision": "0517-22fae197",
+  "sources": {
+    "pomorska-heat": {
+      "title": "На Надодже возможны перебои с теплом до 16:00",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/dla-mieszkanca/awaria-przy-pomorskiej-ograniczenia-w-dostawie-ciepla-szczegoly",
+      "kind": "primary",
+      "checkedAt": "2026-12-22T05:16:38+01:00",
+      "publishedAt": "2026-12-21"
+    },
+    "zerniki-park": {
+      "title": "Карманный парк в Жерниках готов",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/zielony-wroclaw/bule-bez-i-lawenda-park-kieszonkowy-na-zernikach-juz-gotowy-to-projekt-z-wbo",
+      "kind": "primary",
+      "checkedAt": "2026-12-22T05:16:38+01:00",
+      "publishedAt": "2026-12-21"
+    },
+    "changhua-wind": {
+      "title": "920 МВт: новый этап офшорной ветроэнергетики Тайваня",
+      "publisher": "Ørsted",
+      "url": "https://orsted.com/en/media/news/2026/12/greater-changhua-2b-and-4-offshore-wind-farms-ente-1535842111",
+      "kind": "primary",
+      "checkedAt": "2026-12-22T05:16:38+01:00",
+      "publishedAt": "2026-12-18"
+    }
+  },
+  "items": [
+    {
+      "category": "city",
+      "id": "pomorska-heat",
+      "title": "На Надодже возможны перебои с теплом до 16:00",
+      "summary": "После аварии на Поморской Fortum допускает перебои в отдельных зданиях на Надодже до 16:00 22 декабря.",
+      "why": "Список адресов и предварительный срок восстановления опубликованы городом.",
+      "refs": [
+        "pomorska-heat"
+      ]
+    },
+    {
+      "category": "city",
+      "id": "zerniki-park",
+      "title": "Карманный парк в Жерниках готов",
+      "summary": "Между улицами Rumiankowa и Kmicica появились дорожки, скамейки и два корта для петанка, высажены платаны, сирень и лаванда.",
+      "why": "Небольшой пример преобразования свободной городской территории; отдельная дата открытия не объявлена.",
+      "refs": [
+        "zerniki-park"
+      ]
+    },
+    {
+      "category": "inspiration",
+      "id": "changhua-wind",
+      "title": "920 МВт: новый этап офшорной ветроэнергетики Тайваня",
+      "summary": "18 декабря Ørsted объявила о переходе Greater Changhua 2b и 4 к коммерческой эксплуатации. Их суммарная мощность — 920 МВт.",
+      "why": "Это введённые мощности, не новый аукцион; можно сравнить масштабы двух фаз кластера.",
+      "refs": [
+        "changhua-wind"
+      ]
+    }
+  ]
+}

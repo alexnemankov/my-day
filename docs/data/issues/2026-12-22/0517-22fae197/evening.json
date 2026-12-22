@@ -1,0 +1,213 @@
+{
+  "v": 1,
+  "date": "2026-12-22",
+  "revision": "0517-22fae197",
+  "sources": {
+    "shop-around-corner-1940": {
+      "title": "Официальная страница и материалы: The Shop Around the Corner",
+      "publisher": "The Criterion Collection",
+      "url": "https://www.criterion.com/films/29034-the-shop-around-the-corner",
+      "kind": "primary",
+      "checkedAt": "2026-12-22T05:16:38+01:00"
+    },
+    "song-of-sea-2014": {
+      "title": "Официальная страница и материалы: Song of the Sea",
+      "publisher": "GKIDS",
+      "url": "https://gkids.com/films/song-of-the-sea/",
+      "kind": "primary",
+      "checkedAt": "2026-12-22T05:16:38+01:00"
+    },
+    "pompo-2021": {
+      "title": "Официальная страница и материалы: Pompo the Cinephile",
+      "publisher": "GKIDS",
+      "url": "https://gkids.com/films/pompo-the-cinephile/",
+      "kind": "primary",
+      "checkedAt": "2026-12-22T05:16:38+01:00"
+    },
+    "jiro-dreams-sushi": {
+      "title": "Официальная страница и материалы: Jiro Dreams of Sushi",
+      "publisher": "MoMA",
+      "url": "https://www.moma.org/calendar/events/7239",
+      "kind": "primary",
+      "checkedAt": "2026-12-22T05:16:38+01:00"
+    },
+    "jiro-art": {
+      "title": "Официальная страница и постер",
+      "publisher": "Magnify",
+      "url": "https://www.magnify-films.com/jiro-dreams-of-sushi",
+      "kind": "primary",
+      "checkedAt": "2026-12-22T05:16:38+01:00"
+    },
+    "remains-day-1989": {
+      "title": "Официальная страница и материалы: The Remains of the Day",
+      "publisher": "The Booker Prizes",
+      "url": "https://thebookerprizes.com/the-booker-library/books/the-remains-of-the-day",
+      "kind": "primary",
+      "checkedAt": "2026-12-22T05:16:38+01:00"
+    },
+    "asterios-polyp-2009": {
+      "title": "Официальная страница и материалы: Asterios Polyp",
+      "publisher": "Pantheon / Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/109984/asterios-polyp-by-david-mazzucchelli/",
+      "kind": "primary",
+      "checkedAt": "2026-12-22T05:16:38+01:00"
+    },
+    "blue-period-1": {
+      "title": "Официальная страница и материалы: Blue Period, Volume 1",
+      "publisher": "Kodansha",
+      "url": "https://kodansha.us/series/blue-Period/volume-1/",
+      "kind": "primary",
+      "checkedAt": "2026-12-22T05:16:38+01:00"
+    }
+  },
+  "items": [
+    {
+      "category": "film",
+      "id": "shop-around-corner-1940",
+      "title": "Магазинчик за углом",
+      "originalTitle": "The Shop Around the Corner",
+      "year": 1940,
+      "creators": [
+        "Эрнст Любич"
+      ],
+      "genres": [
+        "Романтическая комедия"
+      ],
+      "summary": "Двое коллег в будапештском магазине не ладят, а переписка даёт каждому шанс быть собой.",
+      "why": "Рождественская комедия без приторности.",
+      "watchFor": "Кто задерживается у витрины и как Любич превращает паузу в реплику.",
+      "refs": [
+        "shop-around-corner-1940"
+      ],
+      "critics": null,
+      "minutes": 99
+    },
+    {
+      "category": "animation",
+      "id": "song-of-sea-2014",
+      "title": "Песнь моря",
+      "originalTitle": "Song of the Sea",
+      "year": 2014,
+      "creators": [
+        "Томм Мур"
+      ],
+      "genres": [
+        "Сказка",
+        "Семейная анимация"
+      ],
+      "summary": "Бен и его младшая сестра Сирша ищут путь домой в мире ирландского фольклора.",
+      "why": "Сказка о семье, рассказанная цветом и музыкой.",
+      "watchFor": "Круглые формы волн и камней рифмуются с узорами на одежде.",
+      "refs": [
+        "song-of-sea-2014"
+      ],
+      "critics": null,
+      "minutes": 93
+    },
+    {
+      "category": "anime",
+      "id": "pompo-2021",
+      "title": "Помпо: киноманка",
+      "originalTitle": "Pompo the Cinephile",
+      "year": 2021,
+      "creators": [
+        "Такайуки Хирао"
+      ],
+      "genres": [
+        "Комедия",
+        "Драма"
+      ],
+      "summary": "Помощник продюсера получает шанс снять первый фильм.",
+      "why": "Энергичное кино о ремесле, особенно о цене монтажного выбора.",
+      "watchFor": "Заметь, когда монтаж внутри сюжета начинает задавать ритм самому аниме.",
+      "refs": [
+        "pompo-2021"
+      ],
+      "critics": null,
+      "minutes": 94
+    },
+    {
+      "category": "documentary",
+      "id": "jiro-dreams-sushi",
+      "title": "Дзиро мечтает о суши",
+      "originalTitle": "Jiro Dreams of Sushi",
+      "year": 2011,
+      "creators": [
+        "Дэвид Гелб"
+      ],
+      "genres": [
+        "Документальное кино"
+      ],
+      "summary": "В маленьком токийском суши-баре Дзиро Оно день за днём оттачивает одну и ту же работу.",
+      "why": "Вместо абстрактных советов о мастерстве фильм показывает, из каких повторяющихся действий оно складывается.",
+      "watchFor": "Как крупные планы рук задают ритм.",
+      "refs": [
+        "jiro-dreams-sushi",
+        "jiro-art"
+      ],
+      "critics": null,
+      "minutes": 81
+    },
+    {
+      "category": "book",
+      "id": "remains-day-1989",
+      "title": "Остаток дня",
+      "originalTitle": "The Remains of the Day",
+      "year": 1989,
+      "creators": [
+        "Кадзуо Исигуро"
+      ],
+      "genres": [
+        "Роман"
+      ],
+      "summary": "Английский дворецкий отправляется в поездку и вспоминает годы службы.",
+      "why": "Сдержанный рассказ, где многое видно по тому, чего герой не договаривает.",
+      "watchFor": "Когда герой подменяет чувство рассуждением о профессиональном достоинстве.",
+      "refs": [
+        "remains-day-1989"
+      ],
+      "critics": null
+    },
+    {
+      "category": "comic",
+      "id": "asterios-polyp-2009",
+      "title": "Астериос Полип",
+      "originalTitle": "Asterios Polyp",
+      "year": 2009,
+      "creators": [
+        "Дэвид Маццуккелли"
+      ],
+      "genres": [
+        "Графический роман"
+      ],
+      "summary": "Архитектор привык раскладывать мир по полочкам, но однажды ему приходится заново собрать свою жизнь.",
+      "why": "Роман показывает столкновение двух взглядов формой рисунка, а не только репликами.",
+      "watchFor": "Как сталкиваются геометрические контуры и мягкая штриховка.",
+      "refs": [
+        "asterios-polyp-2009"
+      ],
+      "critics": null
+    },
+    {
+      "category": "manga",
+      "id": "blue-period-1",
+      "title": "Голубой период, том 1",
+      "originalTitle": "Blue Period, Volume 1",
+      "year": 2020,
+      "creators": [
+        "Цубаса Ямагути"
+      ],
+      "genres": [
+        "Манга",
+        "Драма"
+      ],
+      "summary": "Успевающий школьник Ятора обнаруживает, что рисование помогает понять, что он на самом деле видит.",
+      "why": "История о первых осознанных попытках, не о внезапной гениальности.",
+      "watchFor": "Ранний ночной городской пейзаж и выбор одного доминирующего цвета.",
+      "refs": [
+        "blue-period-1"
+      ],
+      "critics": null
+    }
+  ]
+}

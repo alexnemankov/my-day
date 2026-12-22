@@ -1,0 +1,230 @@
+{
+  "v": 1,
+  "date": "2026-12-22",
+  "revision": "0517-22fae197",
+  "sources": {
+    "hourly": {
+      "title": "Почасовой прогноз на 22 декабря",
+      "publisher": "Weather Underground",
+      "url": "https://www.wunderground.com/hourly/pl/wroc%C5%82aw/IWROCA187/date/2026-12-22",
+      "kind": "weather",
+      "checkedAt": "2026-12-22T05:16:38+01:00"
+    },
+    "city-weather": {
+      "title": "Городской прогноз",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/dla-mieszkanca/weather/weather",
+      "kind": "weather",
+      "checkedAt": "2026-12-22T05:16:38+01:00"
+    },
+    "fog": {
+      "title": "Предупреждение IMGW: густой туман",
+      "publisher": "Wrocław.pl / IMGW",
+      "url": "https://www.wroclaw.pl/dla-mieszkanca/uwaga-imgw-ostrzega-przed-gesta-mgla-we-wroclawiu-szczegoly",
+      "kind": "primary",
+      "checkedAt": "2026-12-22T05:16:38+01:00",
+      "publishedAt": "2026-12-21"
+    },
+    "sonnet": {
+      "title": "Сонет 73",
+      "publisher": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/explore/shakespeares-works/shakespeares-sonnets/read/73/",
+      "kind": "primary",
+      "checkedAt": "2026-12-22T05:16:38+01:00"
+    }
+  },
+  "greeting": "Доброе утро",
+  "brief": "Во Вроцлаве утром возможен густой туман. Реконструкция Дробнера–Дюбуа близится к завершению. Сегодня в Three.js отделяем видимость от выбора курсором, а вечером — зимняя комедия Любича.",
+  "focus": "Отдели видимое от кликабельного",
+  "weather": {
+    "status": "ok",
+    "city": "Вроцлав",
+    "asOf": "2026-12-22T05:17:00+01:00",
+    "condition": "rain",
+    "tempC": 3,
+    "feelsC": 1,
+    "sunrise": "2026-12-22T07:53:00+01:00",
+    "sunset": "2026-12-22T15:47:00+01:00",
+    "hours": [
+      {
+        "at": "2026-12-22T06:00:00+01:00",
+        "tempC": 3,
+        "precipPct": 39,
+        "windKmh": 6,
+        "condition": "rain"
+      },
+      {
+        "at": "2026-12-22T07:00:00+01:00",
+        "tempC": 3,
+        "precipPct": 40,
+        "windKmh": 5,
+        "condition": "rain"
+      },
+      {
+        "at": "2026-12-22T08:00:00+01:00",
+        "tempC": 3,
+        "precipPct": 39,
+        "windKmh": 6,
+        "condition": "rain"
+      },
+      {
+        "at": "2026-12-22T09:00:00+01:00",
+        "tempC": 3,
+        "precipPct": 38,
+        "windKmh": 6,
+        "condition": "rain"
+      },
+      {
+        "at": "2026-12-22T10:00:00+01:00",
+        "tempC": 3,
+        "precipPct": 41,
+        "windKmh": 8,
+        "condition": "rain"
+      },
+      {
+        "at": "2026-12-22T11:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 38,
+        "windKmh": 10,
+        "condition": "rain"
+      },
+      {
+        "at": "2026-12-22T12:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 24,
+        "windKmh": 10,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-22T13:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 24,
+        "windKmh": 10,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-22T14:00:00+01:00",
+        "tempC": 5,
+        "precipPct": 23,
+        "windKmh": 8,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-22T15:00:00+01:00",
+        "tempC": 5,
+        "precipPct": 23,
+        "windKmh": 8,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-22T16:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 22,
+        "windKmh": 6,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-22T17:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 22,
+        "windKmh": 6,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-22T18:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 24,
+        "windKmh": 6,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-22T19:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 21,
+        "windKmh": 6,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-22T20:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 17,
+        "windKmh": 6,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-22T21:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 17,
+        "windKmh": 6,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-22T22:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 17,
+        "windKmh": 6,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-22T23:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 17,
+        "windKmh": 8,
+        "condition": "cloudy"
+      }
+    ],
+    "tips": [
+      "IMGW предупреждает о густом тумане до 10:00, местами видимость ниже 200 м. Утром возможен слабый дождь.",
+      "По почасовому прогнозу в 12:00–15:00 теплее, около +4…+5 °C, вероятность осадков 23–24%; прогнозы на вечер расходятся."
+    ],
+    "refs": [
+      "hourly",
+      "city-weather",
+      "fog"
+    ]
+  },
+  "calendar": {
+    "status": "unavailable",
+    "items": []
+  },
+  "plans": {
+    "status": "unavailable",
+    "items": []
+  },
+  "advice": [
+    {
+      "id": "test-helper-layer",
+      "title": "Отдельно проверь клик и видимость",
+      "why": "Сделай второй вариант сцены с отключённым слоем выбора: разница станет заметной сразу.",
+      "minutes": 10,
+      "kind": "quick"
+    }
+  ],
+  "quote": {
+    "text": "Во мне ты видишь сумерки такого дня.",
+    "original": "In me thou see’st the twilight of such day",
+    "author": "Уильям Шекспир",
+    "work": "Сонет 73",
+    "context": "Редакционный перевод. Поэт сравнивает уходящее время с закатом.",
+    "refs": [
+      "sonnet"
+    ]
+  },
+  "highlights": [
+    {
+      "section": "news",
+      "id": "wroclaw-drobnera-dubois",
+      "title": "Дробнера–Дюбуа: новые остановки"
+    },
+    {
+      "section": "learn",
+      "id": "three-raycaster-layers",
+      "title": "Three.js: выбор детали сквозь сетку"
+    },
+    {
+      "section": "evening",
+      "id": "shop-around-corner-1940",
+      "title": "«Магазинчик за углом»: зимняя комедия"
+    }
+  ]
+}

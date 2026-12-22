@@ -1,0 +1,181 @@
+{
+  "v": 1,
+  "date": "2026-12-22",
+  "revision": "0517-22fae197",
+  "sources": {
+    "raycast": {
+      "title": "Raycaster — слои и выбор объектов",
+      "publisher": "Three.js",
+      "url": "https://threejs.org/docs/pages/Raycaster.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-22T05:16:38+01:00"
+    },
+    "zamiastnoun": {
+      "title": "zamiast mnie",
+      "publisher": "WSJP PAN",
+      "url": "https://wsjp.pl/haslo/podglad/28193/zamiast/4751147/zamiast-mnie",
+      "kind": "primary",
+      "checkedAt": "2026-12-22T05:16:38+01:00"
+    },
+    "zamiastverb": {
+      "title": "poszli zamiast zaczekać",
+      "publisher": "WSJP PAN",
+      "url": "https://wsjp.pl/haslo/podglad/28193/zamiast/4751148/poszli-zamiast-zaczekac",
+      "kind": "primary",
+      "checkedAt": "2026-12-22T05:16:38+01:00"
+    },
+    "cleft": {
+      "title": "Emphasis: cleft sentences",
+      "publisher": "British Council",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries",
+      "kind": "primary",
+      "checkedAt": "2026-12-22T05:16:38+01:00"
+    },
+    "irodori": {
+      "title": "Irodori Starter, урок 8: где лежит предмет",
+      "publisher": "Japan Foundation",
+      "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L08.pdf#page=11",
+      "kind": "primary",
+      "checkedAt": "2026-12-22T05:16:38+01:00"
+    }
+  },
+  "course": {
+    "category": "course",
+    "id": "three-raycaster-layers",
+    "title": "Three.js: выбор детали сквозь служебную геометрию",
+    "summary": "Бесплатный практикум по документации Three.js. Отдели видимые объекты от тех, которые можно выбрать курсором.",
+    "why": "В интерактивной изометрии рамка, маршрут или декоративная сетка могут забирать клик у нужной детали.",
+    "refs": [
+      "raycast"
+    ],
+    "url": "https://threejs.org/docs/pages/Raycaster.html",
+    "language": "Документация на английском, упражнение на русском",
+    "level": "Средний: знакомство со сценой Three.js и событиями указателя",
+    "minutes": 35,
+    "outcome": "Ортографическая сцена, в которой клики подсвечивают только детали, даже когда перед ними видимая служебная сетка.",
+    "exercise": "Поставь перед двумя деталями прозрачную служебную плоскость. Сначала покажи, что она перехватывает ближайшее пересечение. Добавь деталям слой 1 через layers.enable(1), оставив слой 0 для камеры. Задай raycaster.layers.set(1), преобразуй указатель в NDC относительно прямоугольника canvas и подсвечивай ближайшее пересечение; при промахе снимай подсветку.",
+    "detail": "Проверь три случая: клик прямо по детали, клик по детали за плоскостью и клик по пустому месту. Плоскость должна оставаться видимой во всех трёх. Документация открыта без регистрации.",
+    "image": {
+      "alt": "Луч курсора проходит через серую служебную сетку слоя 0 к синей детали слоя 1.",
+      "width": 960,
+      "height": 408,
+      "variants": [
+        {
+          "src": "assets/media/5bb4c00a6b33d3c949ac6a13a5e90c4533600724790940df3a589fddd03719bd/480.webp",
+          "width": 480,
+          "type": "image/webp"
+        },
+        {
+          "src": "assets/media/5bb4c00a6b33d3c949ac6a13a5e90c4533600724790940df3a589fddd03719bd/960.webp",
+          "width": 960,
+          "type": "image/webp"
+        }
+      ],
+      "sourceUrl": "https://threejs.org/docs/pages/Raycaster.html",
+      "credit": "Оригинальная редакционная схема."
+    }
+  },
+  "lessons": [
+    {
+      "id": "pl-zamiast",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A2–B1",
+      "title": "Zamiast: что сделать вместо этого",
+      "story": "Предложи замену напитку или действию.",
+      "words": [
+        {
+          "term": "zamiast",
+          "translation": "вместо"
+        },
+        {
+          "term": "herbata",
+          "translation": "чай"
+        },
+        {
+          "term": "zamówić",
+          "translation": "заказать"
+        },
+        {
+          "term": "zrobić",
+          "translation": "сделать"
+        }
+      ],
+      "rule": "Перед существительным zamiast требует родительного падежа: zamiast herbaty. Перед обозначением действия можно поставить инфинитив: zamiast zamawiać.",
+      "dialogue": [
+        "Co zamawiamy?",
+        "Zamiast herbaty wezmę kawę."
+      ],
+      "exercise": "Закончи: Zamiast ___ (herbata) wezmę wodę.",
+      "answer": "Zamiast herbaty wezmę wodę.",
+      "refs": [
+        "zamiastnoun",
+        "zamiastverb"
+      ]
+    },
+    {
+      "id": "en-what-cleft",
+      "track": "en",
+      "language": "Английский",
+      "level": "C1",
+      "title": "What … is …: выделяем главное",
+      "story": "В обсуждении правки подчеркни, чего именно не хватает.",
+      "words": [
+        {
+          "term": "what we need",
+          "translation": "то, что нам нужно"
+        },
+        {
+          "term": "a clearer route",
+          "translation": "более понятный маршрут"
+        },
+        {
+          "term": "a stronger contrast",
+          "translation": "более сильный контраст"
+        }
+      ],
+      "rule": "В конструкции What … is … сначала назови тему, затем поставь новую или контрастную информацию после is: What we need is a clearer route.",
+      "dialogue": [
+        "Do we need a different camera angle?",
+        "What we need is a clearer route."
+      ],
+      "exercise": "Перестрой We need a stronger contrast, начиная с What we need.",
+      "answer": "What we need is a stronger contrast.",
+      "refs": [
+        "cleft"
+      ]
+    },
+    {
+      "id": "ja-doko-arimasu",
+      "track": "discovery",
+      "language": "Японский",
+      "level": "A0",
+      "title": "Где лежит скотч?",
+      "story": "Спроси, где предмет, и ответь, что он в коробке.",
+      "words": [
+        {
+          "term": "どこ (doko)",
+          "translation": "где"
+        },
+        {
+          "term": "はこ (hako)",
+          "translation": "коробка"
+        },
+        {
+          "term": "なか (naka)",
+          "translation": "внутри"
+        }
+      ],
+      "rule": "Спроси с どこですか. Место предмета обозначь словом с に и закончи фразой あります.",
+      "dialogue": [
+        "テープはどこですか。 (Tēpu wa doko desu ka?)",
+        "はこのなかにあります。 (Hako no naka ni arimasu.)"
+      ],
+      "exercise": "Скажи по-японски: Он в коробке.",
+      "answer": "はこのなかにあります。 (Hako no naka ni arimasu.)",
+      "refs": [
+        "irodori"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "sources": {
+    "carol": {
+      "title": "Wrocławska Kolęda 2026",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/dla-mieszkanca/wroclawska-koleda-2026-zaspiewana-przez-mieszkancow",
+      "kind": "primary",
+      "publishedAt": "2026-12-22",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "park": {
+      "title": "Вторая очередь парка Idzikowskiego–Metalowców",
+      "publisher": "Wrocław.pl / ZZM",
+      "url": "https://www.wroclaw.pl/zielony-wroclaw/staw-pumptrack-i-nie-tylko-ii-etap-prac-miedzy-ulicami-idzikowskiego-i-metalowcow",
+      "kind": "primary",
+      "publishedAt": "2026-12-22",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "wroclaw-carol-2026",
+      "category": "music",
+      "title": "Рождественская песня Вроцлава 2026",
+      "summary": "Городскую колядку записали дети, пожилые жители, люди с инвалидностью и местные артисты, участники межпоколенческих мастерских.",
+      "why": "Послушай, как разные поколения складываются в один хор. Видео встроено в городской материал.",
+      "refs": [
+        "carol"
+      ]
+    },
+    {
+      "id": "gadow-park-plan",
+      "category": "city",
+      "title": "Пруд и велотреки на Гандуве",
+      "summary": "Вторая очередь парка Idzikowskiego–Metalowców предусматривает водоудерживающий пруд с настилом, pumptrack, тренировочный skillpark и новые дорожки. Оценка проекта — 3,5 млн zł.",
+      "why": "Тендер намечен на начало 2027 года, завершение планируется к осени. Пока это проект, не готовый парк.",
+      "refs": [
+        "park"
+      ]
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-23",
+  "revision": "0522-b1cf0a7a"
+}

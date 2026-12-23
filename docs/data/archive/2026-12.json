@@ -3,6 +3,15 @@
   "issues": [
     {
       "v": 1,
+      "date": "2026-12-23",
+      "revision": "0522-b1cf0a7a",
+      "tz": "Europe/Warsaw",
+      "generatedAt": "2026-12-23T05:22:37+01:00",
+      "state": "ready",
+      "missing": []
+    },
+    {
+      "v": 1,
       "date": "2026-12-22",
       "revision": "0517-22fae197",
       "tz": "Europe/Warsaw",

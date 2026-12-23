@@ -1,0 +1,230 @@
+{
+  "sources": {
+    "hourly": {
+      "title": "Почасовой прогноз на 23 декабря",
+      "publisher": "Weather Underground",
+      "url": "https://www.wunderground.com/hourly/pl/wroc%C5%82aw/IWROCA187/date/2026-12-23",
+      "kind": "weather",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "fog": {
+      "title": "Предупреждение IMGW: густой туман",
+      "publisher": "Wrocław.pl / IMGW",
+      "url": "https://www.wroclaw.pl/dla-mieszkanca/alert-imgw-wroclaw-22-23-grudnia-mgla",
+      "kind": "primary",
+      "publishedAt": "2026-12-22",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "marcelina": {
+      "title": "Погода во Вроцлаве: утренний прогноз",
+      "publisher": "Marcelina",
+      "url": "https://marcelina.pl/pogoda/dolnoslaskie/wroclaw/",
+      "kind": "weather",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "dickens": {
+      "title": "A Christmas Carol, глава IV",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/46/46-h/46-h.htm",
+      "kind": "primary",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    }
+  },
+  "greeting": "Доброе утро",
+  "brief": "Во Вроцлаве до 09:00 действует предупреждение о тумане. Город планирует вернуть двухстороннее движение на Rumiankowa и открыть P&R Karwińska. Сегодня учимся готовить чистый контур для печати, вечером отправляемся на поиски трюфелей в Пьемонт.",
+  "focus": "Мелочи, которые меняют результат",
+  "weather": {
+    "status": "ok",
+    "city": "Вроцлав",
+    "condition": "fog",
+    "tempC": 3,
+    "feelsC": 1,
+    "sunrise": "2026-12-23T07:54:00+01:00",
+    "sunset": "2026-12-23T15:48:00+01:00",
+    "hours": [
+      {
+        "at": "2026-12-23T06:00:00+01:00",
+        "tempC": 3,
+        "precipPct": 15,
+        "windKmh": 9,
+        "condition": "fog"
+      },
+      {
+        "at": "2026-12-23T07:00:00+01:00",
+        "tempC": 3,
+        "precipPct": 15,
+        "windKmh": 8,
+        "condition": "fog"
+      },
+      {
+        "at": "2026-12-23T08:00:00+01:00",
+        "tempC": 3,
+        "precipPct": 15,
+        "windKmh": 8,
+        "condition": "fog"
+      },
+      {
+        "at": "2026-12-23T09:00:00+01:00",
+        "tempC": 3,
+        "precipPct": 15,
+        "windKmh": 8,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-23T10:00:00+01:00",
+        "tempC": 3,
+        "precipPct": 15,
+        "windKmh": 9,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-23T11:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 15,
+        "windKmh": 11,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-23T12:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 17,
+        "windKmh": 12,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-23T13:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 6,
+        "windKmh": 12,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-23T14:00:00+01:00",
+        "tempC": 5,
+        "precipPct": 5,
+        "windKmh": 10,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-23T15:00:00+01:00",
+        "tempC": 5,
+        "precipPct": 6,
+        "windKmh": 8,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-23T16:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 7,
+        "windKmh": 7,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-23T17:00:00+01:00",
+        "tempC": 3,
+        "precipPct": 7,
+        "windKmh": 6,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-23T18:00:00+01:00",
+        "tempC": 3,
+        "precipPct": 7,
+        "windKmh": 7,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-23T19:00:00+01:00",
+        "tempC": 3,
+        "precipPct": 24,
+        "windKmh": 9,
+        "condition": "cloudy"
+      },
+      {
+        "at": "2026-12-23T20:00:00+01:00",
+        "tempC": 3,
+        "precipPct": 60,
+        "windKmh": 11,
+        "condition": "rain"
+      },
+      {
+        "at": "2026-12-23T21:00:00+01:00",
+        "tempC": 3,
+        "precipPct": 60,
+        "windKmh": 11,
+        "condition": "rain"
+      },
+      {
+        "at": "2026-12-23T22:00:00+01:00",
+        "tempC": 3,
+        "precipPct": 45,
+        "windKmh": 11,
+        "condition": "rain"
+      },
+      {
+        "at": "2026-12-23T23:00:00+01:00",
+        "tempC": 4,
+        "precipPct": 10,
+        "windKmh": 11,
+        "condition": "cloudy"
+      }
+    ],
+    "tips": [
+      "До 09:00 предупреждение IMGW: видимость местами ниже 200 м. Утром осторожнее на дорогах.",
+      "На 13:00–15:00 прогнозирует +4…+5 °C и меньшую вероятность дождя; вечером вероятность осадков возрастает."
+    ],
+    "refs": [
+      "hourly",
+      "fog",
+      "marcelina"
+    ],
+    "asOf": "2026-12-23T05:22:37+01:00"
+  },
+  "calendar": {
+    "status": "unavailable",
+    "items": []
+  },
+  "plans": {
+    "status": "unavailable",
+    "items": []
+  },
+  "advice": [
+    {
+      "id": "check-print-contrast",
+      "title": "Проверь край рисунка на двух подложках",
+      "why": "Светлый и цветной фон сразу покажут тёмную кайму, которая не видна на чёрном.",
+      "minutes": 10,
+      "kind": "quick"
+    }
+  ],
+  "quote": {
+    "text": "Я буду чтить Рождество в своём сердце и постараюсь сохранить его на весь год.",
+    "original": "I will honour Christmas in my heart, and try to keep it all the year.",
+    "author": "Чарльз Диккенс",
+    "work": "Рождественская песнь в прозе",
+    "context": "Редакционный перевод. Скрудж говорит о празднике как о ежедневном решении, а не об одном вечере.",
+    "refs": [
+      "dickens"
+    ]
+  },
+  "highlights": [
+    {
+      "section": "news",
+      "id": "wroclaw-rumiankowa-karwinska",
+      "title": "Rumiankowa: снова два направления"
+    },
+    {
+      "section": "learn",
+      "id": "gimp-print-color-to-alpha",
+      "title": "Прозрачный PNG без тёмной каймы"
+    },
+    {
+      "section": "evening",
+      "id": "truffle-hunters-2020",
+      "title": "«Охотники за трюфелями»: люди и собаки"
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-23",
+  "revision": "0522-b1cf0a7a"
+}

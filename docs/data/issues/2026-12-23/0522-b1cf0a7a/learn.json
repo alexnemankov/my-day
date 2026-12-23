@@ -1,0 +1,197 @@
+{
+  "sources": {
+    "gimpalpha": {
+      "title": "Color to Alpha — прозрачность по цвету",
+      "publisher": "GIMP 3.0 User Manual",
+      "url": "https://docs.gimp.org/3.0/en/gimp-filter-color-to-alpha.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "gimpfuzzy": {
+      "title": "Fuzzy Selection — выбор смежных пикселей",
+      "publisher": "GIMP 3.0 User Manual",
+      "url": "https://docs.gimp.org/3.0/en/gimp-tool-fuzzy-select.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "gimpgrow": {
+      "title": "Grow — расширение выделенной области",
+      "publisher": "GIMP 3.0 User Manual",
+      "url": "https://docs.gimp.org/3.0/en/gimp-selection-grow.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "plcause": {
+      "title": "ze względu na",
+      "publisher": "WSJP PAN",
+      "url": "https://wsjp.pl/haslo/podglad/47303/ze-wzgledu-na",
+      "kind": "primary",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "enmuc": {
+      "title": "Contrasting ideas",
+      "publisher": "British Council",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/contrasting-ideas",
+      "kind": "primary",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "jptime": {
+      "title": "Irodori Starter, урок 9: время подъёма",
+      "publisher": "Japan Foundation",
+      "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L09.pdf#page=16",
+      "kind": "primary",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    }
+  },
+  "course": {
+    "category": "course",
+    "id": "gimp-print-color-to-alpha",
+    "title": "Прозрачный PNG без тёмного ореола",
+    "summary": "Бесплатный практикум в GIMP 3: удали однотонный чёрный фон, сохранив гладкий белый контур и тёмные детали внутри принта.",
+    "why": "Простое удаление фона часто оставляет серые пиксели по краю, особенно заметные на цветной ткани. Выбор всего чёрного цвета заодно разрушает чёрные элементы самого рисунка.",
+    "refs": [
+      "gimpalpha",
+      "gimpfuzzy",
+      "gimpgrow"
+    ],
+    "url": "https://docs.gimp.org/3.0/en/gimp-filter-color-to-alpha.html",
+    "language": "Документация на английском, упражнение на русском",
+    "level": "Средний: знакомство со слоями и выделением",
+    "minutes": 35,
+    "outcome": "Прозрачный PNG из собственного рисунка с тестом на белой, чёрной и цветной подложках; внутри рисунка тёмные участки остаются непрозрачными.",
+    "exercise": "Открой копию рисунка с замкнутым белым контуром на чёрном фоне. Добавь альфа-канал. Fuzzy Select выдели смежный наружный фон, не все чёрные пиксели слоя. При увеличении проверь выделение; Select → Grow на 1–2 пикселя — стартовая величина для захвата переходного края. В Colors → Color to Alpha выбери цвет фона, сначала оставь пороги 0 и 1. Настрой небольшие изменения по превью, если фон неоднородный. Сними выделение, подложи по очереди белый, чёрный и цветной слои; отключи их перед экспортом PNG.",
+    "detail": "Проверь край при 200–400% и общий вид в масштабе изделия. Убедись, что чёрные детали внутри белого контура сохранились. На изображениях с разомкнутым контуром сначала уточни маску вручную. Не подгоняй пороги ценой потери полутонов. Руководство открыто без регистрации; GIMP бесплатен.",
+    "image": {
+      "alt": "Условная демонстрация удаления чёрного фона: чистый белый контур на светлой и бирюзовой подложках, тёмные внутренние детали сохранены.",
+      "width": 960,
+      "height": 408,
+      "variants": [
+        {
+          "src": "assets/media/95c566d49cf9a4f6601adbdbbdb0759d77bd4d7196d8b7362efe8b549d3b42c5/480.webp",
+          "width": 480,
+          "type": "image/webp"
+        },
+        {
+          "src": "assets/media/95c566d49cf9a4f6601adbdbbdb0759d77bd4d7196d8b7362efe8b549d3b42c5/960.webp",
+          "width": 960,
+          "type": "image/webp"
+        }
+      ],
+      "sourceUrl": "https://docs.gimp.org/3.0/en/gimp-filter-color-to-alpha.html",
+      "credit": "Оригинальная редакционная схема."
+    }
+  },
+  "lessons": [
+    {
+      "id": "pl-ze-wzgledu-na",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A2–B1",
+      "title": "Ze względu na: объяснить причину",
+      "story": "Вежливо объясни изменение маршрута или времени встречи.",
+      "words": [
+        {
+          "term": "ze względu na",
+          "translation": "из-за, ввиду"
+        },
+        {
+          "term": "pogoda",
+          "translation": "погода"
+        },
+        {
+          "term": "zmienić",
+          "translation": "изменить"
+        },
+        {
+          "term": "trasa",
+          "translation": "маршрут"
+        },
+        {
+          "term": "zła pogoda",
+          "translation": "плохая погода"
+        }
+      ],
+      "rule": "После ze względu na существительное ставится в винительном падеже: ze względu na pogodę. Для целой причины с глаголом употребляется ze względu na to, że … Не используй форму родительного падежа pogody в этом обороте.",
+      "dialogue": [
+        "Dlaczego zmieniamy trasę?",
+        "Ze względu na złą pogodę."
+      ],
+      "exercise": "Вставь нужную форму: Ze względu na ___ (zła pogoda) zmienimy trasę. Для повторения: скажи «вместо чая» с zamiast.",
+      "answer": "Ze względu na złą pogodę zmienimy trasę. Zamiast herbaty.",
+      "refs": [
+        "plcause"
+      ]
+    },
+    {
+      "id": "en-much-as",
+      "track": "en",
+      "language": "Английский",
+      "level": "C1",
+      "title": "Much as: признать достоинство и возразить",
+      "story": "Мягко обозначь ограничение удачной идеи.",
+      "words": [
+        {
+          "term": "much as",
+          "translation": "как бы ни, хотя"
+        },
+        {
+          "term": "appreciate",
+          "translation": "ценить"
+        },
+        {
+          "term": "at a small scale",
+          "translation": "в небольшом масштабе"
+        }
+      ],
+      "rule": "Much as + подлежащее + глагол — формальный способ признать факт или мнение перед оговоркой. Не добавляй but: Much as I like the original, it needs to be clearer.",
+      "dialogue": [
+        "Should we keep the ornate lettering?",
+        "Much as I like it, the title must be legible at a small scale."
+      ],
+      "exercise": "Объедини: I appreciate the texture. We need a cleaner silhouette. Начни с Much as. Скажи фразу вслух.",
+      "answer": "Much as I appreciate the texture, we need a cleaner silhouette.",
+      "refs": [
+        "enmuc"
+      ]
+    },
+    {
+      "id": "ja-nanji-okimasu",
+      "track": "discovery",
+      "language": "Японский",
+      "level": "A0",
+      "title": "Во сколько ты встаёшь?",
+      "story": "Назови точное или приблизительное время подъёма.",
+      "words": [
+        {
+          "term": "何時 (nanji)",
+          "translation": "который час, во сколько"
+        },
+        {
+          "term": "６時半 (rokuji han)",
+          "translation": "половина седьмого"
+        },
+        {
+          "term": "起きます (okimasu)",
+          "translation": "встаю, просыпаюсь"
+        },
+        {
+          "term": "ごろ (goro)",
+          "translation": "примерно, около"
+        }
+      ],
+      "rule": "После точного времени поставь に: ６時半に. При приблизительном времени можно употребить ごろ: ６時半ごろ.",
+      "dialogue": [
+        "何時に起きますか。 (Nanji ni okimasu ka?)",
+        "６時半に起きます。 (Rokuji han ni okimasu.)"
+      ],
+      "exercise": "Скажи: Я встаю примерно в шесть тридцать.",
+      "answer": "６時半ごろ起きます。 (Rokuji han goro okimasu.)",
+      "refs": [
+        "jptime"
+      ]
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-23",
+  "revision": "0522-b1cf0a7a"
+}

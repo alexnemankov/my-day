@@ -1,0 +1,242 @@
+{
+  "sources": {
+    "straight-story-1999": {
+      "title": "Официальная страница фильма",
+      "publisher": "Disney Movies",
+      "url": "https://movies.disney.com/the-straight-story",
+      "kind": "primary",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "straight-story-runtime": {
+      "title": "Продолжительность фильма",
+      "publisher": "Disney+",
+      "url": "https://www.disneyplus.com/browse/entity-5dc0d7ad-0db5-4808-a2f4-e07d2a9290bc",
+      "kind": "primary",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "illusionist-2010": {
+      "title": "Официальная страница фильма",
+      "publisher": "Sony Pictures Classics",
+      "url": "https://www.sonyclassics.com/theillusionist/",
+      "kind": "primary",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "illusionist-press": {
+      "title": "Пресс-материалы фильма",
+      "publisher": "Sony Pictures Classics",
+      "url": "https://www.sonyclassics.com/theillusionist/presskit.pdf",
+      "kind": "primary",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "only-yesterday-1991": {
+      "title": "Официальное издание",
+      "publisher": "GKIDS",
+      "url": "https://store.gkids.com/products/only-yesterday",
+      "kind": "primary",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "only-yesterday-art": {
+      "title": "Оригинальные кадры фильма",
+      "publisher": "Studio Ghibli",
+      "url": "https://www.ghibli.jp/works/omoide/",
+      "kind": "primary",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "truffle-hunters-2020": {
+      "title": "Фильм и галерея кадров",
+      "publisher": "Sony Pictures Classics",
+      "url": "https://www.sonyclassics.com/film/thetrufflehunters",
+      "kind": "primary",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "truffle-hunters-festival": {
+      "title": "Фестивальная страница фильма",
+      "publisher": "Film at Lincoln Center",
+      "url": "https://www.filmlinc.org/films/the-truffle-hunters/",
+      "kind": "primary",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "snow-child-2012": {
+      "title": "Книга и обложка",
+      "publisher": "Hachette Book Group",
+      "url": "https://www.hachettebookgroup.com/titles/eowyn-ivey/the-snow-child/9780316192958/",
+      "kind": "primary",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "best-we-could-do-2017": {
+      "title": "Графический роман и обложка",
+      "publisher": "Abrams",
+      "url": "https://www.abramsbooks.com/product/best-we-could-do_9781419718779/",
+      "kind": "primary",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "a-man-and-his-cat-1": {
+      "title": "Том 1 и обложка",
+      "publisher": "Square Enix Manga & Books",
+      "url": "https://squareenixmangaandbooks.square-enix-games.com/en-us/product/9781646090266",
+      "kind": "primary",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    }
+  },
+  "items": [
+    {
+      "category": "film",
+      "id": "straight-story-1999",
+      "title": "Простая история",
+      "originalTitle": "The Straight Story",
+      "year": 1999,
+      "creators": [
+        "Дэвид Линч"
+      ],
+      "genres": [
+        "Драма",
+        "Биография"
+      ],
+      "summary": "Пожилой Элвин отправляется в дальнюю поездку на газонокосилке, чтобы увидеть брата.",
+      "why": "Неспешное дорожное кино о примирении, которому не нужны громкие речи.",
+      "watchFor": "Как меняется ощущение расстояния: протяжённые планы полей сменяются крупными планами рук.",
+      "refs": [
+        "straight-story-1999",
+        "straight-story-runtime"
+      ],
+      "critics": null,
+      "minutes": 111
+    },
+    {
+      "category": "animation",
+      "id": "illusionist-2010",
+      "title": "Иллюзионист",
+      "originalTitle": "L’Illusionniste",
+      "year": 2010,
+      "creators": [
+        "Сильвен Шоме"
+      ],
+      "genres": [
+        "Драма",
+        "Рисованная анимация"
+      ],
+      "summary": "Стареющий фокусник гастролирует по Шотландии и знакомится с девочкой, которая искренне верит в чудеса.",
+      "why": "Почти без слов фильм рассказывает о заботе и исчезающих ремёслах.",
+      "watchFor": "Как актёрская игра строится на наклоне головы, движениях кистей и паузах.",
+      "refs": [
+        "illusionist-2010",
+        "illusionist-press"
+      ],
+      "critics": null,
+      "minutes": 80
+    },
+    {
+      "category": "anime",
+      "id": "only-yesterday-1991",
+      "title": "Ещё вчера",
+      "originalTitle": "Only Yesterday",
+      "year": 1991,
+      "creators": [
+        "Исао Такахата"
+      ],
+      "genres": [
+        "Драма",
+        "Повседневность"
+      ],
+      "summary": "Токийская служащая Таэко едет к родным в деревню, и привычный мир вдруг наполняется детскими воспоминаниями.",
+      "why": "Тихий фильм о том, как незаметные решения меняют жизнь.",
+      "watchFor": "Сравни пустые поля вокруг рисунков детства с насыщенными подробностями взрослых сцен.",
+      "refs": [
+        "only-yesterday-1991",
+        "only-yesterday-art"
+      ],
+      "critics": null,
+      "minutes": 118
+    },
+    {
+      "category": "documentary",
+      "id": "truffle-hunters-2020",
+      "title": "Охотники за трюфелями",
+      "originalTitle": "The Truffle Hunters",
+      "year": 2020,
+      "creators": [
+        "Майкл Двек",
+        "Грегори Кершоу"
+      ],
+      "genres": [
+        "Документальное кино"
+      ],
+      "summary": "Пожилые жители Пьемонта вместе с собаками ищут редкие белые трюфели, соблюдая давние традиции.",
+      "why": "Редкая наблюдательная документалистика, в которой характер и доверие видны в мелочах повседневности.",
+      "watchFor": "Длинные статичные планы похожи на живописные портреты: посмотри, как человек и собака делят пространство кадра.",
+      "refs": [
+        "truffle-hunters-2020",
+        "truffle-hunters-festival"
+      ],
+      "critics": null,
+      "minutes": 84
+    },
+    {
+      "category": "book",
+      "id": "snow-child-2012",
+      "title": "Снежное дитя",
+      "originalTitle": "The Snow Child",
+      "year": 2012,
+      "creators": [
+        "Эовин Айви"
+      ],
+      "genres": [
+        "Роман",
+        "Магический реализм"
+      ],
+      "summary": "Супруги на заснеженной Аляске встречают загадочную девочку, словно вышедшую из старой сказки.",
+      "why": "Зимний пейзаж здесь не фон, а полноправный участник семейной истории.",
+      "watchFor": "Как следы, свет и снег меняют значение в описаниях природы.",
+      "refs": [
+        "snow-child-2012"
+      ],
+      "critics": null
+    },
+    {
+      "category": "comic",
+      "id": "best-we-could-do-2017",
+      "title": "Лучшее, что мы могли сделать",
+      "originalTitle": "The Best We Could Do",
+      "year": 2017,
+      "creators": [
+        "Тхи Буй"
+      ],
+      "genres": [
+        "Графический роман",
+        "Мемуары"
+      ],
+      "summary": "Став матерью, автор возвращается к истории своей семьи, покинувшей Вьетнам в 1970-х.",
+      "why": "Сложная история переселения рассказана через домашние жесты и память нескольких поколений.",
+      "watchFor": "Как ограниченная двухцветная палитра связывает между собой разные моменты прошлого.",
+      "refs": [
+        "best-we-could-do-2017"
+      ],
+      "critics": null
+    },
+    {
+      "category": "manga",
+      "id": "a-man-and-his-cat-1",
+      "title": "Мужчина и его кот, том 1",
+      "originalTitle": "A Man and His Cat, Volume 1",
+      "year": 2020,
+      "creators": [
+        "Уми Сакураи"
+      ],
+      "genres": [
+        "Манга",
+        "Повседневность",
+        "Комедия"
+      ],
+      "summary": "Кот, которого долго никто не выбирал в зоомагазине, неожиданно находит дом у пожилого мужчины.",
+      "why": "Добрая маленькая история о том, как забота и привязанность возникают между двумя одинокими существами.",
+      "watchFor": "Как мимика кота и смена точки зрения создают юмор даже без длинных реплик.",
+      "refs": [
+        "a-man-and-his-cat-1"
+      ],
+      "critics": null
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-23",
+  "revision": "0522-b1cf0a7a"
+}

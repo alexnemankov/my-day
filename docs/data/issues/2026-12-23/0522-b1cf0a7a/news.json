@@ -1,0 +1,242 @@
+{
+  "sources": {
+    "wroclaw-rumiankowa-karwinska": {
+      "title": "Два дорожных ремонта перед праздниками",
+      "publisher": "Wrocław.pl / ZDiUM",
+      "url": "https://www.wroclaw.pl/komunikacja/karwinska-rumiankowa-koniec-remontow-przed-swietami",
+      "kind": "primary",
+      "publishedAt": "2026-12-22",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "gas-price-protection-27": {
+      "title": "Защита цены газа в 2027 году",
+      "publisher": "Ministerstwo Energii",
+      "url": "https://www.gov.pl/web/energia/bez-podwyzek-cen-gazu-w-2027-r-skuteczna-ochrona-milionow-polskich-rodzin",
+      "kind": "primary",
+      "publishedAt": "2026-12-22",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "yemen-eu-aid": {
+      "title": "Заявление ЕС о гуманитарной ситуации в Йемене",
+      "publisher": "Council of the EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/22/yemen-eu-27-statement-on-the-humanitarian-situation/",
+      "kind": "primary",
+      "publishedAt": "2026-12-22",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "merge-match-march": {
+      "title": "Игровые релизы 21–25 декабря",
+      "publisher": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
+      "kind": "primary",
+      "publishedAt": "2026-12-18",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "kimi-k32-flash": {
+      "title": "Kimi K3.2 Flash: компактная модель для повседневных задач",
+      "publisher": "Moonshot AI",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "kind": "primary",
+      "publishedAt": "2026-12-22",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "ada-unreal-demo": {
+      "title": "OpenAI показала прототипы редактируемых 3D-миров",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/next-generation-game-development/",
+      "kind": "primary",
+      "publishedAt": "2026-12-21",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "premiere-mobile-mattes": {
+      "title": "В Premiere для iPhone появились маски и track mattes",
+      "publisher": "Adobe",
+      "url": "https://helpx.adobe.com/premiere/mobile/whats-new/whats-new.html",
+      "kind": "primary",
+      "publishedAt": "2026-12-22",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "crow-donghua": {
+      "title": "The Crow: китайская мистическая анимация выйдет в 2027 году",
+      "publisher": "Youku / PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/youku-unveils-trailer-for-animated-series-the-crow-set-for-global-release-in-2027-302973362.html",
+      "kind": "primary",
+      "publishedAt": "2026-12-22",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "cliff-booth-streaming": {
+      "title": "Netflix: сегодня запланирован новый фильм о Клиффе Буте",
+      "publisher": "Netflix Tudum",
+      "url": "https://www.netflix.com/tudum/articles/what-to-watch-on-netflix-december-18-2026",
+      "kind": "primary",
+      "publishedAt": "2026-12-18",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "timberlake-finale": {
+      "title": "Сегодня финал документального сериала TIMBERLAKE",
+      "publisher": "Apple TV Press",
+      "url": "https://www.apple.com/tv-pr/news/2026/11/apple-tv-announces-new-four-part-documentary-event-timberlake-directed-by-academy-award-winner-fisher-stevens/",
+      "kind": "primary",
+      "publishedAt": "2026-11-23",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    },
+    "kimi-date": {
+      "title": "Дата запуска Kimi K3.2 Flash",
+      "publisher": "Moonshot AI",
+      "url": "https://www.kimi.ai/ru/resources/kimi-k3-2-flash-pricing",
+      "kind": "primary",
+      "publishedAt": "2026-12-22",
+      "checkedAt": "2026-12-23T05:22:37+01:00"
+    }
+  },
+  "items": [
+    {
+      "category": "wroclaw",
+      "id": "wroclaw-rumiankowa-karwinska",
+      "title": "Rumiankowa: снова два направления, Karwińska: P&R",
+      "summary": "22 декабря город сообщил: на 23 декабря намечено восстановление двустороннего движения Rumiankowa от Lubczykowa до AOW и доступности парковки P&R Karwińska. Асфальт на Karwińska заменён 21 декабря.",
+      "why": "На Karwińska пока жёлтая временная разметка из-за ремонта виадука Brochów. Это объявленный срок открытия, а не проверка фактического движения.",
+      "refs": [
+        "wroclaw-rumiankowa-karwinska"
+      ],
+      "publishedAt": "2026-12-22",
+      "eventDate": "2026-12-23",
+      "image": {
+        "alt": "Два условных маршрута: Rumiankowa между Lubczykowa и AOW в обоих направлениях, Karwińska с временной жёлтой разметкой и парковкой P+R.",
+        "width": 960,
+        "height": 408,
+        "variants": [
+          {
+            "src": "assets/media/75638e1b3bfb246761b8fe72f97189c8e859ab6823c918158d67119e4ed4ab7f/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/75638e1b3bfb246761b8fe72f97189c8e859ab6823c918158d67119e4ed4ab7f/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "sourceUrl": "https://www.wroclaw.pl/komunikacja/karwinska-rumiankowa-koniec-remontow-przed-swietami",
+        "credit": "Оригинальная редакционная схема."
+      }
+    },
+    {
+      "category": "poland",
+      "id": "gas-price-protection-27",
+      "title": "В Польше сохранят предельную цену газа в 2027 году",
+      "summary": "Минэнергетики сообщило 22 декабря: для защищённых потребителей цена самого газа ограничена 197,29 zł/МВт·ч без налогов и распределительных сборов. Закон подписан президентом; тарифный надзор продлён до конца 2030-го.",
+      "why": "Это относится к защищённым домохозяйствам и другим указанным получателям, не ко всей сумме счёта.",
+      "refs": [
+        "gas-price-protection-27"
+      ],
+      "publishedAt": "2026-12-22",
+      "eventDate": "2026-12-22"
+    },
+    {
+      "category": "world",
+      "id": "yemen-eu-aid",
+      "title": "ЕС призвал открыть гуманитарный доступ в Йемене",
+      "summary": "22 декабря страны ЕС предупредили об ухудшении гуманитарной ситуации и потребовали обеспечить безопасный доступ помощи, в частности в Таизе.",
+      "why": "Речь о дипломатическом заявлении, не о подтверждённом прекращении блокады.",
+      "refs": [
+        "yemen-eu-aid"
+      ],
+      "publishedAt": "2026-12-22",
+      "eventDate": "2026-12-22"
+    },
+    {
+      "category": "ai",
+      "id": "kimi-k32-flash",
+      "title": "Kimi K3.2 Flash: компактная модель для повседневных задач",
+      "summary": "Moonshot AI 22 декабря начала внедрение новой модели с контекстом до миллиона токенов, поддержкой изображений и видео. Сначала она появляется в Kimi Work, Code, веб-версии и приложении.",
+      "why": "API и веса обещаны в следующие недели; K3.1 Pro, по данным разработчика, остаётся сильнее на сложных задачах.",
+      "refs": [
+        "kimi-k32-flash",
+        "kimi-date"
+      ],
+      "publishedAt": "2026-12-22",
+      "eventDate": "2026-12-22"
+    },
+    {
+      "category": "3d",
+      "id": "ada-unreal-demo",
+      "title": "OpenAI показала прототипы редактируемых 3D-миров",
+      "summary": "21 декабря компания описала два исследовательских игровых прототипа с GPT-Ada: один переносит персонажей и окружение анимации CRITTERZ в игру, другой создан в Unreal Engine.",
+      "why": "Это демонстрация пайплайна, а не общедоступный 3D-инструмент; модель доступна избранным партнёрам.",
+      "refs": [
+        "ada-unreal-demo"
+      ],
+      "publishedAt": "2026-12-21",
+      "eventDate": "2026-12-21"
+    },
+    {
+      "category": "motion",
+      "id": "premiere-mobile-mattes",
+      "title": "В Premiere для iPhone появились маски и track mattes",
+      "summary": "Adobe обновила справку 22 декабря: декабрьские функции iOS включают маски фигур и прозрачность по слою для сложных переходов.",
+      "why": "Можно строить многослойную композицию и выборочно раскрывать изображение; это именно iOS-версия.",
+      "refs": [
+        "premiere-mobile-mattes"
+      ],
+      "publishedAt": "2026-12-22",
+      "eventDate": "2026-12-22"
+    },
+    {
+      "category": "stock_video",
+      "status": "no_update",
+      "reason": "Свежих подтверждённых изменений правил или инструментов Adobe Stock, Pond5 и BlackBox для авторов видео не найдено."
+    },
+    {
+      "category": "games",
+      "id": "merge-match-march",
+      "title": "Merge Match March: тактика через головоломки",
+      "summary": "В календаре Xbox на 23 декабря стоит RPG, где перестановка значков на поле позволяет призывать героев из набора отряда.",
+      "why": "Любопытное соединение пазла, сборки колоды и тактики; дата релиза в календаре может меняться.",
+      "refs": [
+        "merge-match-march"
+      ],
+      "publishedAt": "2026-12-18",
+      "eventDate": "2026-12-23"
+    },
+    {
+      "category": "anime",
+      "id": "crow-donghua",
+      "title": "The Crow: китайская мистическая анимация выйдет в 2027 году",
+      "summary": "22 декабря Youku показала трейлер сериала, соединяющего китайский фольклор с современным городом. Первый сезон из 13 серий планируют выпустить в первой половине 2027 года.",
+      "why": "Это китайская анимация (дунхуа); точная дата и доступность в конкретном регионе не подтверждены.",
+      "refs": [
+        "crow-donghua"
+      ],
+      "publishedAt": "2026-12-22",
+      "eventDate": "2026-12-22"
+    },
+    {
+      "category": "cinema",
+      "id": "cliff-booth-streaming",
+      "title": "Netflix: сегодня запланирован новый фильм о Клиффе Буте",
+      "summary": "В недельном расписании от 18 декабря премьера The Further Mis-Adventures of Cliff Booth назначена на 23 декабря. Брэд Питт возвращается к роли каскадёра в Лос-Анджелесе 1977-го.",
+      "why": "Это стриминговый релиз после кинотеатрального; проверь доступность в регионе.",
+      "refs": [
+        "cliff-booth-streaming"
+      ],
+      "publishedAt": "2026-12-18",
+      "eventDate": "2026-12-23"
+    },
+    {
+      "category": "series",
+      "id": "timberlake-finale",
+      "title": "Сегодня финал документального сериала TIMBERLAKE",
+      "summary": "По расписанию Apple TV 23 декабря выходит заключительная, четвёртая серия проекта Фишера Стивенса о карьере Джастина Тимберлейка, с архивами и интервью.",
+      "why": "По плану сегодня все четыре серии должны стать доступны на платформе.",
+      "refs": [
+        "timberlake-finale"
+      ],
+      "publishedAt": "2026-11-23",
+      "eventDate": "2026-12-23"
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-23",
+  "revision": "0522-b1cf0a7a"
+}

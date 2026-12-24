@@ -1,0 +1,361 @@
+{
+  "sources": {
+    "muppet-1992": {
+      "title": "Официальная страница: The Muppet Christmas Carol",
+      "publisher": "Disney Movies",
+      "url": "https://movies.disney.com/the-muppet-christmas-carol",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "snowman-1982": {
+      "title": "Официальная страница: The Snowman",
+      "publisher": "The Snowman / Snowman Enterprises",
+      "url": "https://www.thesnowman.com/the-snowman/",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "girl-time-2006": {
+      "title": "Официальная страница: The Girl Who Leapt Through Time",
+      "publisher": "GKIDS",
+      "url": "https://gkids.com/films/the-girl-who-leapt-through-time/",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "opus-2023": {
+      "title": "Официальная страница: Ryuichi Sakamoto | Opus",
+      "publisher": "Janus Films",
+      "url": "https://www.janusfilms.com/films/2160",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "small-things-2021": {
+      "title": "Официальная страница: Small Things Like These",
+      "publisher": "Grove Atlantic",
+      "url": "https://groveatlantic.com/book/small-things-like-these/",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "tea-dragon-2017": {
+      "title": "Официальная страница: The Tea Dragon Society",
+      "publisher": "Oni Press",
+      "url": "https://www.onipress.com/titles/tea-dragon-society",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "hakumei-mikochi-1": {
+      "title": "Официальная страница: Hakumei & Mikochi: Tiny Little Life in the Woods, Vol. 1",
+      "publisher": "KADOKAWA",
+      "url": "https://store.kadokawa.co.jp/shop/g/g201211000247/",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "snowman-making": {
+      "title": "Как создавали фильм: рассказ исполнительного продюсера",
+      "publisher": "British Film Institute",
+      "url": "https://www.bfi.org.uk/features/raymond-briggs-the-snowman-christmas",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "girl-time-edition": {
+      "title": "Официальное издание: год и хронометраж",
+      "publisher": "GKIDS",
+      "url": "https://store.gkids.com/products/the-girl-who-leapt-through-time",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "hakumei-english": {
+      "title": "Английское издание и образец чтения",
+      "publisher": "Yen Press",
+      "url": "https://yenpress.com/titles/9781975381189-hakumei-mikochi-tiny-little-life-in-the-woods-vol-1",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "muppet-guardian": {
+      "title": "Рецензия на Рождественская песнь Маппетов",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/film/2017/nov/29/the-muppet-christmas-carol-review-michael-caine-kermit-miss-piggy",
+      "kind": "review",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "muppet-lat": {
+      "title": "Рецензия на Рождественская песнь Маппетов",
+      "publisher": "Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1992-12-11-ca-1527-story.html",
+      "kind": "review",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "snowman-bfi": {
+      "title": "Рецензия на Снеговик",
+      "publisher": "British Film Institute",
+      "url": "https://www.bfi.org.uk/lists/10-great-animated-christmas-films",
+      "kind": "review",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "snowman-csm": {
+      "title": "Рецензия на Снеговик",
+      "publisher": "Common Sense Media",
+      "url": "https://www.commonsensemedia.org/movie-reviews/the-snowman",
+      "kind": "review",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "girl-time-timeout": {
+      "title": "Рецензия на Девочка, покорившая время",
+      "publisher": "Time Out",
+      "url": "https://www.timeout.com/movies/the-girl-who-leapt-through-time",
+      "kind": "review",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "girl-time-radio": {
+      "title": "Рецензия на Девочка, покорившая время",
+      "publisher": "Radio Times",
+      "url": "https://www.radiotimes.com/movie-guide/b-fvabnc/the-girl-who-leapt-through-time/",
+      "kind": "review",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "opus-guardian": {
+      "title": "Рецензия на Рюити Сакамото: Опус",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/film/2024/mar/28/ryuichi-sakamoto-opus-review-neo-sora",
+      "kind": "review",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "opus-ebert": {
+      "title": "Рецензия на Рюити Сакамото: Опус",
+      "publisher": "RogerEbert.com",
+      "url": "https://www.rogerebert.com/reviews/ryuichi-sakamoto-opus-2024",
+      "kind": "review",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "small-things-guardian": {
+      "title": "Рецензия на Такие мелочи",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/2021/oct/22/small-things-like-these-by-claire-keegan-between-happiness-and-ruin",
+      "kind": "review",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "small-things-harvard": {
+      "title": "Рецензия на Такие мелочи",
+      "publisher": "Harvard Review",
+      "url": "https://www.harvardreview.org/book-review/small-things-like-these/",
+      "kind": "review",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "tea-dragon-kirkus": {
+      "title": "Рецензия на Общество чайных драконов",
+      "publisher": "Kirkus Reviews",
+      "url": "https://www.kirkusreviews.com/book-reviews/katie-oneill/the-tea-dragon-society/",
+      "kind": "review",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "tea-dragon-pw": {
+      "title": "Рецензия на Общество чайных драконов",
+      "publisher": "Publishers Weekly",
+      "url": "https://www.publishersweekly.com/9781620104415",
+      "kind": "review",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    }
+  },
+  "items": [
+    {
+      "category": "film",
+      "id": "muppet-1992",
+      "title": "Рождественская песнь Маппетов",
+      "originalTitle": "The Muppet Christmas Carol",
+      "year": 1992,
+      "creators": [
+        "Брайан Хенсон"
+      ],
+      "genres": [
+        "Комедия",
+        "Семейное фэнтези",
+        "Мюзикл"
+      ],
+      "summary": "Нелюдимого Скруджа в сочельник посещают три духа, а сказку Диккенса рассказывает кукольная труппа вместе с Майклом Кейном.",
+      "why": "Праздничная комедия, в которой смешные куклы и серьёзная человеческая игра дополняют друг друга.",
+      "watchFor": "Как одинаковое освещение актёра и кукол делает их частью одного викторианского мира.",
+      "refs": [
+        "muppet-1992"
+      ],
+      "critics": {
+        "summary": "Питер Брэдшоу ценит доброту и комедию; Питер Рэйнер хвалит убедительную игру Кейна, но считает адаптацию чересчур сентиментальной.",
+        "refs": [
+          "muppet-guardian",
+          "muppet-lat"
+        ]
+      },
+      "minutes": 86
+    },
+    {
+      "category": "animation",
+      "id": "snowman-1982",
+      "title": "Снеговик",
+      "originalTitle": "The Snowman",
+      "year": 1982,
+      "creators": [
+        "Дайан Джексон",
+        "Рэймонд Бриггс (первоисточник)"
+      ],
+      "genres": [
+        "Рисованная анимация",
+        "Сказка"
+      ],
+      "summary": "Мальчик лепит снеговика, который ночью оживает и уводит его навстречу зимнему приключению. История рассказана без диалогов.",
+      "why": "Короткая рождественская сказка, раскрывающая эмоции через простой рисунок и движение.",
+      "watchFor": "Мягкую карандашную фактуру, которая остаётся живой даже в панорамных сценах полёта.",
+      "refs": [
+        "snowman-1982",
+        "snowman-making"
+      ],
+      "critics": {
+        "summary": "BFI отмечает переход от домашних забав к масштабным пейзажам, Common Sense Media — выразительность живой карандашной линии и ясность рассказа без слов.",
+        "refs": [
+          "snowman-bfi",
+          "snowman-csm"
+        ]
+      },
+      "minutes": 26
+    },
+    {
+      "category": "anime",
+      "id": "girl-time-2006",
+      "title": "Девочка, покорившая время",
+      "originalTitle": "The Girl Who Leapt Through Time",
+      "year": 2006,
+      "creators": [
+        "Мамору Хосода"
+      ],
+      "genres": [
+        "Фантастика",
+        "Драма",
+        "Романтика"
+      ],
+      "summary": "Старшеклассница Макото неожиданно получает возможность возвращаться в прошлое. Поначалу она исправляет мелкие неприятности, не думая, как её решения меняют жизнь друзей.",
+      "why": "Фантастическая идея здесь вырастает из обычных школьных и дружеских переживаний.",
+      "watchFor": "Как монтаж повторяющихся ситуаций позволяет заметить маленькие, но важные перемены.",
+      "refs": [
+        "girl-time-2006",
+        "girl-time-edition"
+      ],
+      "critics": {
+        "summary": "Time Out хвалит динамику и монтаж, но находит финал слишком назидательным. Radio Times, наоборот, считает его недосказанность частью очарования.",
+        "refs": [
+          "girl-time-timeout",
+          "girl-time-radio"
+        ]
+      },
+      "minutes": 98
+    },
+    {
+      "category": "documentary",
+      "id": "opus-2023",
+      "title": "Рюити Сакамото: Опус",
+      "originalTitle": "Ryuichi Sakamoto | Opus",
+      "year": 2023,
+      "creators": [
+        "Нео Сора",
+        "Рюити Сакамото"
+      ],
+      "genres": [
+        "Документальное кино",
+        "Фильм-концерт"
+      ],
+      "summary": "Японский композитор исполняет двадцать произведений из разных периодов собственной карьеры на рояле. Это его последняя записанная концертная программа.",
+      "why": "Наблюдательное кино об отношениях музыканта, пространства и времени без поясняющего текста.",
+      "watchFor": "Как в чёрно-белом изображении смена ракурса и направление света подчёркивают жесты рук.",
+      "refs": [
+        "opus-2023"
+      ],
+      "critics": {
+        "summary": "Лесли Фелперин отмечает эмоциональное богатство минималистичного фильма, Гленн Кенни — качество записи звука и выразительное монохромное изображение.",
+        "refs": [
+          "opus-guardian",
+          "opus-ebert"
+        ]
+      },
+      "minutes": 103
+    },
+    {
+      "category": "book",
+      "id": "small-things-2021",
+      "title": "Такие мелочи",
+      "originalTitle": "Small Things Like These",
+      "year": 2021,
+      "creators": [
+        "Клэр Киган"
+      ],
+      "genres": [
+        "Роман",
+        "Историческая драма"
+      ],
+      "summary": "В ирландском городке в декабре 1985 года торговец углём Билл Фёрлонг сталкивается с тайной местного монастыря. Обыденная работа оборачивается испытанием совести.",
+      "why": "Небольшая, но серьёзная рождественская история о возможности выбора даже в самом привычном окружении.",
+      "watchFor": "Как через бытовые наблюдения и сдержанные диалоги постепенно проступает нравственный конфликт.",
+      "refs": [
+        "small-things-2021"
+      ],
+      "critics": {
+        "summary": "Harvard Review хвалит психологическую глубину короткой повести. Ламорна Эш отмечает нюансы характера героя, но считает, что светлая интонация ослабляет воздействие тёмной стороны истории.",
+        "refs": [
+          "small-things-guardian",
+          "small-things-harvard"
+        ]
+      },
+      "formatInfo": "128 страниц в издании Grove Atlantic"
+    },
+    {
+      "category": "comic",
+      "id": "tea-dragon-2017",
+      "title": "Общество чайных драконов",
+      "originalTitle": "The Tea Dragon Society",
+      "year": 2017,
+      "creators": [
+        "К. О’Нилл"
+      ],
+      "genres": [
+        "Графический роман",
+        "Фэнтези"
+      ],
+      "summary": "Подмастерье кузнеца Грета находит потерявшегося чайного дракона и знакомится с людьми, берегущими старинное ремесло ухода за этими существами.",
+      "why": "Уютная короткая история о том, как мастера передают знания и заботу друг другу.",
+      "watchFor": "Как сезонные перемены палитры превращают небольшие главы в единый ритм.",
+      "refs": [
+        "tea-dragon-2017"
+      ],
+      "critics": {
+        "summary": "Kirkus замечает, что драматического напряжения немного, и ценит построение сказочного мира. Publishers Weekly отмечает сезонную композицию и мягкую палитру.",
+        "refs": [
+          "tea-dragon-kirkus",
+          "tea-dragon-pw"
+        ]
+      },
+      "formatInfo": "72 страницы"
+    },
+    {
+      "category": "manga",
+      "id": "hakumei-mikochi-1",
+      "title": "Хакумэй и Микоти, том 1",
+      "originalTitle": "Hakumei & Mikochi: Tiny Little Life in the Woods, Vol. 1",
+      "year": 2013,
+      "creators": [
+        "Такуто Касики"
+      ],
+      "genres": [
+        "Манга",
+        "Повседневность",
+        "Фэнтези"
+      ],
+      "summary": "Две крошечные героини живут в лесу, устраивают дома в деревьях и передвигаются на насекомых. Их приключения складываются из повседневных забот и дружбы.",
+      "why": "Особенно интересно любителям миниатюрных миров: привычные природные предметы обретают новый масштаб.",
+      "watchFor": "Как детали быта и соотношение размеров героев с насекомыми и растениями помогают представить устройство мира.",
+      "refs": [
+        "hakumei-mikochi-1",
+        "hakumei-english"
+      ],
+      "critics": null,
+      "formatInfo": "208 страниц; первое японское издание 2013, английское издание 2018"
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-24",
+  "revision": "0523-11335ec0"
+}

@@ -1,0 +1,52 @@
+{
+  "sources": {
+    "mpk": {
+      "title": "Праздничное расписание трамваев и автобусов",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/komunikacja/rozklad-jazdy-mpk-wroclaw-swieta-bozego-narodzenia-2026-i-nowy-rok-2027-tramwaje-i-autobusy",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00",
+      "publishedAt": "2026-12-23"
+    },
+    "kola": {
+      "title": "Kolejkowo Wrocław — выставка",
+      "publisher": "Kolejkowo",
+      "url": "https://kolejkowo.pl/wroclaw/",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "kolahours": {
+      "title": "Часы работы",
+      "publisher": "Kolejkowo",
+      "url": "https://kolejkowo.pl/wroclaw/godziny-otwarcia/",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "wigilia-mpk",
+      "category": "local",
+      "title": "Сочельник: 10 трамвайных линий завершают работу в 15:00",
+      "summary": "24 декабря трамваи идут по праздничному расписанию с интервалом около 30 минут. Линии 1, 2, 3, 6, 11, 13, 14, 19, 22 и 24 заканчивают движение в 15:00; маршрут №8 после этого сокращён.",
+      "why": "Проверь время последнего рейса заранее, если возвращаешься вечером.",
+      "refs": [
+        "mpk"
+      ]
+    },
+    {
+      "id": "kolejkowo-gingerbread",
+      "category": "local",
+      "title": "Пряничный Вроцлав в миниатюре",
+      "summary": "В Kolejkowo в Sky Tower выставлен миниатюрный Вроцлав из пряничного теста. Сегодня, 24 декабря, выставка открыта с 10:00 до 14:00, а сама сезонная экспозиция продлится до 28 февраля 2027-го.",
+      "why": "Посмотри, как узнаваемые архитектурные объекты меняют характер при уменьшении масштаба и смене материала.",
+      "refs": [
+        "kola",
+        "kolahours"
+      ]
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-24",
+  "revision": "0523-11335ec0"
+}

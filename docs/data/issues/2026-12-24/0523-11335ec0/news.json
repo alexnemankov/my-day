@@ -1,0 +1,244 @@
+{
+  "sources": {
+    "wroclaw-rail-node": {
+      "title": "Вроцлавский железнодорожный узел: тендер на проектирование",
+      "publisher": "PKP Polskie Linie Kolejowe",
+      "url": "https://www.plk-sa.pl/o-nas/dla-mediow/informacja-prasowa/wroclawski-wezel-kolejowy-zmieni-swoje-oblicze-rusza-przetarg-na-dokumentacje-projektowa/",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00",
+      "publishedAt": "2026-12-23"
+    },
+    "cityrail": {
+      "title": "Тендер на проектную документацию: 23 декабря",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/komunikacja/wroclawski-wezel-kolejowy-rusza-przetarg-na-dokumentacje-projektowa",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00",
+      "publishedAt": "2026-12-23"
+    },
+    "postal-cybersecurity-guidelines": {
+      "title": "Польша: рекомендации по кибербезопасности почты и связи",
+      "publisher": "Ministerstwo Cyfryzacji / PAP MediaRoom",
+      "url": "https://pap-mediaroom.pl/polityka-i-spoleczenstwo/mc-od-sieci-telekomunikacyjnych-po-automaty-paczkowe-nowe-rekomendacje",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00",
+      "publishedAt": "2026-12-23"
+    },
+    "un-pollard-interim": {
+      "title": "ООН назначила временную руководительницу",
+      "publisher": "ООН",
+      "url": "https://transcripts.un.org/en/ga/81/55",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00",
+      "publishedAt": "2026-12-23"
+    },
+    "hermes-agent-110": {
+      "title": "Hermes Agent 1.1: расширяемые агенты",
+      "publisher": "Nous Research",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00",
+      "publishedAt": "2026-12-23"
+    },
+    "vtk-pyvista-wasm": {
+      "title": "Kitware показала перенос VTK-сцен в браузер",
+      "publisher": "Kitware",
+      "url": "https://www.kitware.com/same-plot-desktop-or-web-trame-pyvista-0-2-brings-vtk-to-the-browser/",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00",
+      "publishedAt": "2026-12-22"
+    },
+    "maxon-vivatech-26": {
+      "title": "Четыре минуты моушен-дизайна из десятилетнего архива",
+      "publisher": "Maxon",
+      "url": "https://www.maxon.net/en/article/visualizing-ten-years-of-tech-culture-for-vivatech-2026-case-study",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00",
+      "publishedAt": "2026-12-22"
+    },
+    "path-cultivation-release": {
+      "title": "Path of Cultivation вышла в Steam",
+      "publisher": "Wind Chime Games / Steam",
+      "url": "https://store.steampowered.com/app/5463680/Path_of_Cultivation/",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00",
+      "publishedAt": "2026-12-23"
+    },
+    "sekiro-anime-january": {
+      "title": "Sekiro: No Defeat получил дату телепремьеры",
+      "publisher": "Sekiro: No Defeat",
+      "url": "https://sekiro-anime.jp/news.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00",
+      "publishedAt": "2026-12-23"
+    },
+    "zelda-live-action-trailer": {
+      "title": "Nintendo показала трейлер игрового фильма The Legend of Zelda",
+      "publisher": "Nintendo",
+      "url": "https://www.nintendo.co.jp/corporate/release/en/2026/261222.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00",
+      "publishedAt": "2026-12-22"
+    },
+    "detective-hole-season2": {
+      "title": "Netflix продлила «Детектива Холе» на второй сезон",
+      "publisher": "Netflix",
+      "url": "https://about.netflix.com/en/news/netflix-confirms-season-2-of-jo-nesbos-detective-hole-based-on-the-redeemer",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00",
+      "publishedAt": "2026-12-21"
+    }
+  },
+  "items": [
+    {
+      "category": "wroclaw",
+      "id": "wroclaw-rail-node",
+      "title": "Вроцлавский железнодорожный узел: тендер на проектирование",
+      "summary": "23 декабря PKP PLK объявила тендер на проектную документацию для обновления более 130 км путей, пяти новых остановок и четвёртого пути на эстакаде над Grabiszyńską.",
+      "why": "Это план разделения грузового и пассажирского трафика, а не начало стройки. Контракт на проектирование ожидают во второй половине 2027-го.",
+      "refs": [
+        "wroclaw-rail-node",
+        "cityrail"
+      ],
+      "publishedAt": "2026-12-23",
+      "eventDate": "2026-12-23",
+      "detail": "Предполагаемые остановки: Armii Krajowej, Borowska, Buforowa, Powstańców Śląskich и Gajowice. Сроки и стоимость всей реконструкции пока не определены.",
+      "image": {
+        "alt": "Условная схема четырёх железнодорожных путей. Три существующих пути показаны сплошными линиями, проектируемый четвёртый — пунктиром.",
+        "width": 960,
+        "height": 408,
+        "variants": [
+          {
+            "src": "assets/media/ae504977d6a61a03ad10c94a6f32db3829cfa33fe91e05f510bdda956134e733/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/ae504977d6a61a03ad10c94a6f32db3829cfa33fe91e05f510bdda956134e733/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "sourceUrl": "https://www.plk-sa.pl/o-nas/dla-mediow/informacja-prasowa/wroclawski-wezel-kolejowy-zmieni-swoje-oblicze-rusza-przetarg-na-dokumentacje-projektowa/",
+        "credit": "Оригинальная редакционная схема."
+      }
+    },
+    {
+      "category": "poland",
+      "id": "postal-cybersecurity-guidelines",
+      "title": "Польша: рекомендации по кибербезопасности почты и связи",
+      "summary": "23 декабря Министерство цифровизации опубликовало две отраслевые рекомендации: для телекоммуникационных и почтовых операторов. В них затронуты постаматы, приложения курьеров, платежи и клиентские данные.",
+      "why": "Защита этих систем связана между собой. Это рекомендации операторам, не новые обязанности пользователей.",
+      "refs": [
+        "postal-cybersecurity-guidelines"
+      ],
+      "publishedAt": "2026-12-23",
+      "eventDate": "2026-12-23"
+    },
+    {
+      "category": "world",
+      "id": "un-pollard-interim",
+      "title": "ООН назначила временную руководительницу",
+      "summary": "23 декабря Генассамблея без возражений назначила Кэтрин Поллард исполняющей обязанности генерального секретаря с 1 января по 28 февраля 2027 года.",
+      "why": "Совет Безопасности пока не согласовал постоянного преемника, поэтому назначение обеспечивает непрерывность работы ООН, но не закрывает вопрос о следующем сроке.",
+      "refs": [
+        "un-pollard-interim"
+      ],
+      "publishedAt": "2026-12-23",
+      "eventDate": "2026-12-23"
+    },
+    {
+      "category": "ai",
+      "id": "hermes-agent-110",
+      "title": "Hermes Agent 1.1: расширяемые агенты",
+      "summary": "В релизе появились бета-SDK для расширений на Python, инструменты многошагового компьютерного управления и поддержка генерации видео с референсами.",
+      "why": "Плагины можно тестировать офлайн. Доступность видеовозможностей зависит от модели и подписки или ключа провайдера.",
+      "refs": [
+        "hermes-agent-110"
+      ],
+      "publishedAt": "2026-12-23",
+      "eventDate": "2026-12-23"
+    },
+    {
+      "category": "3d",
+      "id": "vtk-pyvista-wasm",
+      "title": "Kitware показала перенос VTK-сцен в браузер",
+      "summary": "22 декабря Kitware разобрала trame-pyvista 0.2: VTK.wasm исполняет C++-рендерер в браузере, доступны WebGL, WebGPU и автономный HTML-экспорт.",
+      "why": "Полезно для интерактивной научно-инженерной визуализации; часть виджетов и зависящих от камеры фильтров всё ещё требует сервера.",
+      "refs": [
+        "vtk-pyvista-wasm"
+      ],
+      "publishedAt": "2026-12-22",
+      "eventDate": "2026-12-22",
+      "detail": "Статья о версии 0.2, выпущенной ранее, а не о новом релизе 22 декабря."
+    },
+    {
+      "category": "motion",
+      "id": "maxon-vivatech-26",
+      "title": "Четыре минуты моушен-дизайна из десятилетнего архива",
+      "summary": "Maxon опубликовала разбор вступительного фильма VivaTech 2026: Жан-Кристоф Виллен использовал Trapcode Form для графики, реагирующей на голос диктора, а также глитчи, голографические слои и CRT-текстуры.",
+      "why": "Пример превращения разрозненных материалов в единый визуальный язык через повторяющийся ритмический мотив.",
+      "refs": [
+        "maxon-vivatech-26"
+      ],
+      "publishedAt": "2026-12-22",
+      "eventDate": "2026-12-22"
+    },
+    {
+      "category": "stock_video",
+      "status": "no_update",
+      "reason": "Подтверждённых свежих обновлений правил и инструментов Adobe Stock и Pond5 для авторов видео не найдено."
+    },
+    {
+      "category": "games",
+      "id": "path-cultivation-release",
+      "title": "Path of Cultivation вышла в Steam",
+      "summary": "23 декабря вышла инди-RPG в китайском фэнтези xianxia: бои дают выбор из трёх техник, а в лагере можно развивать способности, улучшать снаряжение и создавать зелья.",
+      "why": "Любопытное сочетание прогрессии школы боевых искусств и изометрической графики. Есть демо и перенос сохранений; часть материалов создана при помощи ИИ.",
+      "refs": [
+        "path-cultivation-release"
+      ],
+      "publishedAt": "2026-12-23",
+      "eventDate": "2026-12-23"
+    },
+    {
+      "category": "anime",
+      "id": "sekiro-anime-january",
+      "title": "Sekiro: No Defeat получил дату телепремьеры",
+      "summary": "23 декабря создатели опубликовали новый трейлер и объявили старт показа в Японии 6 января 2027 года на 21 телеканале.",
+      "why": "Восьмисерийная версия расширяет ранее выпущенный монтажный фильм новыми сценами. Доступность в Польше отдельно не подтверждена.",
+      "refs": [
+        "sekiro-anime-january"
+      ],
+      "publishedAt": "2026-12-23",
+      "eventDate": "2027-01-06"
+    },
+    {
+      "category": "cinema",
+      "id": "zelda-live-action-trailer",
+      "title": "Nintendo показала трейлер игрового фильма The Legend of Zelda",
+      "summary": "22 декабря Nintendo представила официальный трейлер экранизации Уэса Болла и объявила актёров на роли Ганондорфа, Импы и других героев.",
+      "why": "В официальном расписании для Польши указано 30 апреля 2027 года; дата предварительная.",
+      "refs": [
+        "zelda-live-action-trailer"
+      ],
+      "publishedAt": "2026-12-22",
+      "eventDate": "2026-12-22"
+    },
+    {
+      "category": "series",
+      "id": "detective-hole-season2",
+      "title": "Netflix продлила «Детектива Холе» на второй сезон",
+      "summary": "В новом сезоне экранизируют роман Ю Несбё The Redeemer. Семь эпизодов планируют снимать в Осло летом 2027-го; автор снова работает над сценарием.",
+      "why": "Скандинавский нуар возвращает основных исполнителей; дата выхода ещё неизвестна.",
+      "refs": [
+        "detective-hole-season2"
+      ],
+      "publishedAt": "2026-12-21",
+      "eventDate": "2026-12-21"
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-24",
+  "revision": "0523-11335ec0"
+}

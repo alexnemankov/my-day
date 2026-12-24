@@ -1,0 +1,189 @@
+{
+  "sources": {
+    "svgdisplacement": {
+      "title": "feDisplacementMap: смещение пикселей",
+      "publisher": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/feDisplacementMap",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "svgturbulence": {
+      "title": "feTurbulence: процедурная текстура",
+      "publisher": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/feTurbulence",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "pldopoki": {
+      "title": "dopóki nie",
+      "publisher": "WSJP PAN",
+      "url": "https://wsjp.pl/haslo/podglad/1415/dopoki-nie",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "enrather": {
+      "title": "Unreal time: Would rather",
+      "publisher": "British Council",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/unreal-time",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    },
+    "jaborrow": {
+      "title": "Irodori Starter, урок 10: просьба одолжить вещь",
+      "publisher": "Japan Foundation",
+      "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L10.pdf#page=21",
+      "kind": "primary",
+      "checkedAt": "2026-12-24T05:21:00+01:00"
+    }
+  },
+  "course": {
+    "category": "course",
+    "id": "svg-ink-displacement",
+    "title": "SVG: живой край печатной иллюстрации",
+    "summary": "За 35 минут добавь аккуратную неровность цифровому контуру с двумя SVG-фильтрами: feTurbulence и feDisplacementMap. Без фотографической текстуры и ручного рисования каждой зазубрины.",
+    "why": "Управляемая неровность подходит для линогравюр, ретропринтов и технических эскизов, позволяя варьировать характер края отдельно от геометрии.",
+    "refs": [
+      "svgdisplacement",
+      "svgturbulence"
+    ],
+    "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/feDisplacementMap",
+    "language": "Документация на английском, упражнение на русском",
+    "level": "Средний: знакомство с SVG и viewBox",
+    "minutes": 35,
+    "outcome": "Один SVG с тремя версиями одной формы: гладкий контур, умеренная и усиленная неровность. Выбери вариант, различимый на малой миниатюре без потери читаемости.",
+    "exercise": "Создай в SVG с viewBox 0 0 600 400 простой силуэт и две копии. В defs добавь filter с feTurbulence (type=fractalNoise, baseFrequency=0.08, numOctaves=2, seed=7, result=noise). Следом feDisplacementMap: in=SourceGraphic, in2=noise, xChannelSelector=R, yChannelSelector=G, scale=3. Сравни scale 0, 3 и 9, затем baseFrequency 0.03 и 0.15. Оставь надпись без фильтра и проверь миниатюру 150 пикселей.",
+    "detail": "Шум управляет пространственным сдвигом, а не размещается поверх рисунка; высокий scale деформирует мелкие детали. Если край обрезается, увеличь область filter. Сохрани SVG как редактируемый оригинал. Для печати экспортируй PNG в нужном размере и проверь прозрачность на светлой и тёмной подложках. Документация открыта бесплатно, регистрация и сертификат не требуются.",
+    "image": {
+      "alt": "Один SVG-силуэт листа с тремя значениями смещения 0, 3 и 9: край становится более неровным, оставаясь читаемым.",
+      "width": 960,
+      "height": 408,
+      "variants": [
+        {
+          "src": "assets/media/dd26a6f9d069d57f999dc0832ecdd20f10155e5719b7b698e48284332625701c/480.webp",
+          "width": 480,
+          "type": "image/webp"
+        },
+        {
+          "src": "assets/media/dd26a6f9d069d57f999dc0832ecdd20f10155e5719b7b698e48284332625701c/960.webp",
+          "width": 960,
+          "type": "image/webp"
+        }
+      ],
+      "sourceUrl": "https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Element/feDisplacementMap",
+      "credit": "Оригинальная редакционная схема."
+    }
+  },
+  "lessons": [
+    {
+      "id": "pl-dopoki-nie",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A2–B1",
+      "title": "Dopóki nie: дождаться результата",
+      "story": "Вежливо обозначь, до какого момента нужно подождать.",
+      "words": [
+        {
+          "term": "dopóki nie",
+          "translation": "пока не"
+        },
+        {
+          "term": "potwierdzić",
+          "translation": "подтвердить"
+        },
+        {
+          "term": "odpowiedź",
+          "translation": "ответ"
+        },
+        {
+          "term": "czekać na",
+          "translation": "ждать чего-либо"
+        },
+        {
+          "term": "ustalić",
+          "translation": "согласовать"
+        }
+      ],
+      "rule": "Dopóki nie обозначает границу состояния: Czekam, dopóki nie dostanę odpowiedzi. В польской конструкции сохраняй nie перед глаголом зависимой части. Для сравнения: Zanim wyjdę, sprawdzę pogodę — прежде чем выйду, проверю погоду.",
+      "dialogue": [
+        "Czy możemy ustalić godzinę?",
+        "Poczekajmy, dopóki nie dostaniemy odpowiedzi."
+      ],
+      "exercise": "Соедини: Nie wyjdę. Przestanie padać. Используй dopóki nie. Повторение: переведи «из-за плохой погоды» с ze względu na.",
+      "answer": "Nie wyjdę, dopóki nie przestanie padać. Ze względu na złą pogodę.",
+      "refs": [
+        "pldopoki"
+      ]
+    },
+    {
+      "id": "en-would-rather",
+      "track": "en",
+      "language": "Английский",
+      "level": "C1",
+      "title": "Would rather: выразить предпочтение",
+      "story": "Сравни два решения и вежливо обозначь, чего ждёшь от коллеги.",
+      "words": [
+        {
+          "term": "I'd rather",
+          "translation": "я бы предпочёл"
+        },
+        {
+          "term": "retain",
+          "translation": "сохранить"
+        },
+        {
+          "term": "for now",
+          "translation": "пока, на данный момент"
+        }
+      ],
+      "rule": "Если исполнитель один, после would rather употребляется базовая форма глагола без to: I'd rather retain the outline. Если другой исполнитель, часто используется past simple для предпочтения в настоящем или будущем: I'd rather you retained the outline. Не добавляй would во вторую часть.",
+      "dialogue": [
+        "Shall I simplify the entire design?",
+        "I'd rather you retained the original silhouette for now."
+      ],
+      "exercise": "Переведи: «Я бы предпочёл, чтобы ты сначала прислал черновик». Затем скажи, что сам предпочитаешь сначала сделать.",
+      "answer": "I'd rather you sent the draft first. I'd rather check the contrast first.",
+      "refs": [
+        "enrather"
+      ]
+    },
+    {
+      "id": "ja-kashite",
+      "track": "discovery",
+      "language": "Японский",
+      "level": "A0",
+      "title": "Можно одолжить?",
+      "story": "В уроке Irodori показано, как просить степлер у коллеги. Обрати внимание на разные системы письма: ホチキス записано катаканой, а はさみ — хираганой.",
+      "words": [
+        {
+          "term": "ホチキス (hochikisu)",
+          "translation": "степлер"
+        },
+        {
+          "term": "はさみ (hasami)",
+          "translation": "ножницы"
+        },
+        {
+          "term": "貸してください (kashite kudasai)",
+          "translation": "одолжите, пожалуйста"
+        },
+        {
+          "term": "どうぞ (dōzo)",
+          "translation": "пожалуйста, вот"
+        }
+      ],
+      "rule": "Схема для просьбы: название предмета + 貸してください. Можно поставить を после названия, в разговоре её часто опускают. 貸して — форма глагола 貸す (одалживать кому-либо), а ください делает просьбу вежливой.",
+      "dialogue": [
+        "すみません。ホチキス、貸してください。 (Sumimasen. Hochikisu, kashite kudasai.)",
+        "どうぞ。 (Dōzo.)"
+      ],
+      "exercise": "Попроси по-японски одолжить ножницы.",
+      "answer": "すみません。はさみ、貸してください。 (Sumimasen. Hasami, kashite kudasai.)",
+      "refs": [
+        "jaborrow"
+      ]
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-24",
+  "revision": "0523-11335ec0"
+}

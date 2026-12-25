@@ -1,0 +1,62 @@
+{
+  "sources": {
+    "mpk25": {
+      "title": "Расписание транспорта на Рождество и Новый год",
+      "publisher": "MPK Wrocław",
+      "url": "https://mpk.wroc.pl/swiateczny-rozklad-jazdy",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "city-mpk25": {
+      "title": "Изменения транспорта 25–27 декабря",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/komunikacja/rozklad-jazdy-mpk-wroclaw-swieta-bozego-narodzenia-2026-i-nowy-rok-2027-tramwaje-i-autobusy",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:19:00+01:00",
+      "publishedAt": "2026-12-23T09:35:00+01:00"
+    },
+    "city-lights25": {
+      "title": "Рождественская иллюминация на Piłsudskiego и у вокзала",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/dla-mieszkanca/iluminacje-na-ulicy-pilsudskiego-i-przy-dworcu-pkp-wroclaw-zdjecia",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:19:00+01:00",
+      "publishedAt": "2026-12-24T16:09:00+01:00"
+    },
+    "city-market25": {
+      "title": "Даты и часы работы рождественской ярмарки",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/dla-mieszkanca/jarmark-bozonarodzeniowy-we-wroclawiu-2026-magiczna-chwila-na-rynku-choinka-juz-rozblysla",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:19:00+01:00",
+      "publishedAt": "2026-12-04T19:57:00+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "christmas-mpk25",
+      "category": "local",
+      "title": "25–26 декабря: праздничные трамваи и автобусы",
+      "summary": "Трамваи ходят каждые 30 минут. Маршруты 1, 6, 12, 14, 19, 22 и 24 начинают движение с 08:00. Сегодня и завтра автобусы 124, 130, 131, 146, 149 и 602 не ходят.",
+      "why": "При поездке на праздники проверь маршрут туда и обратно, особенно утренние рейсы пригородных автобусов.",
+      "refs": [
+        "mpk25",
+        "city-mpk25"
+      ]
+    },
+    {
+      "id": "pilsudskiego-lights25",
+      "category": "local",
+      "title": "Прогулка по праздничным огням после заката",
+      "summary": "Вечером 24 декабря город показал праздничную иллюминацию от Главного вокзала до площади Legionów по улице Piłsudskiego. Преобладают круговые узоры и розетки. Ярмарка на Рыночной площади сегодня закрыта и возобновится 26 декабря в 13:00.",
+      "why": "Бесплатный повод выйти на короткую прогулку после заката и посмотреть геометрию декоративного света, не рассчитывая на открытые торговые киоски.",
+      "refs": [
+        "city-lights25",
+        "city-market25"
+      ]
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-25",
+  "revision": "0521-6eee0c45"
+}

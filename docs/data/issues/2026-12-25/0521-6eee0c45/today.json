@@ -1,0 +1,260 @@
+{
+  "sources": {
+    "weather-openmeteo": {
+      "title": "Почасовой прогноз на 25 декабря, температура и вероятность осадков (данные Open-Meteo)",
+      "publisher": "Dziś w Polsce",
+      "url": "https://dziswpolsce.pl/pogoda/wroclaw/boze-narodzenie/",
+      "kind": "weather",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "weather-metno": {
+      "title": "Прогноз погоды на 25 декабря (данные MET Norway)",
+      "publisher": "MeteoAtlas",
+      "url": "https://meteoatlas.pl/artykuly/pogoda-dzis-we-wroclawiu-temperatura-i-opady-25-grudnia-2026",
+      "kind": "weather",
+      "checkedAt": "2026-12-25T05:19:00+01:00",
+      "publishedAt": "2026-12-25"
+    },
+    "astro25": {
+      "title": "Время восхода и заката, декабрь 2026",
+      "publisher": "Time and Date",
+      "url": "https://www.timeanddate.com/sun/poland/wroclaw?month=12",
+      "kind": "weather",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "astro-light25": {
+      "title": "Золотой и синий час 25 декабря",
+      "publisher": "Livecity.pl",
+      "url": "https://kalendarz.livecity.pl/sunrise-sunset/Wroc%C5%82aw/25-grudnia-2026",
+      "kind": "weather",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "stevenson": {
+      "title": "A Child’s Garden of Verses, Happy Thought",
+      "publisher": "Project Gutenberg",
+      "url": "https://dev.gutenberg.org/cache/epub/136/pg136-images.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:21:47+01:00"
+    }
+  },
+  "greeting": "Доброе утро",
+  "brief": "Рождество во Вроцлаве: утром ещё возможен слабый дождь, более спокойное окно для прогулки в 12–15 часов. Городским медикам передали новую машину 4×4, а транспорт работает по праздничному расписанию. Сегодня в практикуме сравниваем три способа сгладить процедурный край GLSL, а вечером вспоминаем рождественскую классику Фрэнка Капры.",
+  "focus": "Оставь время для простых радостей",
+  "weather": {
+    "status": "ok",
+    "city": "Вроцлав",
+    "asOf": "2026-12-25T04:30:00+01:00",
+    "tempC": 6,
+    "feelsC": 3,
+    "condition": "rain",
+    "sunrise": "2026-12-25T07:54:00+01:00",
+    "sunset": "2026-12-25T15:49:00+01:00",
+    "hours": [
+      {
+        "at": "2026-12-25T05:00:00+01:00",
+        "tempC": 6,
+        "condition": "rain",
+        "precipPct": 18,
+        "windKmh": 12
+      },
+      {
+        "at": "2026-12-25T06:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": 25,
+        "windKmh": 12
+      },
+      {
+        "at": "2026-12-25T07:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": 18,
+        "windKmh": 12
+      },
+      {
+        "at": "2026-12-25T08:00:00+01:00",
+        "tempC": 4,
+        "condition": "cloudy",
+        "precipPct": 3,
+        "windKmh": 10
+      },
+      {
+        "at": "2026-12-25T09:00:00+01:00",
+        "tempC": 4,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 9
+      },
+      {
+        "at": "2026-12-25T10:00:00+01:00",
+        "tempC": 4,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-25T11:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-25T12:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-25T13:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": 3,
+        "windKmh": 7
+      },
+      {
+        "at": "2026-12-25T14:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-25T15:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-25T16:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 5
+      },
+      {
+        "at": "2026-12-25T17:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 5
+      },
+      {
+        "at": "2026-12-25T18:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 4
+      },
+      {
+        "at": "2026-12-25T19:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 2
+      },
+      {
+        "at": "2026-12-25T20:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 2
+      },
+      {
+        "at": "2026-12-25T21:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 2
+      },
+      {
+        "at": "2026-12-25T22:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": 3,
+        "windKmh": 3
+      },
+      {
+        "at": "2026-12-25T23:00:00+01:00",
+        "tempC": 4,
+        "condition": "clear",
+        "precipPct": 0,
+        "windKmh": 4
+      }
+    ],
+    "tips": [
+      "К утру ещё возможен слабый дождь; прогнозы разных моделей расходятся по точному времени его окончания. Дождевик пригодится.",
+      "Для длинной прогулки лучше 12:00–15:00: по моделям около +5…+6 °C, облачно, вероятность осадков невысока. По данным Open-Meteo ветер 7–8 км/ч, порывы до 19 км/ч.",
+      "После 15:49 солнце заходит, а с 16:00 начинает быстро темнеть. Хорошее окно для съёмки праздничной иллюминации — примерно 16:15–17:00."
+    ],
+    "refs": [
+      "weather-openmeteo",
+      "weather-metno",
+      "astro25",
+      "astro-light25"
+    ],
+    "goldenHour": {
+      "start": "2026-12-25T14:51:00+01:00",
+      "end": "2026-12-25T16:16:00+01:00",
+      "refs": [
+        "astro-light25"
+      ]
+    },
+    "blueHour": {
+      "start": "2026-12-25T16:16:00+01:00",
+      "end": "2026-12-25T16:31:00+01:00",
+      "refs": [
+        "astro-light25"
+      ]
+    }
+  },
+  "calendar": {
+    "status": "unavailable",
+    "items": []
+  },
+  "plans": {
+    "status": "unavailable",
+    "items": []
+  },
+  "advice": [
+    {
+      "id": "glsl-edge-check",
+      "title": "Сравни край в двух масштабах",
+      "why": "На маленькой и крупной версии сразу видно, где фиксированное сглаживание превращается в лишнее размытие.",
+      "minutes": 15,
+      "kind": "growth"
+    }
+  ],
+  "quote": {
+    "text": "В мире столько разных вещей, что, уверен, все мы могли бы быть счастливы, как короли.",
+    "original": "The world is so full of a number of things, I'm sure we should all be as happy as kings.",
+    "author": "Роберт Льюис Стивенсон",
+    "work": "Детский сад стихов, «Happy Thought»",
+    "context": "Редакционный перевод. В двух строках стихотворения детский взгляд на мир превращает любопытство к обычным вещам в источник радости.",
+    "refs": [
+      "stevenson"
+    ]
+  },
+  "highlights": [
+    {
+      "section": "news",
+      "id": "wroclaw-rescue-fleet",
+      "title": "Новая скорая 4×4 во Вроцлаве"
+    },
+    {
+      "section": "learn",
+      "id": "glsl-fwidth-aa",
+      "title": "GLSL: адаптивное сглаживание контура"
+    },
+    {
+      "section": "evening",
+      "id": "wonderful-life-1946",
+      "title": "«Эта замечательная жизнь»: 80 лет"
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-25",
+  "revision": "0521-6eee0c45"
+}

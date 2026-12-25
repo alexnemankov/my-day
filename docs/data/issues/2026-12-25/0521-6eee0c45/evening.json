@@ -1,0 +1,393 @@
+{
+  "status": "ok",
+  "sources": {
+    "wonderful-life-academy": {
+      "title": "Юбилейный показ: It's a Wonderful Life (1946)",
+      "publisher": "Academy of Motion Picture Arts and Sciences",
+      "url": "https://www.oscars.org/de/node/108896",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "wonderful-life-afi": {
+      "title": "It's a Wonderful Life: история производства и восприятия",
+      "publisher": "American Film Institute",
+      "url": "https://www.afi.com/news/its-a-wonderful-life-afi-catalog-spotlight/",
+      "kind": "report",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "wonderful-life-bfi": {
+      "title": "It's a Wonderful Life: критическая оценка",
+      "publisher": "British Film Institute",
+      "url": "https://www.bfi.org.uk/film/7a6f28f5-40d9-5b6e-97ec-c0e1ed33d908/its-a-wonderful-life",
+      "kind": "review",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "arthur-aardman": {
+      "title": "Официальная страница: Arthur Christmas",
+      "publisher": "Aardman",
+      "url": "https://www.aardman.com/film-tv-games/arthur-christmas/",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "arthur-sony": {
+      "title": "Arthur Christmas: режиссёр и производство",
+      "publisher": "Sony Pictures Animation",
+      "url": "https://www.sonypicturesanimation.com/index.php/projects/films/arthur-christmas",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "arthur-barnes": {
+      "title": "Рецензия Генри Барнса",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/film/2011/nov/10/arthur-christmas-film-review",
+      "kind": "review",
+      "publishedAt": "2011-11-10",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "arthur-french": {
+      "title": "Рецензия Филипа Френча",
+      "publisher": "The Observer / The Guardian",
+      "url": "https://www.theguardian.com/film/2011/nov/13/arthur-christmas-review-aardman-animations",
+      "kind": "review",
+      "publishedAt": "2011-11-13",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "kiki-ghibli": {
+      "title": "Официальная карточка: 魔女の宅急便",
+      "publisher": "Studio Ghibli",
+      "url": "https://www.ghibli.jp/works/majo/",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "kiki-gkids": {
+      "title": "Kiki's Delivery Service: синопсис и реставрация 4K",
+      "publisher": "GKIDS",
+      "url": "https://gkids.com/films/kikis-delivery-service/?gad=1",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "kiki-rose": {
+      "title": "Рецензия Стива Роуза",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/film/2016/may/26/kikis-delivery-service-review-lovable-studio-ghibli-coming-of-age-story",
+      "kind": "review",
+      "publishedAt": "2016-05-26",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "rescue-natgeo": {
+      "title": "Официальная страница: The Rescue",
+      "publisher": "National Geographic Documentary Films",
+      "url": "https://films.nationalgeographic.com/the-rescue",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "rescue-moma": {
+      "title": "The Rescue: карточка музейного показа",
+      "publisher": "MoMA",
+      "url": "https://www.moma.org/calendar/events/7568",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "rescue-hans": {
+      "title": "Рецензия Симран Ханс",
+      "publisher": "The Observer / The Guardian",
+      "url": "https://www.theguardian.com/film/2021/oct/31/the-rescue-review-thai-cave-rescue-documentary-free-solo-directors",
+      "kind": "review",
+      "publishedAt": "2021-10-31",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "rescue-guardian": {
+      "title": "Рецензия: The Rescue",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/film/2021/oct/26/the-rescue-review-flooded-thai-dave-documentary-makers-free-solo-meru-junior-football-team",
+      "kind": "review",
+      "publishedAt": "2021-10-26",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "narnia-harper": {
+      "title": "Официальная страница: The Lion, the Witch and the Wardrobe",
+      "publisher": "HarperCollins Children's Books",
+      "url": "https://harpercollinschildrensbooks.co.uk/products/the-lion-the-witch-and-the-wardrobe-the-chronicles-of-narnia-book-2-c-s-lewis-9780008752057/",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "narnia-kirkus": {
+      "title": "Рецензия 1950 года",
+      "publisher": "Kirkus Reviews",
+      "url": "https://www.kirkusreviews.com/book-reviews/cs-lewis/lion-witch-and-wardrobe/?page=5",
+      "kind": "review",
+      "publishedAt": "1950-11-01",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "narnia-guardian": {
+      "title": "Классика месяца: The Lion, the Witch and the Wardrobe",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/2004/sep/29/buildingachildrenslibrary.booksforchildrenandteenagers",
+      "kind": "review",
+      "publishedAt": "2004-09-29",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "prince-gallimard": {
+      "title": "История изданий «Маленького принца»; графическая адаптация 2008 года",
+      "publisher": "Gallimard",
+      "url": "https://www.gallimard.fr/actualites-entretiens/le-petit-prince-d-antoine-de-saint-exupery",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "prince-estate": {
+      "title": "Официальная страница адаптации Жоанна Сфара",
+      "publisher": "The Little Prince",
+      "url": "https://www.blog.thelittleprince.com/the-little-prince-by-joann-sfar-adapted-into-a-graphic-novel/",
+      "kind": "primary",
+      "publishedAt": "2022-10-04",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "prince-pw": {
+      "title": "Интервью с Жоанном Сфаром о графической адаптации",
+      "publisher": "Publishers Weekly",
+      "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/comics/article/44530-sfar-s-little-prince-graphic-novel-offers-new-take-on-a-classic.html",
+      "kind": "report",
+      "publishedAt": "2010-09-21",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "prince-kirkus": {
+      "title": "Рецензия англоязычного издания графической адаптации",
+      "publisher": "Kirkus Reviews",
+      "url": "https://www.kirkusreviews.com/book-reviews/joann-sfar/little-prince-graphic-novel/",
+      "kind": "review",
+      "publishedAt": "2010-10-01",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "walking-kodansha": {
+      "title": "Оригинальное книжное издание: 歩くひと",
+      "publisher": "Kodansha",
+      "url": "https://www.kodansha.co.jp/comic/products/0000026808",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "walking-ipg": {
+      "title": "The Walking Man: расширенное англоязычное издание",
+      "publisher": "Independent Publishers Group / Fanfare-Ponent Mon",
+      "url": "https://www.ipgbook.com/the-walking-man-products-9781912097364.php",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "walking-review": {
+      "title": "The Walking Man: рецензия графического романа",
+      "publisher": "The Slings & Arrows Graphic Novel Guide",
+      "url": "https://theslingsandarrows.com/the-walking-man/",
+      "kind": "review",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "wonderful-life-1946",
+      "category": "film",
+      "title": "Эта замечательная жизнь",
+      "originalTitle": "It's a Wonderful Life",
+      "year": 1946,
+      "creators": [
+        "Фрэнк Капра"
+      ],
+      "genres": [
+        "Драма",
+        "Фэнтези",
+        "Рождественская классика"
+      ],
+      "summary": "На Рождество Джордж Бейли оказывается на грани отчаяния. Ангел Кларенс предлагает ему увидеть собственную жизнь под неожиданным углом.",
+      "why": "В декабре фильму исполнилось 80 лет. Он не просто утешает, а напоминает, как много значат повседневные поступки, даже если никто из окружающих не говорит об этом вслух.",
+      "watchFor": "Заметь, как Джеймс Стюарт меняет осанку и интонацию Джорджа от юношеского задора до взрослой усталости.",
+      "minutes": 130,
+      "refs": [
+        "wonderful-life-academy",
+        "wonderful-life-afi"
+      ],
+      "critics": {
+        "summary": "BFI объясняет непреходящую силу фильма тем, что Капра не скрывает отчаяние героя, а противопоставляет материальному успеху взаимную поддержку.",
+        "refs": [
+          "wonderful-life-bfi"
+        ]
+      }
+    },
+    {
+      "id": "arthur-christmas-2011",
+      "category": "animation",
+      "title": "Секретная служба Санта-Клауса",
+      "originalTitle": "Arthur Christmas",
+      "year": 2011,
+      "creators": [
+        "Сара Смит"
+      ],
+      "genres": [
+        "Семейная комедия",
+        "Компьютерная анимация",
+        "Рождество"
+      ],
+      "summary": "Под Северным полюсом работает огромная технологичная система доставки подарков. Артур, младший сын Санты, замечает ошибку, которую система не предусмотрела, и пытается исправить её до утра.",
+      "why": "Британский юмор Aardman и праздник в эпоху автоматизации: забавная история о том, что за впечатляющими технологиями нельзя потерять отдельного человека.",
+      "watchFor": "Сравни огромный центр управления и старомодные сани: формы, размеры и количество деталей помогают показать разницу поколений.",
+      "minutes": 97,
+      "refs": [
+        "arthur-aardman",
+        "arthur-sony"
+      ],
+      "critics": {
+        "summary": "Генри Барнс хвалит остроумный сценарий и семейную тему, Филип Френч отмечает мастерство анимации, но считает сам сюжет довольно обычным.",
+        "refs": [
+          "arthur-barnes",
+          "arthur-french"
+        ]
+      }
+    },
+    {
+      "id": "kiki-delivery-1989",
+      "category": "anime",
+      "title": "Ведьмина служба доставки",
+      "originalTitle": "魔女の宅急便 / Kiki's Delivery Service",
+      "year": 1989,
+      "creators": [
+        "Хаяо Миядзаки"
+      ],
+      "genres": [
+        "Фэнтези",
+        "Взросление",
+        "Повседневность"
+      ],
+      "summary": "Юная ведьма Кики покидает дом вместе с котом Дзидзи, выбирает приморский город и решает зарабатывать доставкой посылок на метле.",
+      "why": "Добрая история об обретении самостоятельности без обязательных великих подвигов. Отличный выбор, если хочется ненадолго сменить зимнюю суету на тёплый приморский город.",
+      "watchFor": "Проследи, как крыши, дымоходы, бельё и улицы меняют масштаб и положение в кадре во время полёта Кики.",
+      "minutes": 102,
+      "refs": [
+        "kiki-ghibli",
+        "kiki-gkids"
+      ],
+      "critics": {
+        "summary": "Стив Роуз отмечает, что за солнечными цветами и неспешным сюжетом скрывается внимательный рассказ о взрослении, независимости и неуверенности.",
+        "refs": [
+          "kiki-rose"
+        ]
+      }
+    },
+    {
+      "id": "rescue-2021",
+      "category": "documentary",
+      "title": "Спасение",
+      "originalTitle": "The Rescue",
+      "year": 2021,
+      "creators": [
+        "Элизабет Чай Васархели",
+        "Джимми Чин"
+      ],
+      "genres": [
+        "Документальное кино",
+        "Реальные события",
+        "Приключения"
+      ],
+      "summary": "Документальная реконструкция международной операции по спасению юных футболистов и их тренера, оказавшихся в затопленной пещере в Таиланде в 2018 году.",
+      "why": "Контраст к праздничным сказкам: настоящее человеческое участие, профессиональная ответственность и сотрудничество людей, которые прежде даже не знали друг друга. История напряжённая, не для лёгкого фонового просмотра.",
+      "watchFor": "Заметь переходы между архивными репортажами, интервью и реконструкциями: разные визуальные источники позволяют понять одну ситуацию с нескольких сторон.",
+      "minutes": 107,
+      "refs": [
+        "rescue-natgeo",
+        "rescue-moma"
+      ],
+      "critics": {
+        "summary": "Симран Ханс ценит монтаж архивных кадров и реконструкций. В другой рецензии The Guardian хвалит тему командной работы, но отмечает, что голоса самих спасённых почти отсутствуют.",
+        "refs": [
+          "rescue-hans",
+          "rescue-guardian"
+        ]
+      }
+    },
+    {
+      "id": "narnia-wardrobe-1950",
+      "category": "book",
+      "title": "Лев, колдунья и платяной шкаф",
+      "originalTitle": "The Lion, the Witch and the Wardrobe",
+      "year": 1950,
+      "creators": [
+        "Клайв Стейплз Льюис"
+      ],
+      "genres": [
+        "Фэнтези",
+        "Сказка",
+        "Приключения"
+      ],
+      "summary": "Четверо детей находят за дверцей старого шкафа Нарнию, где Белая Колдунья удерживает власть и не даёт зиме закончиться.",
+      "why": "Рождественский вечер удачно рифмуется со сказочным миром, в котором зима потеряла праздник. Можно читать отдельно, не зная остальных книг цикла.",
+      "watchFor": "Обрати внимание, как ощущение волшебства возникает из простых предметов: одежды в шкафу, снега под ногами и одинокого фонаря.",
+      "refs": [
+        "narnia-harper"
+      ],
+      "critics": {
+        "summary": "Kirkus в 1950 году отметил остроумие прозы и динамику повествования, хотя считал символизм тяжеловесным. The Guardian позднее подчеркнула универсальность самой идеи двери в другой мир.",
+        "refs": [
+          "narnia-kirkus",
+          "narnia-guardian"
+        ]
+      }
+    },
+    {
+      "id": "little-prince-sfar-2008",
+      "category": "comic",
+      "title": "Маленький принц (графическая адаптация)",
+      "originalTitle": "Le Petit Prince / The Little Prince Graphic Novel",
+      "year": 2008,
+      "creators": [
+        "Жоанн Сфар",
+        "Антуан де Сент-Экзюпери (оригинальная повесть)"
+      ],
+      "genres": [
+        "Графический роман",
+        "Философская сказка"
+      ],
+      "summary": "Переосмысление знаменитой повести о пилоте, встретившем в пустыне маленького путешественника с другой планеты.",
+      "why": "Даже знакомый с детства сюжет становится другой работой, когда вместо иллюстрированного текста появляется последовательность кадров. Вечернее чтение с возможностью сравнить два художественных подхода.",
+      "watchFor": "Сфар специально изобразил пилота-рассказчика, которого оригинальные авторские рисунки не показывали. Посмотри, как это меняет точку зрения истории.",
+      "refs": [
+        "prince-gallimard",
+        "prince-estate",
+        "prince-pw"
+      ],
+      "critics": {
+        "summary": "Адаптация получила премию журнала Lire в 2008 году, но Kirkus счёл её слишком буквально следующей оригиналу и недостаточно использующей возможности компоновки панелей.",
+        "refs": [
+          "prince-estate",
+          "prince-kirkus"
+        ]
+      }
+    },
+    {
+      "id": "walking-man-taniguchi-1992",
+      "category": "manga",
+      "title": "Гуляющий человек",
+      "originalTitle": "歩くひと / The Walking Man",
+      "year": 1992,
+      "creators": [
+        "Дзиро Танигути"
+      ],
+      "genres": [
+        "Повседневность",
+        "Созерцательная манга"
+      ],
+      "summary": "Мужчина без определённой цели бродит по японским улочкам, замечает птиц и останавливается у вещей, мимо которых обычно проходят не глядя.",
+      "why": "После насыщенных праздников это почти прогулка в тишине, даже если за окном холодно. Короткие эпизоды не требуют читать весь том за вечер.",
+      "watchFor": "Задержись на кадрах без диалогов: детально нарисованные деревья, здания и небо задают время и темп истории.",
+      "formatInfo": "Год первого книжного издания Kodansha; расширенное англоязычное издание вышло в 2019 году.",
+      "refs": [
+        "walking-kodansha",
+        "walking-ipg"
+      ],
+      "critics": {
+        "summary": "Slings & Arrows выделяет внимание Танигути к архитектуре, погоде и мельчайшим повседневным деталям: именно они создают эффект присутствия.",
+        "refs": [
+          "walking-review"
+        ]
+      }
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-25",
+  "revision": "0521-6eee0c45"
+}

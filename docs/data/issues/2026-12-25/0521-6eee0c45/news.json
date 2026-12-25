@@ -1,0 +1,307 @@
+{
+  "sources": {
+    "wroclaw-rescue": {
+      "title": "Новые машины скорой помощи и оборудование для служб",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/dla-mieszkanca/nowe-ambulanse-sprzet-dla-szpitali-i-sluzb-inwestycje-w-bezpieczenstwo",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:19:00+01:00",
+      "publishedAt": "2026-12-24T10:08:00+01:00"
+    },
+    "rescue-briefing": {
+      "title": "Итоги закупок Нижнесилезского воеводства, запись брифинга",
+      "publisher": "Telewizja Sudecka (материалы воеводского управления)",
+      "url": "https://www.tvsudecka.pl/artykul/33854,nowe-ambulanse-sprzet-dla-szpitali-i-sluzb-dolny-slask-inwestuje-w-bezpieczenstwo",
+      "kind": "report",
+      "checkedAt": "2026-12-25T05:19:00+01:00",
+      "publishedAt": "2026-12-23T16:04:00+01:00"
+    },
+    "azoty-espi-76": {
+      "title": "Биржевое сообщение 76/2026 о соглашениях Grupa Azoty",
+      "publisher": "Grupa Azoty Police / ESPI (PAP MediaRoom)",
+      "url": "https://pap-mediaroom.pl/biznes-i-finanse/police-sa-762026-zawarcie-dlugoterminowej-dokumentacji-restrukturyzacji-zadluzenia",
+      "kind": "primary",
+      "publishedAt": "2026-12-24T02:47:00+01:00",
+      "checkedAt": "2026-12-25T05:20:00+01:00"
+    },
+    "azoty-pb": {
+      "title": "Соглашение Grupa Azoty и условия реструктуризации",
+      "publisher": "PAP Biznes / Puls Biznesu",
+      "url": "https://www.pb.pl/grupa-azoty-dogadala-sie-w-sprawie-dlugow-68-mld-zl-do-splaty-do-2030-r-1272680",
+      "kind": "report",
+      "publishedAt": "2026-12-24T12:50:00+01:00",
+      "checkedAt": "2026-12-25T05:20:00+01:00"
+    },
+    "eu-ceasefire-dec24": {
+      "title": "Совместное заявление европейских лидеров",
+      "publisher": "European Council",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/",
+      "kind": "primary",
+      "publishedAt": "2026-12-24T08:55:00+01:00",
+      "checkedAt": "2026-12-25T05:20:00+01:00"
+    },
+    "ua-president-ceasefire": {
+      "title": "Ответ президента Украины на заявление о праздничном перемирии",
+      "publisher": "Официальное интернет-представительство президента Украины",
+      "url": "https://www.president.gov.ua/news/kozhnu-godinu-tishi-u-vijni-mi-vikoristayemo-dlya-zahistu-zh-107953",
+      "kind": "primary",
+      "publishedAt": "2026-12-24",
+      "checkedAt": "2026-12-25T05:20:00+01:00"
+    },
+    "tencent-hf-hy41": {
+      "title": "Hy4.1 Flash: официальная карточка модели",
+      "publisher": "Tencent Hy / Hugging Face",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "kind": "primary",
+      "publishedAt": null,
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "tencent-hy41-date": {
+      "title": "Tencent объявила о выпуске Hy4.1 Flash 24 декабря",
+      "publisher": "IT之家",
+      "url": "https://www.ithome.com/1/046/799.htm",
+      "kind": "report",
+      "publishedAt": "2026-12-24",
+      "checkedAt": "2026-12-25T05:20:00+01:00"
+    },
+    "godot49-dev1": {
+      "title": "Godot 4.9 dev 1: официальное объявление",
+      "publisher": "Godot Engine",
+      "url": "https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/",
+      "kind": "primary",
+      "publishedAt": "2026-12-23",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "stash-brand-films-2026": {
+      "title": "Best of Stash 2026: Brand Films!",
+      "publisher": "Stash Media",
+      "url": "https://www.stashmedia.tv/best-of-stash-2026-brand-films/",
+      "kind": "primary",
+      "publishedAt": "2026-12-23",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "dendron64-steam": {
+      "title": "Dendron 64: страница игры и дата выпуска",
+      "publisher": "Nick Carter / Steam",
+      "url": "https://store.steampowered.com/app/4600910/Dendron_64/",
+      "kind": "primary",
+      "publishedAt": null,
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "dendron64-launch-list": {
+      "title": "Выпуски игр Steam за 24 декабря",
+      "publisher": "Today on Steam",
+      "url": "https://www.todayonsteam.com/?date=2026-12-24",
+      "kind": "report",
+      "publishedAt": "2026-12-24",
+      "checkedAt": "2026-12-25T05:20:00+01:00"
+    },
+    "aichi-ghibli-park": {
+      "title": "Префектура Айти: третья очередь развития Ghibli Park",
+      "publisher": "Aichi Prefecture",
+      "url": "https://www.pref.aichi.jp/press-release/3rd-term20261224.html",
+      "kind": "primary",
+      "publishedAt": "2026-12-24",
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "aichi-ghibli-concept": {
+      "title": "Концепция и соглашение по третьей очереди Ghibli Park",
+      "publisher": "Aichi Prefecture",
+      "url": "https://www.pref.aichi.jp/uploaded/attachment/641409.pdf",
+      "kind": "primary",
+      "publishedAt": "2026-12-24",
+      "checkedAt": "2026-12-25T05:20:00+01:00"
+    },
+    "jumanji-sony": {
+      "title": "Jumanji: Open World — официальный синопсис",
+      "publisher": "Sony Pictures Entertainment",
+      "url": "https://www.sonypictures.com/movies/jumanjiopenworld",
+      "kind": "primary",
+      "publishedAt": null,
+      "checkedAt": "2026-12-25T05:19:00+01:00"
+    },
+    "jumanji-seven-bucks": {
+      "title": "Jumanji: Open World — дата проката",
+      "publisher": "Seven Bucks Productions",
+      "url": "https://sevenbucks.com/project/jumanji-3/",
+      "kind": "primary",
+      "publishedAt": null,
+      "checkedAt": "2026-12-25T05:20:00+01:00"
+    },
+    "jumanji-latimes-review": {
+      "title": "Рецензия на Jumanji: Open World от 24 декабря",
+      "publisher": "Los Angeles Times",
+      "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-24/jumanji-open-world-review-kevin-hart-karen-gillan-dwayne-johnson-jack-black",
+      "kind": "review",
+      "publishedAt": "2026-12-24",
+      "checkedAt": "2026-12-25T05:20:00+01:00"
+    },
+    "emily-paris-netflix-tudum": {
+      "title": "Emily in Paris: шестой сезон доступен для просмотра",
+      "publisher": "Netflix Tudum",
+      "url": "https://www.netflix.com/tudum/articles/emily-in-paris-season-6-plot-release-date-news",
+      "kind": "primary",
+      "publishedAt": "2026-12-24",
+      "checkedAt": "2026-12-25T05:20:00+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "wroclaw-rescue-fleet",
+      "category": "wroclaw",
+      "title": "Во Вроцлав поступила новая скорая помощь 4×4",
+      "summary": "На брифинге 23 декабря представили новые закупки для служб Нижней Силезии. Из пяти приобретённых машин скорой помощи 4×4 одна поступила во Вроцлав. Городским медикам также передали аппараты ИВЛ и расходные материалы.",
+      "why": "Новое оснащение улучшает возможности медиков при выездах и эвакуации пациентов. Ещё как минимум десять машин скорой помощи предусмотрены для учреждений региона за счёт муниципальных средств.",
+      "detail": "В 2026 году из средств, которыми распоряжалась воевода, 11,81 млн злотых направили на больницы и 7,41 млн — на службы скорой помощи, включая закупку машин и оборудования. Больница им. Т. Марциняка во Вроцлаве получила дополнительные кровати, аппараты ИВЛ, эвакуационные матрасы и транспортировочную изоляционную камеру.",
+      "refs": [
+        "wroclaw-rescue",
+        "rescue-briefing"
+      ],
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-24",
+      "image": {
+        "alt": "Условная схема пяти машин скорой помощи 4×4 для Нижней Силезии; одна выделена зелёным как поставленная во Вроцлав.",
+        "width": 960,
+        "height": 408,
+        "variants": [
+          {
+            "src": "assets/media/39efef1ee35d823b317903a6e0b8ea28729dff0dcdc8a812497fc00ea4c64c65/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/39efef1ee35d823b317903a6e0b8ea28729dff0dcdc8a812497fc00ea4c64c65/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "sourceUrl": "https://www.wroclaw.pl/dla-mieszkanca/nowe-ambulanse-sprzet-dla-szpitali-i-sluzb-inwestycje-w-bezpieczenstwo",
+        "credit": "Оригинальная редакционная схема, не фотография машин."
+      }
+    },
+    {
+      "id": "grupa-azoty-restructuring-debt",
+      "category": "poland",
+      "title": "Grupa Azoty договорилась с кредиторами о реструктуризации",
+      "summary": "24 декабря польская химическая группа подписала соглашения с банками и Orlen. Они охватывают кредитные лимиты на 6,8 млрд zł; окончательный срок погашения установлен на конец 2030 года.",
+      "why": "Отсрочка погашения основного долга до 30 июня 2027 года должна дать промышленной группе время для стабилизации. Соглашения ещё не вступили в силу: необходимо выполнить ряд условий.",
+      "refs": [
+        "azoty-espi-76",
+        "azoty-pb"
+      ],
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24T12:50:00+01:00"
+    },
+    {
+      "id": "europe-holiday-ceasefire-appeal",
+      "category": "world",
+      "title": "Европейские лидеры призвали к непрерывному перемирию в Украине",
+      "summary": "24 декабря главы Евросовета, Еврокомиссии и пяти европейских стран предложили объединить отдельные праздничные перемирия в единый период до 8 января. Владимир Зеленский поддержал идею.",
+      "why": "Инициатива могла бы создать условия для дальнейших переговоров и защиты мирных жителей. Это пока призыв, а не подтверждение нового соглашения или соблюдения режима прекращения огня.",
+      "refs": [
+        "eu-ceasefire-dec24",
+        "ua-president-ceasefire"
+      ],
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24T08:55:00+01:00"
+    },
+    {
+      "id": "tencent-hy41-flash",
+      "category": "ai",
+      "title": "Tencent открыла веса Hy4.1 Flash",
+      "summary": "24 декабря Tencent выпустила обновлённую модель для работы с текстом, изображениями и офисными задачами. Она поддерживает контекст до миллиона токенов; доступны обычные и 4-битные веса.",
+      "why": "По данным разработчиков, улучшены генерация SVG и 2D-анимаций, создание интерфейсов и работа с документами. Это повод сравнить модель на собственных задачах, а не сразу менять рабочий инструмент.",
+      "refs": [
+        "tencent-hf-hy41",
+        "tencent-hy41-date"
+      ],
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "godot49-dev1-rendering",
+      "category": "3d",
+      "title": "Godot 4.9 dev 1: отдельный поток рендеринга",
+      "summary": "Godot опубликовал 23 декабря первую тестовую сборку 4.9. У новых проектов теперь по умолчанию включён отдельный поток рендеринга; в редакторе появилась привязка сразу нескольких 3D-объектов к коллизиям.",
+      "why": "Это потенциально снижает нагрузку на CPU и облегчает расстановку моделей в сцене. Для коммерческих проектов лучше пока сохранить стабильную версию и тестировать обновление на копии.",
+      "refs": [
+        "godot49-dev1"
+      ],
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "stash-2026-brand-films-selection",
+      "category": "motion",
+      "title": "Stash собрал лучшие бренд-фильмы 2026 года",
+      "summary": "23 декабря редакция Stash опубликовала подборку работ из своего архива. Среди них FESTEIN: визуальное объяснение песчаного аккумулятора и ветрогенератора, созданное Яношем Ньюйто с помощью Houdini.",
+      "why": "Хороший референс для технического моушен-дизайна: с помощью абстракции и движения автор показывает генерацию, накопление и повторное использование энергии.",
+      "refs": [
+        "stash-brand-films-2026"
+      ],
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23",
+      "detail": "Это дата публикации годовой подборки, а не дата выпуска самого проекта FESTEIN."
+    },
+    {
+      "category": "stock_video",
+      "status": "no_update",
+      "reason": "За последние три дня не удалось подтвердить существенных новых правил, условий выплат или изменений для авторов видео на Adobe Stock, Shutterstock и Pond5. Неофициальные прогнозы спроса не считаем новостью."
+    },
+    {
+      "id": "dendron64-pc-launch",
+      "category": "games",
+      "title": "Dendron 64 вышла в Steam",
+      "summary": "24 декабря стала доступна приключенческая головоломка-платформер. По замыслу разработчиков, это восстановленный проект в духе игр 1990-х, где герой-олень исследует загадочную долину в поисках друзей.",
+      "why": "Необычная ретроэстетика сочетается с исследованием мира и несколькими вариантами развития истории. В Steam есть демоверсия; сама игра содержит мрачные взрослые темы.",
+      "refs": [
+        "dendron64-steam",
+        "dendron64-launch-list"
+      ],
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "ghibli-park-nausicaa-plan",
+      "category": "anime",
+      "title": "В Ghibli Park появится мир «Навсикаи»",
+      "summary": "24 декабря префектура Айти представила план нового крытого павильона в парке Ghibli и объявила о соглашении со Studio Ghibli. Экспозиция воспроизведёт Лес гниения, панцирь ому и образы из оригинальной манги.",
+      "why": "Мир одного из ключевых произведений Хаяо Миядзаки перенесут в физическое пространство, включая материалы манги и фильма. Пока это проект: открытие намечено не раньше 2030 финансового года.",
+      "refs": [
+        "aichi-ghibli-park",
+        "aichi-ghibli-concept"
+      ],
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "jumanji-open-world-christmas-release",
+      "category": "cinema",
+      "title": "Jumanji: Open World выходит на Рождество",
+      "summary": "На 25 декабря запланирован широкий прокат в США финального фильма современной трилогии. На этот раз игровой мир вырывается из консоли в реальность. В главных ролях снова Дуэйн Джонсон, Джек Блэк, Кевин Харт и Карен Гиллан.",
+      "why": "Это заключительная глава приключений знакомой команды. Официальной даты стриминга нет; речь идёт о кинотеатральном релизе, а не о мировой онлайн-премьере.",
+      "refs": [
+        "jumanji-sony",
+        "jumanji-seven-bucks",
+        "jumanji-latimes-review"
+      ],
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "emily-paris-season6-release",
+      "category": "series",
+      "title": "Вышел заключительный сезон «Эмили в Париже»",
+      "summary": "Netflix подтвердил выход шестого сезона 24 декабря. В десяти последних сериях романтической комедии героиню Лили Коллинз ждут новые приключения не только во Франции, но и в Греции и Монако.",
+      "why": "Финальная глава завершает историю, начатую в 2020 году. Параллельно доступен получасовой фильм о создании сериала — с актёрами и съёмочной командой.",
+      "refs": [
+        "emily-paris-netflix-tudum"
+      ],
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24"
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-25",
+  "revision": "0521-6eee0c45"
+}

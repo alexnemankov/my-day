@@ -1,0 +1,189 @@
+{
+  "sources": {
+    "mdnderivatives": {
+      "title": "OES_standard_derivatives: производные во фрагментном шейдере",
+      "publisher": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/OES_standard_derivatives",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:18:56+01:00"
+    },
+    "khronosglsl": {
+      "title": "OpenGL ES Shading Language 3.20: функции fwidth и smoothstep",
+      "publisher": "Khronos Group",
+      "url": "https://registry.khronos.org/OpenGL/specs/es/3.2/GLSL_ES_Specification_3.20.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:18:56+01:00"
+    },
+    "plwrazie": {
+      "title": "w razie",
+      "publisher": "WSJP PAN",
+      "url": "https://wsjp.pl/haslo/podglad/47246/w-razie",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:18:56+01:00"
+    },
+    "enconditional": {
+      "title": "Inversion and conditionals",
+      "publisher": "British Council",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:18:56+01:00"
+    },
+    "japay": {
+      "title": "Irodori Starter, урок 16: оплата покупки",
+      "publisher": "Japan Foundation",
+      "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L16.pdf#page=16",
+      "kind": "primary",
+      "checkedAt": "2026-12-25T05:18:56+01:00"
+    }
+  },
+  "course": {
+    "category": "course",
+    "id": "glsl-fwidth-aa",
+    "title": "GLSL: сгладить процедурный контур при любом масштабе",
+    "summary": "За 35 минут сравни жёсткий порог step, фиксированное размытие и адаптивное сглаживание через fwidth. Один шейдер, три способа нарисовать круг без текстуры.",
+    "why": "Светящиеся сигналы, графики и элементы технической анимации часто рисуются прямо в шейдере. Адаптивный переход помогает убрать лесенки на их краях без лишнего размытия при изменении масштаба.",
+    "refs": [
+      "mdnderivatives",
+      "khronosglsl"
+    ],
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/OES_standard_derivatives",
+    "language": "Документация на английском, упражнение на русском",
+    "level": "Средний–продвинутый: знакомство с Three.js и GLSL",
+    "minutes": 35,
+    "outcome": "Три режима одного процедурного круга и две контрольные картинки при размере квадрата 128 и 512 пикселей. Сравни края в масштабе 1:1, затем сохрани адаптивную функцию для будущих сцен.",
+    "exercise": "В существующей WebGL2/Three.js сцене создай три одинаковых квадратных PlaneGeometry с ShaderMaterial и передай UV из vertex shader во fragment shader. Пусть d = length(vUv - 0.5) - 0.30 — расстояние со знаком до окружности. Сравни маски: 1.0-step(0.0,d); 1.0-smoothstep(-0.005,0.005,d); и 1.0-smoothstep(-w,w,d), где w = max(0.5*fwidth(d),0.000001). В каждом случае используй маску для mix(фон,цвет,маска). Выведи квадраты сначала в 128, затем в 512 физических пикселях, сохранив одинаковые UV. Отключи MSAA и постобработку на время сравнения; после теста верни штатные настройки.",
+    "detail": "fwidth оценивает изменение расстояния в пределах пикселя по обеим экранным осям. Вычисляй производные во фрагментном шейдере до условных ветвлений и не меняй местами границы smoothstep. Это локальное сглаживание порога внутри материала, а не замена MSAA для границ самой геометрии. В GLSL ES 3.00 производные доступны в WebGL2 без дополнительного расширения. Документация доступна бесплатно, без регистрации.",
+    "image": {
+      "alt": "Математическая схема сравнивает жёсткий step, фиксированный smoothstep и fwidth на двух масштабах окружности. Увеличенные фрагменты показывают ширину перехода в пикселях.",
+      "width": 960,
+      "height": 408,
+      "variants": [
+        {
+          "src": "assets/media/a28d2e80b0c1ede2347eef0aba6b07464610df92f038a588a01f8129a06630b9/480.webp",
+          "width": 480,
+          "type": "image/webp"
+        },
+        {
+          "src": "assets/media/a28d2e80b0c1ede2347eef0aba6b07464610df92f038a588a01f8129a06630b9/960.webp",
+          "width": 960,
+          "type": "image/webp"
+        }
+      ],
+      "sourceUrl": "https://developer.mozilla.org/en-US/docs/Web/API/OES_standard_derivatives",
+      "credit": "Оригинальная редакционная схема, вычисленная по функции расстояния."
+    }
+  },
+  "lessons": [
+    {
+      "id": "pl-w-razie",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A2–B1",
+      "title": "W razie: подготовь запасной вариант",
+      "story": "Договариваясь о встрече или прогулке, можно заранее объяснить, что делать при неожиданностях.",
+      "words": [
+        {
+          "term": "w razie potrzeby",
+          "translation": "при необходимости"
+        },
+        {
+          "term": "w razie deszczu",
+          "translation": "в случае дождя"
+        },
+        {
+          "term": "w razie opóźnienia",
+          "translation": "в случае опоздания"
+        },
+        {
+          "term": "dać znać",
+          "translation": "дать знать"
+        },
+        {
+          "term": "plan awaryjny",
+          "translation": "запасной план"
+        }
+      ],
+      "rule": "После w razie нужна форма родительного падежа (dopełniacz): potrzeba → potrzeby, deszcz → deszczu. Типичная ошибка: w razie deszcz вместо w razie deszczu. Эта конструкция обозначает возможную ситуацию, а не уже установленную причину.",
+      "dialogue": [
+        "A jeśli jutro będzie padać?",
+        "W razie deszczu spotkamy się w kawiarni."
+      ],
+      "exercise": "Поставь нужную форму: W razie (opóźnienie) daj mi znać. Повторение: переведи «Подождём, пока не перестанет идти дождь» с dopóki nie.",
+      "answer": "W razie opóźnienia daj mi znać. Poczekamy, dopóki nie przestanie padać.",
+      "refs": [
+        "plwrazie"
+      ]
+    },
+    {
+      "id": "en-should-conditional",
+      "track": "en",
+      "language": "Английский",
+      "level": "B2–C1",
+      "title": "Should you need: деликатно предложить помощь",
+      "story": "В профессиональной переписке предложи коллеге помощь на случай, если ему понадобится дополнительная информация.",
+      "words": [
+        {
+          "term": "should you need",
+          "translation": "если вам вдруг понадобится"
+        },
+        {
+          "term": "further clarification",
+          "translation": "дополнительные пояснения"
+        },
+        {
+          "term": "feel free to reach out",
+          "translation": "смело обращайтесь"
+        }
+      ],
+      "rule": "В условном предложении о возможном будущем вместо If you need можно написать Should you need: вспомогательный should, подлежащее, базовая форма глагола. Это чуть формальнее и делает условие менее категоричным. Здесь should не означает «следует». Не добавляй if перед should при таком порядке слов.",
+      "dialogue": [
+        "The draft is ready; I'll review it this afternoon.",
+        "Should you need further clarification, feel free to reach out."
+      ],
+      "exercise": "Преобразуй, не меняя смысл основной части: If you require another file format, let me know. Затем повтори вчерашнее would rather, сказав «Я бы предпочёл сначала проверить файл».",
+      "answer": "Should you require another file format, let me know. I'd rather check the file first.",
+      "refs": [
+        "enconditional"
+      ]
+    },
+    {
+      "id": "ja-card-payment",
+      "track": "discovery",
+      "language": "Японский",
+      "level": "A0",
+      "title": "Как сказать, что платишь картой",
+      "story": "В магазине после объявления суммы уточни способ оплаты. В японском для этого часто достаточно одного короткого вежливого выражения.",
+      "words": [
+        {
+          "term": "お会計 (okaikei)",
+          "translation": "счёт, сумма к оплате"
+        },
+        {
+          "term": "クレジットカード (kurejitto kādo)",
+          "translation": "кредитная карта"
+        },
+        {
+          "term": "現金 (genkin)",
+          "translation": "наличные"
+        },
+        {
+          "term": "お願いします (onegaishimasu)",
+          "translation": "пожалуйста, прошу"
+        }
+      ],
+      "rule": "Название способа оплаты + でお願いします — вежливо выбрать, чем расплатиться. Частица で (de) указывает средство действия, а お願いします — формула просьбы. Заучивай конструкцию целиком. クレジットカード — заимствование, записанное катаканой; черта ー удлиняет предыдущий гласный.",
+      "dialogue": [
+        "お会計、500円になります。 (Okaikei, gohyaku en ni narimasu.) — С вас 500 иен.",
+        "カードでお願いします。 (Kādo de onegaishimasu.) — Картой, пожалуйста."
+      ],
+      "exercise": "Заменив カード на 現金, попроси оплатить наличными.",
+      "answer": "現金でお願いします。 (Genkin de onegaishimasu.)",
+      "refs": [
+        "japay"
+      ]
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-25",
+  "revision": "0521-6eee0c45"
+}

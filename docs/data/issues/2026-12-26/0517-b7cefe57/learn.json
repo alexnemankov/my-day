@@ -1,0 +1,193 @@
+{
+  "sources": {
+    "wsjp-wciagu": {
+      "title": "w ciągu",
+      "publisher": "Wielki słownik języka polskiego PAN",
+      "url": "https://wsjp.pl/haslo/podglad/46361/w-ciagu",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00"
+    },
+    "bbc-comparatives": {
+      "title": "The… the… comparatives",
+      "publisher": "BBC Learning English",
+      "url": "https://downloads.bbc.co.uk/learningenglish/eiam/unit-1/181221_the_the_comparatives.pdf",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00"
+    },
+    "irodori-invite": {
+      "title": "Irodori Starter, Lesson 12",
+      "publisher": "The Japan Foundation",
+      "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L12_au.pdf#page=20",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00"
+    },
+    "three-mixer": {
+      "title": "AnimationMixer",
+      "publisher": "Three.js",
+      "url": "https://threejs.org/docs/pages/AnimationMixer.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00"
+    },
+    "three-keyframe": {
+      "title": "VectorKeyframeTrack",
+      "publisher": "Three.js",
+      "url": "https://threejs.org/docs/pages/VectorKeyframeTrack.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00"
+    }
+  },
+  "course": {
+    "category": "course",
+    "id": "three-exact-frame-seek",
+    "title": "Точный кадр без дрейфа времени в Three.js",
+    "summary": "Задаём время анимации явно через AnimationMixer.setTime() и проверяем одинаковую позу независимо от истории кадров.",
+    "why": "При экспорте лупов, предпросмотре и повторном рендере отдельного кадра удобно получать позу по номеру кадра, а не зависеть от накопленного delta-time.",
+    "refs": [
+      "three-mixer",
+      "three-keyframe"
+    ],
+    "url": "https://threejs.org/docs/pages/AnimationMixer.html",
+    "language": "Документация на английском, упражнение на русском",
+    "level": "Средний–продвинутый: Three.js, AnimationClip",
+    "minutes": 35,
+    "outcome": "Один 20-секундный цикл движения платформы с функцией seek(frame), проверенными совпадающими конечными позами и воспроизводимым кадром 240 при прямом и случайном доступе.",
+    "exercise": "Создай платформу и AnimationClip длительностью 20 с. VectorKeyframeTrack для .position: моменты [0,2,8,12,18,20], координаты x=[0,0,2,2,0,0], y=z=0. Запусти единственный action с весом и timeScale=1, mixer.timeScale=1. В seek(n) сбрось и запусти action, вызови mixer.setTime(n/30), обнови world matrices; не вызывай incremental update. Проверь координаты на кадрах 0,60,240,360,540,599,600. Сравни кадр 240 после последовательности 0→239→240 и случайной 599→60→240; лог координат должен совпасть. Сравни позы 0 и 600; экспортируй только 0–599 (кадр 600 нужен для контроля).",
+    "detail": "Оставь неподвижную камеру и отключи случайные эффекты. AnimationMixer.setTime() учитывает timeScale; держи его равным 1. Совпадение transform подтверждает геометрический луп, но не гарантирует одинаковые пиксели при недетерминированных эффектах. Дополнительно сравни два скриншота кадра 240. Документация бесплатна, регистрация и сертификат не нужны.",
+    "image": {
+      "alt": "Оригинальный график положения платформы во времени: остановки в 0–2, 8–12 и 18–20 секунд. Конечный кадр 600 служит проверкой, экспортируются только 0–599.",
+      "width": 960,
+      "height": 408,
+      "variants": [
+        {
+          "src": "assets/media/b8c76dbaaf3aa16d8e191d4f601c326ae64265efafcd4a6d7dac166646d6d16c/480.webp",
+          "width": 480,
+          "type": "image/webp"
+        },
+        {
+          "src": "assets/media/b8c76dbaaf3aa16d8e191d4f601c326ae64265efafcd4a6d7dac166646d6d16c/960.webp",
+          "width": 960,
+          "type": "image/webp"
+        }
+      ],
+      "sourceUrl": "https://threejs.org/docs/pages/AnimationMixer.html",
+      "credit": "Оригинальная редакционная схема значений keyframe track."
+    }
+  },
+  "lessons": [
+    {
+      "id": "pl-w-ciagu",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A2–B1",
+      "title": "W ciągu tygodnia — в течение недели",
+      "story": "На вопрос о сроке ответа удобно назвать интервал, в пределах которого всё будет готово.",
+      "words": [
+        {
+          "term": "w ciągu godziny",
+          "translation": "в течение часа"
+        },
+        {
+          "term": "w ciągu dwóch dni",
+          "translation": "в течение двух дней"
+        },
+        {
+          "term": "w ciągu tygodnia",
+          "translation": "в течение недели"
+        },
+        {
+          "term": "dać znać",
+          "translation": "дать знать"
+        },
+        {
+          "term": "najpóźniej",
+          "translation": "самое позднее"
+        }
+      ],
+      "rule": "W ciągu + родительный падеж (kogo? czego?): tydzień → tygodnia, godzina → godziny. Сравни: Odpowiem w ciągu godziny — отвечу в течение часа; Pracowałem przez godzinę — работал целый час.",
+      "dialogue": [
+        "Kiedy mogę spodziewać się odpowiedzi? — Когда мне ждать ответ?",
+        "Dam znać w ciągu dwóch dni. — Дам знать в течение двух дней."
+      ],
+      "exercise": "Поставь нужную форму: Wyślę plik w ciągu (tydzień). Повторение: W razie (potrzeba) dam znać.",
+      "answer": "Wyślę plik w ciągu tygodnia. W razie potrzeby dam znać.",
+      "refs": [
+        "wsjp-wciagu"
+      ]
+    },
+    {
+      "id": "en-correlative-comparison",
+      "track": "en",
+      "language": "Английский",
+      "level": "C1",
+      "title": "The fewer …, the easier … — выразить компромисс",
+      "story": "В профессиональном обсуждении можно точно показать, как одно дизайнерское решение влияет на другое.",
+      "words": [
+        {
+          "term": "to frame tightly",
+          "translation": "плотно кадрировать"
+        },
+        {
+          "term": "negative space",
+          "translation": "свободное пространство композиции"
+        },
+        {
+          "term": "trade-off",
+          "translation": "компромисс"
+        },
+        {
+          "term": "readable",
+          "translation": "визуально понятный"
+        }
+      ],
+      "rule": "Обе части начинаются с the + сравнительная форма, далее обычный порядок подлежащего и глагола. Для исчисляемых предметов — fewer, для количества пространства — less. The more tightly we frame the scene, the less room we have for copy.",
+      "dialogue": [
+        "The more aggressively we simplify the geometry, the less readable the mechanism becomes.",
+        "Then we should retain the key moving parts."
+      ],
+      "exercise": "Переформулируй: If we use fewer props, the scene is easier to read. Скажи ещё один пример вслух о компромиссе света и деталей.",
+      "answer": "The fewer props we use, the easier the scene is to read. The softer the lighting, the less clearly we see small details.",
+      "refs": [
+        "bbc-comparatives"
+      ]
+    },
+    {
+      "id": "ja-invite-walk",
+      "track": "discovery",
+      "language": "Японский",
+      "level": "A0",
+      "title": "いっしょに…に行きませんか？ — приглашение",
+      "story": "Вежливо предложи кому-то прогулку или другое совместное занятие. Отрицательный вопрос в такой фразе смягчает приглашение.",
+      "words": [
+        {
+          "term": "いっしょに (issho ni)",
+          "translation": "вместе"
+        },
+        {
+          "term": "散歩 (sanpo)",
+          "translation": "прогулка"
+        },
+        {
+          "term": "買い物 (kaimono)",
+          "translation": "покупки"
+        },
+        {
+          "term": "いいですね (ii desu ne)",
+          "translation": "отличная идея"
+        }
+      ],
+      "rule": "行きます (ikimasu, идти) → 行きませんか (ikimasen ka, не хотите ли пойти?) — вежливое приглашение. После слов 散歩 или 買い物 ставим に, обозначая цель похода; か делает предложение вопросом.",
+      "dialogue": [
+        "明日、いっしょに散歩に行きませんか？ (Ashita, issho ni sanpo ni ikimasen ka?) — Завтра не хотите пойти вместе на прогулку?",
+        "いいですね。 (Ii desu ne.) — Отличная идея."
+      ],
+      "exercise": "Пригласи собеседника вместе пойти за покупками, используя 買い物 (kaimono).",
+      "answer": "いっしょに買い物に行きませんか？ (Issho ni kaimono ni ikimasen ka?)",
+      "refs": [
+        "irodori-invite"
+      ]
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-26",
+  "revision": "0517-b7cefe57"
+}

@@ -1,0 +1,230 @@
+{
+  "sources": {
+    "weather-met": {
+      "title": "Почасовой прогноз по данным MET Norway, обновление 26 декабря в 02:16",
+      "publisher": "Świat Pogody",
+      "url": "https://swiatpogody.pl/pogoda-polska/wroclaw.html",
+      "kind": "weather",
+      "checkedAt": "2026-12-26T05:16:00+01:00"
+    },
+    "fog-imgw": {
+      "title": "Предупреждение IMGW: плотный туман до 09:00",
+      "publisher": "Gmina Rudna / RSO",
+      "url": "https://rudna.wkontakciejst.pl/ogloszenia/aktualnosci/2026-12-25-gesta-mgla-1A2ADDC034B",
+      "kind": "weather",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2026-12-25T15:39:00+01:00"
+    },
+    "wordsworth": {
+      "title": "Lyrical Ballads, 1800: The Tables Turned",
+      "publisher": "Project Gutenberg",
+      "url": "https://dev.gutenberg.org/cache/epub/8905/pg8905-images.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00"
+    }
+  },
+  "greeting": "Доброе утро",
+  "brief": "В субботу во Вроцлаве утром плотный туман и около нуля, а к обеду потеплеет до +4…+5 °C. На Клецине продолжается высадка 113 деревьев, рождественская ярмарка возвращается с 13:00. В практикуме — точное позиционирование анимации по номеру кадра в Three.js, вечером — тихая история «Ланчбокс».",
+  "focus": "Сделай паузу и заметь детали",
+  "weather": {
+    "status": "ok",
+    "city": "Вроцлав",
+    "asOf": "2026-12-26T02:16:00+01:00",
+    "condition": "fog",
+    "tempC": 0,
+    "feelsC": null,
+    "sunrise": "2026-12-26T07:55:00+01:00",
+    "sunset": "2026-12-26T15:49:00+01:00",
+    "hours": [
+      {
+        "at": "2026-12-26T05:00:00+01:00",
+        "tempC": 0,
+        "condition": "fog",
+        "precipPct": null,
+        "windKmh": 7
+      },
+      {
+        "at": "2026-12-26T06:00:00+01:00",
+        "tempC": -1,
+        "condition": "fog",
+        "precipPct": null,
+        "windKmh": 7
+      },
+      {
+        "at": "2026-12-26T07:00:00+01:00",
+        "tempC": -1,
+        "condition": "fog",
+        "precipPct": null,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-26T08:00:00+01:00",
+        "tempC": -1,
+        "condition": "fog",
+        "precipPct": null,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-26T09:00:00+01:00",
+        "tempC": 0,
+        "condition": "fog",
+        "precipPct": null,
+        "windKmh": 10
+      },
+      {
+        "at": "2026-12-26T10:00:00+01:00",
+        "tempC": 1,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 10
+      },
+      {
+        "at": "2026-12-26T11:00:00+01:00",
+        "tempC": 3,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-26T12:00:00+01:00",
+        "tempC": 4,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-26T13:00:00+01:00",
+        "tempC": 4,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-26T14:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-26T15:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-26T16:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-26T17:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-26T18:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 9
+      },
+      {
+        "at": "2026-12-26T19:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 10
+      },
+      {
+        "at": "2026-12-26T20:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 12
+      },
+      {
+        "at": "2026-12-26T21:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 13
+      },
+      {
+        "at": "2026-12-26T22:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 12
+      },
+      {
+        "at": "2026-12-26T23:00:00+01:00",
+        "tempC": 5,
+        "condition": "clear",
+        "precipPct": null,
+        "windKmh": 14
+      }
+    ],
+    "tips": [
+      "До 09:00 действует предупреждение IMGW первой степени: местами видимость может падать ниже 200 м. При утренней прогулке осторожнее на переходах и дорогах.",
+      "Окно для долгой прогулки — 12:00–15:00: по прогнозу MET Norway +4…+5 °C, облачно, без ожидаемых осадков. Точная вероятность осадков не указана.",
+      "Солнце зайдёт в 15:49; после заката можно снять праздничную иллюминацию, но ясное небо не обещано."
+    ],
+    "refs": [
+      "weather-met",
+      "fog-imgw"
+    ]
+  },
+  "calendar": {
+    "status": "unavailable",
+    "items": []
+  },
+  "plans": {
+    "status": "unavailable",
+    "items": []
+  },
+  "advice": [
+    {
+      "id": "exact-frame-test",
+      "title": "Проверь один кадр дважды",
+      "why": "Сравнение прямого и случайного доступа к одному времени помогает заметить зависимость позы от предыдущих шагов.",
+      "minutes": 15,
+      "kind": "growth"
+    }
+  ],
+  "quote": {
+    "text": "Выйди навстречу свету мира: пусть природа станет твоим учителем.",
+    "original": "Come forth into the light of things, / Let Nature be your teacher.",
+    "author": "Уильям Вордсворт",
+    "work": "The Tables Turned (Lyrical Ballads)",
+    "context": "Редакционный перевод. Поэт предлагает отложить книги и не забывать о знаниях, которые даёт непосредственное наблюдение природы.",
+    "refs": [
+      "wordsworth"
+    ]
+  },
+  "highlights": [
+    {
+      "section": "news",
+      "id": "klecina-new-trees",
+      "title": "113 новых деревьев на Клецине"
+    },
+    {
+      "section": "learn",
+      "id": "three-exact-frame-seek",
+      "title": "Three.js: точный кадр без дрейфа"
+    },
+    {
+      "section": "evening",
+      "id": "lunchbox-2013",
+      "title": "«Ланчбокс»: история тихой близости"
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-26",
+  "revision": "0517-b7cefe57"
+}

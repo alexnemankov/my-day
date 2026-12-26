@@ -1,0 +1,348 @@
+{
+  "sources": {
+    "lunchbox-sony": {
+      "title": "The Lunchbox: официальный фильм и трейлер",
+      "publisher": "Sony Pictures Classics",
+      "url": "https://www.sonyclassics.com/thelunchbox/home/",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00"
+    },
+    "lunchbox-press": {
+      "title": "The Lunchbox: официальный пресс-кит",
+      "publisher": "Sony Pictures Classics",
+      "url": "https://www.sonyclassics.com/thelunchbox/home/presskit/thelunchbox_presskit.pdf#page=1",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00"
+    },
+    "lunchbox-fine": {
+      "title": "The Lunchbox, рецензия Маршалла Файна",
+      "publisher": "New York Film Critics Circle",
+      "url": "https://www.nyfcc.com/2014/02/the-lunchbox-reviewed-by-marshall-fine/",
+      "kind": "review",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2014-02-25"
+    },
+    "zucchini-gkids": {
+      "title": "My Life as a Zucchini: официальный фильм",
+      "publisher": "GKIDS",
+      "url": "https://gkids.com/films/my-life-as-a-zucchini/",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00"
+    },
+    "zucchini-store": {
+      "title": "My Life as a Zucchini: официальное издание",
+      "publisher": "GKIDS",
+      "url": "https://store.gkids.com/products/my-life-as-a-zucchini-1",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00"
+    },
+    "zucchini-gray": {
+      "title": "My Life as a Zucchini, рецензия Кристофера Грея",
+      "publisher": "Slant Magazine",
+      "url": "https://www.slantmagazine.com/film/my-life-as-a-zucchini/",
+      "kind": "review",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2017-02-20"
+    },
+    "liz-eleven": {
+      "title": "Liz and the Blue Bird, официальная страница",
+      "publisher": "Eleven Arts",
+      "url": "https://www.elevenarts.net/titles/liz-and-the-blue-bird",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00"
+    },
+    "liz-review": {
+      "title": "Liz and the Blue Bird, рецензия Шона Аксмейкера",
+      "publisher": "Video Librarian",
+      "url": "https://videolibrarian.com/reviews/film/liz-and-the-blue-bird/",
+      "kind": "review",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2019-04-25"
+    },
+    "painter-autlook": {
+      "title": "The Painter and the Thief, официальный фильм",
+      "publisher": "Autlook Filmsales",
+      "url": "https://www.autlookfilms.com/films/the-painter-and-the-thief",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00"
+    },
+    "painter-sundance": {
+      "title": "Интервью с режиссёром",
+      "publisher": "Sundance Institute",
+      "url": "https://www.sundance.org/blogs/now-streaming-the-painter-and-the-thief-creates-a-portrait-of-two-lost-souls-3/",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2020-05-22"
+    },
+    "painter-neon": {
+      "title": "The Painter and the Thief, официальный прокат",
+      "publisher": "NEON",
+      "url": "https://www.neonrated.com/film/the-painter-and-the-thief",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00"
+    },
+    "painter-ide": {
+      "title": "The Painter and the Thief, рецензия Венди Айд",
+      "publisher": "The Observer / The Guardian",
+      "url": "https://www.theguardian.com/film/2020/nov/01/the-painter-and-the-thief-review-sundance-barbora-kysilkova-benjamin-ree",
+      "kind": "review",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2020-11-01"
+    },
+    "month-country-publisher": {
+      "title": "A Month in the Country: издание и обложка",
+      "publisher": "NYRB Classics",
+      "url": "https://www.nyrb.com/products/a-month-in-the-country",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00"
+    },
+    "month-country-review": {
+      "title": "A Month in the Country: рецензия",
+      "publisher": "The Observer",
+      "url": "https://www.theguardian.com/books/2010/aug/08/jl-carr-month-in-country",
+      "kind": "review",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2010-08-08"
+    },
+    "magic-fish-publisher": {
+      "title": "The Magic Fish: издание и обложка",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/602718/the-magic-fish-by-trung-le-nguyen/",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00"
+    },
+    "magic-fish-review": {
+      "title": "The Magic Fish: рецензия",
+      "publisher": "Kirkus Reviews",
+      "url": "https://www.kirkusreviews.com/book-reviews/trung-le-nguyen/the-magic-fish/?page=3",
+      "kind": "review",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2020-07-26"
+    },
+    "clouds-publisher": {
+      "title": "Go with the Clouds, North-by-Northwest, Volume 1",
+      "publisher": "Kodansha",
+      "url": "https://kodansha.us/series/go-with-the-clouds-north-by-northwest/volume-1/",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00"
+    },
+    "clouds-japan": {
+      "title": "北北西に曇と往け: первый том",
+      "publisher": "KADOKAWA",
+      "url": "https://www.kadokawa.co.jp/product/321706000806/",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00"
+    },
+    "clouds-review": {
+      "title": "Go with the Clouds: рецензия Даники Дэвидсон",
+      "publisher": "Otaku USA Magazine",
+      "url": "https://otakuusamagazine.com/go-with-the-clouds-manga-review/",
+      "kind": "review",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2019-04-16"
+    }
+  },
+  "items": [
+    {
+      "id": "lunchbox-2013",
+      "category": "film",
+      "title": "Ланчбокс",
+      "originalTitle": "The Lunchbox",
+      "year": 2013,
+      "creators": [
+        "Ритеш Батра"
+      ],
+      "genres": [
+        "Драма",
+        "Мелодрама"
+      ],
+      "minutes": 104,
+      "summary": "Случайная ошибка в системе доставки обедов Мумбаи связывает Илу, готовящую обеды для мужа, и одинокого офисного работника Сааджана. Они начинают переписываться записками в контейнере.",
+      "why": "Для спокойного послепраздничного вечера: маленькие бытовые ритуалы постепенно превращаются в историю о внимании и близости.",
+      "watchFor": "Как монтаж соединяет шумные поезда, офисную тишину и движения при упаковке еды: город становится третьим героем.",
+      "refs": [
+        "lunchbox-sony",
+        "lunchbox-press"
+      ],
+      "critics": {
+        "summary": "Маршалл Файн отмечает тонкий наблюдательный юмор и убедительную игру Иррфана Хана и Нимрат Каур.",
+        "refs": [
+          "lunchbox-fine"
+        ]
+      }
+    },
+    {
+      "id": "zucchini-2016",
+      "category": "animation",
+      "title": "Жизнь Кабачка",
+      "originalTitle": "Ma vie de Courgette / My Life as a Zucchini",
+      "year": 2016,
+      "creators": [
+        "Клод Баррас",
+        "Селин Сьямма"
+      ],
+      "genres": [
+        "Кукольная анимация",
+        "Драма"
+      ],
+      "minutes": 66,
+      "summary": "Мальчик по прозвищу Кабачок попадает в детский дом и постепенно находит общий язык с ребятами, которые тоже пережили потери.",
+      "why": "Кукольная пластика помогает говорить о трудных переживаниях без назидания; в короткой истории остаётся много нежности. Тема утраты — не совсем лёгкий детский мультфильм.",
+      "watchFor": "Огромные глаза кукол, крошечные паузы и смена поз — сколько эмоций передают без подробной мимики.",
+      "refs": [
+        "zucchini-gkids",
+        "zucchini-store"
+      ],
+      "critics": {
+        "summary": "Кристофер Грей хвалит сдержанное и нежное изображение детской травмы, не превращённой в недосказанность.",
+        "refs": [
+          "zucchini-gray"
+        ]
+      }
+    },
+    {
+      "id": "liz-blue-bird-2018",
+      "category": "anime",
+      "title": "Лиз и синяя птица",
+      "originalTitle": "Liz and the Blue Bird",
+      "year": 2018,
+      "creators": [
+        "Наоко Ямада"
+      ],
+      "genres": [
+        "Аниме",
+        "Драма",
+        "Музыка"
+      ],
+      "minutes": 90,
+      "summary": "Две подруги-музыкантки репетируют дуэт перед выпускным; героини сказки, словно отражение их отношений, оживают в отдельной линии.",
+      "why": "Очень тихое кино о дружбе и переменах, способное выразить отношения через пластику тела и звук без больших речей.",
+      "watchFor": "Как шаги, жесты рук и расстояние между героинями передают то, чего они не говорят.",
+      "refs": [
+        "liz-eleven"
+      ],
+      "critics": {
+        "summary": "Шон Аксмейкер отмечает выразительность языка тела и сказочных эпизодов, раскрывающих напряжённую дружбу.",
+        "refs": [
+          "liz-review"
+        ]
+      }
+    },
+    {
+      "id": "painter-thief-2020",
+      "category": "documentary",
+      "title": "Художница и вор",
+      "originalTitle": "The Painter and the Thief",
+      "year": 2020,
+      "creators": [
+        "Беньямин Реэ"
+      ],
+      "genres": [
+        "Документальное кино",
+        "Искусство"
+      ],
+      "minutes": 102,
+      "summary": "Чешская художница Барбора Кисилкова знакомится с человеком, похитившим две её картины, и предлагает ему позировать для портрета. Их встреча становится началом необычной дружбы.",
+      "why": "Документальное кино о том, как искусство меняет взгляд на человека; неожиданная близость без упрощённых моральных выводов.",
+      "watchFor": "Как монтаж меняет точку зрения с художницы на её модель; камера рассказывает без стандартных интервью «говорящая голова».",
+      "refs": [
+        "painter-autlook",
+        "painter-sundance",
+        "painter-neon"
+      ],
+      "critics": {
+        "summary": "Венди Айд выделяет неожиданный поворот отношений художницы и человека, прежде бывшего лишь преступником в её глазах.",
+        "refs": [
+          "painter-ide"
+        ]
+      }
+    },
+    {
+      "id": "a-month-in-the-country-1980",
+      "category": "book",
+      "title": "Месяц в деревне",
+      "originalTitle": "A Month in the Country",
+      "year": 1980,
+      "creators": [
+        "Дж. Л. Карр"
+      ],
+      "genres": [
+        "Историческая проза",
+        "Психологическая проза"
+      ],
+      "summary": "Летом 1920 года ветеран Первой мировой приезжает в йоркширскую деревню восстанавливать средневековую роспись местной церкви. Работа и неторопливое сельское лето помогают ему вновь почувствовать вкус к жизни.",
+      "why": "Небольшой роман о ручном труде, внимании к деталям и восстановлении — тихая передышка после праздничной суеты.",
+      "watchFor": "Как постепенное раскрытие фрески перекликается с переменами в самом реставраторе.",
+      "formatInfo": "160 страниц в издании NYRB Classics (2000)",
+      "critics": {
+        "summary": "Наташа Трипни в The Observer отмечает изящную сдержанность романа, точное описание ремесла и меланхолическое ощущение уходящего сельского мира.",
+        "refs": [
+          "month-country-review"
+        ]
+      },
+      "refs": [
+        "month-country-publisher"
+      ]
+    },
+    {
+      "id": "the-magic-fish-2020",
+      "category": "comic",
+      "title": "Волшебная рыба",
+      "originalTitle": "The Magic Fish",
+      "year": 2020,
+      "creators": [
+        "Трунг Ле Нгуен"
+      ],
+      "genres": [
+        "Графический роман",
+        "Семейная драма",
+        "Взросление"
+      ],
+      "summary": "Тьен читает вьетнамским родителям сказки из библиотеки, помогая им практиковать английский. Ему самому трудно найти слова для важного разговора о своей первой любви.",
+      "why": "Нежный графический роман показывает, как вымышленные истории помогают говорить о настоящих чувствах, даже когда общего словаря не хватает.",
+      "watchFor": "Три цветовые системы разграничивают настоящее, воспоминания и сказочные эпизоды; заметь, как один переход связывает их без объяснений.",
+      "formatInfo": "256 страниц, Random House Graphic, твёрдый переплёт",
+      "critics": {
+        "summary": "Kirkus Reviews подчёркивает эмоциональную теплоту семейных отношений и оригинальное цветовое кодирование временных и сказочных слоёв.",
+        "refs": [
+          "magic-fish-review"
+        ]
+      },
+      "refs": [
+        "magic-fish-publisher"
+      ]
+    },
+    {
+      "id": "go-with-clouds-1-2017",
+      "category": "manga",
+      "title": "На северо-северо-запад с облаками, том 1",
+      "originalTitle": "北北西に曇と往け / Go with the Clouds, North-by-Northwest, Volume 1",
+      "year": 2017,
+      "creators": [
+        "Аки Ириэ"
+      ],
+      "genres": [
+        "Приключения",
+        "Мистика",
+        "Детектив"
+      ],
+      "summary": "Семнадцатилетний Кэй Мияма живёт в Исландии, занимается частным сыском и умеет разговаривать с автомобилями. Обычные поиски пропавших людей и животных постепенно приводят его к загадке собственной семьи.",
+      "why": "Необычное сочетание северного роуд-муви, детектива и повседневных чудес; особенно подойдёт ценителям атмосферных пейзажей и графической композиции.",
+      "watchFor": "Бессловесные панорамы Исландии: как автор меняет размер кадров и паузы, чтобы ощущались масштаб и ветер.",
+      "formatInfo": "Том 1, 240 страниц; англоязычное печатное издание Vertical, 2019",
+      "critics": {
+        "summary": "Даника Дэвидсон в Otaku USA хвалит рисунок, кинематографическую разбивку страниц и смену медленного созерцательного темпа на более напряжённый.",
+        "refs": [
+          "clouds-review"
+        ]
+      },
+      "refs": [
+        "clouds-publisher",
+        "clouds-japan"
+      ]
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-26",
+  "revision": "0517-b7cefe57"
+}

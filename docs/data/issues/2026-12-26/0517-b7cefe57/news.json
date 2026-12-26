@@ -1,0 +1,261 @@
+{
+  "sources": {
+    "klecina-trees": {
+      "title": "Посадки на Клецине у ал. Карконоской",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/zielony-wroclaw/na-klecinie-przy-al-karkonoskiej-bedzie-roslo-ponad-100-drzew",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2026-12-25T10:00:00+01:00"
+    },
+    "orlen-plock-solar": {
+      "title": "ORLEN: консорциум построит солнечную станцию для НПЗ в Плоцке",
+      "publisher": "ORLEN",
+      "url": "https://www.orlen.pl/pl/o-firmie/media/komunikaty-prasowe/biezace/2026/Grudzien_2026/ORLEN-stawia-na-polskie-firmy-Krajowe-konsorcjum-zbuduje-farme-fotowoltaiczna-dla-plockiej-rafinerii",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2026-12-23"
+    },
+    "who-kenya-ebola": {
+      "title": "Кения завершила 42 дня без новых случаев Эболы",
+      "publisher": "WHO Regional Office for Africa",
+      "url": "https://www.afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2026-12-23"
+    },
+    "kenya-health-ebola": {
+      "title": "Кения официально объявила о завершении вспышки",
+      "publisher": "Ministry of Health Kenya",
+      "url": "https://www.health.go.ke/kenya-officially-declares-end-ebola-bundibugyo-outbreak",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2026-12-23"
+    },
+    "openai-sound-card": {
+      "title": "Sound: описание возможностей и оценок безопасности",
+      "publisher": "OpenAI",
+      "url": "https://deploymentsafety.openai.com/sound",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2026-12-23"
+    },
+    "openai-sound-notes": {
+      "title": "ChatGPT release notes: Sound",
+      "publisher": "OpenAI",
+      "url": "https://help-lb.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2026-12-23"
+    },
+    "meshroom-release": {
+      "title": "Meshroom v2026.1.0: релиз",
+      "publisher": "AliceVision",
+      "url": "https://github.com/alicevision/Meshroom/releases/tag/v2026.1.0",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2026-12-24"
+    },
+    "alicevision-release": {
+      "title": "AliceVision v3.4.0: релиз",
+      "publisher": "AliceVision",
+      "url": "https://github.com/alicevision/AliceVision/releases/tag/v3.4.0",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2026-12-24"
+    },
+    "videodraft-052": {
+      "title": "VideoDraft CLI Changelog 0.52.0",
+      "publisher": "VideoDraft",
+      "url": "https://github.com/videodraft-ai/cli/blob/main/CHANGELOG.md",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2026-12-24"
+    },
+    "lumi-studio": {
+      "title": "Lumi: A Cat in the Mist, официальная страница игры",
+      "publisher": "Commando Panda",
+      "url": "https://commandopanda.com/lumi-a-cat-in-the-mist/",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00"
+    },
+    "lumi-launch": {
+      "title": "Объявление разработчика о выходе игры",
+      "publisher": "SteamDB",
+      "url": "https://steamdb.info/patchnotes/27638467/",
+      "kind": "report",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2026-12-25"
+    },
+    "watacen-pv1": {
+      "title": "Promise Me the Spotlight: первый проморолик",
+      "publisher": "Официальный сайт аниме",
+      "url": "https://www.watacen-anime.com/news/30328",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2026-12-25"
+    },
+    "netflix-dec25-week": {
+      "title": "Премьеры Netflix с 25 декабря: календарь недели",
+      "publisher": "Netflix Tudum",
+      "url": "https://www.netflix.com/tudum/articles/what-to-watch-on-netflix-december-25-2026",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2026-12-25"
+    }
+  },
+  "items": [
+    {
+      "id": "klecina-new-trees",
+      "category": "wroclaw",
+      "title": "На Клецине высаживают 113 деревьев",
+      "summary": "25 декабря город сообщил: у ал. Карконоской, рядом с границей гмины Кобежице, продолжается посадка 113 деревьев. Около 70 уже высажены.",
+      "why": "Новые деревья должны создать зелёный пояс вдоль дороги, давать тень и помогать озеленять городскую среду.",
+      "detail": "Выбраны пять видов, включая дубы, ликвидамбары, полевые клёны, яблони и черешни. По данным городского портала, всего Wrocławskie Inwestycje в 2026 году уже высадили более тысячи деревьев. Точная дата завершения работ на Клецине не объявлена.",
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-25",
+      "refs": [
+        "klecina-trees"
+      ],
+      "image": {
+        "alt": "Условная схема озеленения вдоль дороги на Клецине: из 113 запланированных деревьев около 70 уже высажено. Не карта мест посадки.",
+        "width": 960,
+        "height": 408,
+        "variants": [
+          {
+            "src": "assets/media/553cd9043c1fa570f54a75e661e9f58c23f23c73e07f04ceb4220e46d49d4c7e/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/553cd9043c1fa570f54a75e661e9f58c23f23c73e07f04ceb4220e46d49d4c7e/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "sourceUrl": "https://www.wroclaw.pl/zielony-wroclaw/na-klecinie-przy-al-karkonoskiej-bedzie-roslo-ponad-100-drzew",
+        "credit": "Оригинальная редакционная схема по данным Wrocławskie Inwestycje, не карта."
+      }
+    },
+    {
+      "id": "orlen-plock-solar-2026",
+      "category": "poland",
+      "title": "ORLEN выбрал подрядчиков солнечной станции для НПЗ в Плоцке",
+      "summary": "23 декабря ORLEN объявил о выборе польского консорциума из четырёх компаний для строительства солнечной станции PV Płock Theta мощностью 40,84 МВтп в гмине Стара-Бяла. Ожидается около 42,5 ГВт·ч в год, вся энергия будет направляться на НПЗ.",
+      "why": "Пример промышленной декарбонизации: стройка запланирована на начало 2027-го, запуск — на вторую половину 2028-го.",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23",
+      "refs": [
+        "orlen-plock-solar"
+      ]
+    },
+    {
+      "id": "kenya-ebola-end",
+      "category": "world",
+      "title": "Кения объявила о завершении вспышки Эболы",
+      "summary": "23 декабря власти Кении официально объявили о завершении вспышки болезни, вызванной вирусом Бундибугио: после выписки последнего пациента прошло 42 дня без новых подтверждённых случаев. Усиленный эпиднадзор сохранится ещё 90 дней.",
+      "why": "ВОЗ подчёркивает: вспышка закончилась в Кении, но не во всём регионе.",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23",
+      "refs": [
+        "who-kenya-ebola",
+        "kenya-health-ebola"
+      ]
+    },
+    {
+      "id": "chatgpt-sound-2026-12-23",
+      "category": "ai",
+      "title": "ChatGPT и Codex научились генерировать звук",
+      "summary": "23 декабря OpenAI объявила о поэтапном запуске генерации звуковых эффектов, атмосферы, инструментальной музыки и озвучки по текстовому описанию на платных тарифах в веб-версии и настольном приложении. Через API функция пока недоступна.",
+      "why": "Можно собирать звуковую дорожку для ролика или анимации, задавая моменты появления звуков.",
+      "eventDate": "2026-12-23",
+      "publishedAt": "2026-12-23",
+      "refs": [
+        "openai-sound-card",
+        "openai-sound-notes"
+      ]
+    },
+    {
+      "id": "meshroom-2026-1",
+      "category": "3d",
+      "title": "Meshroom 2026.1 и AliceVision 3.4 обновили 3D-пайплайн",
+      "summary": "Оба релиза вышли 24 декабря. Meshroom получил интерактивный PBR-просмотрщик, настраиваемые панели и менеджер плагинов; AliceVision теперь сохраняет данные сцены по умолчанию в USD, улучшает повторяемость реконструкции и добавляет LiDAR-пайплайн.",
+      "why": "Удобнее переносить результаты фотограмметрии в другие 3D-инструменты и проверять геометрию прямо в рабочем процессе.",
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24",
+      "refs": [
+        "meshroom-release",
+        "alicevision-release"
+      ]
+    },
+    {
+      "id": "videodraft-052",
+      "category": "motion",
+      "title": "VideoDraft добавил более доступный режим Seedance",
+      "summary": "24 декабря вышли CLI 0.52.0 и соответствующее обновление серверной части. Seedance 2.6 Flash поддерживает 4–30 секунд, 480p–1080p и видео с референсами или начальным и конечным кадрами.",
+      "why": "Удобно для итерации чернового движения перед финальным рендером; 4K для Flash не заявлен.",
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24",
+      "refs": [
+        "videodraft-052"
+      ]
+    },
+    {
+      "category": "stock_video",
+      "status": "no_update",
+      "reason": "Не найдено новых подтверждённых правил загрузки или выплат для авторов Adobe Stock, Shutterstock и Pond5 за праздничные дни."
+    },
+    {
+      "id": "lumi-cat-mist-launch",
+      "category": "games",
+      "title": "Lumi: A Cat in the Mist вышла в Steam",
+      "summary": "25 декабря Commando Panda выпустила одиночное приключение о кошке, исследующей заброшенный остров, избегающей призраков и решающей загадки в поисках пропавшей хозяйки.",
+      "why": "Небольшое атмосферное приключение с необычным взглядом на историю о памяти и утрате.",
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-25",
+      "refs": [
+        "lumi-studio",
+        "lumi-launch"
+      ]
+    },
+    {
+      "id": "promise-me-spotlight-pv1",
+      "category": "anime",
+      "title": "Первый трейлер Promise Me the Spotlight",
+      "summary": "25 декабря создатели опубликовали первый проморолик экранизации манги Дзюна Вакацуки. История о непопулярной участнице айдол-группы и её единственном верном фанате; трейлер знакомит со взаимоотношениями трёх главных персонажей. Дата премьеры пока не объявлена.",
+      "why": "Новый романтический сериал о закулисье музыкальной индустрии.",
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-25",
+      "refs": [
+        "watacen-pv1"
+      ]
+    },
+    {
+      "id": "mission-cross-2-premiere",
+      "category": "cinema",
+      "title": "Netflix выпустил корейский боевик Mission: Cross 2",
+      "summary": "25 декабря на Netflix стартовала вторая часть приключений супружеской пары оперативников. На этот раз расследование связано с угрозой корейским культурным ценностям.",
+      "why": "Новинка праздничной недели для зрителей, которым нравится лёгкое сочетание экшена и комедии. Региональная доступность может отличаться.",
+      "eventDate": "2026-12-25",
+      "publishedAt": "2026-12-25",
+      "refs": [
+        "netflix-dec25-week"
+      ]
+    },
+    {
+      "id": "are-murders-s2",
+      "category": "series",
+      "title": "27 декабря ожидается второй сезон The Åre Murders",
+      "summary": "В праздничном календаре Netflix, опубликованном 25 декабря, подтверждён выход второго сезона скандинавского детектива на 27 декабря. Ханна и Даниэль расследуют смерть предпринимательницы спустя год после событий первого сезона.",
+      "why": "Зимний nordic noir для тех, кому нравятся мрачные пейзажи и расследования; доступность в регионе следует проверять.",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-25",
+      "refs": [
+        "netflix-dec25-week"
+      ]
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-26",
+  "revision": "0517-b7cefe57"
+}

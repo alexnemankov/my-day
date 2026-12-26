@@ -1,0 +1,44 @@
+{
+  "sources": {
+    "market-reopen": {
+      "title": "Работа рождественской ярмарки после перерыва",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/dla-mieszkanca/jarmark-napedza-gastronomie-przy-wroclawskim-rynku-lokale-pekaja-w-szwach",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00",
+      "publishedAt": "2026-12-22"
+    },
+    "old-town-walk": {
+      "title": "Прогулка с гидом: переулки, улицы и история города",
+      "publisher": "Wrocław.pl / Wrocław GO",
+      "url": "https://www.wroclaw.pl/go/wydarzenia/sport-i-rekreacja/1421757-spacer-z-przewodnikiem-zaulki-uliczki-arterie-jak-zmienialo-sie-miasto",
+      "kind": "primary",
+      "checkedAt": "2026-12-26T05:16:00+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "market-reopens-26",
+      "category": "local",
+      "title": "Рождественская ярмарка возвращается в 13:00",
+      "summary": "После рождественского перерыва ярмарка во Вроцлаве вновь открывается 26 декабря в 13:00. Обычный конец работы — 21:00.",
+      "why": "Повод выйти на праздничную Рыночную площадь, особенно к началу работы ярмарки или после заката.",
+      "refs": [
+        "market-reopen"
+      ]
+    },
+    {
+      "id": "old-town-alleys-26",
+      "category": "local",
+      "title": "Переулки Старого города с гидом",
+      "summary": "26 декабря в 13:00 запланирована прогулка от Plac Solny со стороны Zaułek Solny. Цена — 50 zł наличными, группа до 15 человек; нужна предварительная запись, наличие мест не подтверждено.",
+      "why": "Можно увидеть, как уличная сеть и архитектура Вроцлава менялись с течением времени. Перед выходом проверь запись у организатора.",
+      "refs": [
+        "old-town-walk"
+      ]
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-26",
+  "revision": "0517-b7cefe57"
+}

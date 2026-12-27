@@ -1,0 +1,197 @@
+{
+  "sources": {
+    "mdn-composite": {
+      "title": "CanvasRenderingContext2D: globalCompositeOperation",
+      "publisher": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/globalCompositeOperation",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:14:36+01:00"
+    },
+    "mdn-clip": {
+      "title": "Compositing and clipping",
+      "publisher": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Compositing",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:14:36+01:00"
+    },
+    "wsjp-contrast": {
+      "title": "w przeciwieństwie do",
+      "publisher": "Wielki słownik języka polskiego PAN",
+      "url": "https://wsjp.pl/haslo/podglad/46373/w-przeciwienstwie-do",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:14:36+01:00"
+    },
+    "bc-ellipsis": {
+      "title": "C1: Ellipsis",
+      "publisher": "British Council LearnEnglish",
+      "url": "https://learnenglish.britishcouncil.org/grammar/c1-grammar/ellipsis",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:14:36+01:00"
+    },
+    "irodori-suki": {
+      "title": "Irodori Starter, Lesson 5",
+      "publisher": "The Japan Foundation",
+      "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L05_au.pdf#page=24",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:14:36+01:00"
+    }
+  },
+  "course": {
+    "category": "course",
+    "id": "canvas-print-knockout",
+    "title": "Canvas: настоящая потёртость на прозрачном принте",
+    "summary": "Вырезаем процедурные пятна через destination-out, не рисуя их цветом ткани.",
+    "why": "Одинаковый PNG будет работать на светлой и тёмной ткани, а из одной маски можно получать воспроизводимые варианты потёртости.",
+    "refs": [
+      "mdn-composite",
+      "mdn-clip"
+    ],
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/globalCompositeOperation",
+    "language": "Документация на английском, упражнение на русском",
+    "level": "Средний–продвинутый: Canvas 2D и процедурная графика",
+    "minutes": 40,
+    "outcome": "Оригинальный прозрачный PNG 1200×1600 с воспроизводимой фактурой и двумя контрастными превью для проверки альфа-канала.",
+    "exercise": "Создай чистый Canvas 1200×1600. Нарисуй собственную крупную двухцветную эмблему в source-over, оставив не менее 80 px до края. На отдельном прозрачном холсте нарисуй 300 небольших непрозрачных эллипсов и коротких царапин со случайным наклоном, используя фиксированный seed. Добавь контрольное пятно внутри непрозрачной области эмблемы и оставь рядом чистое место без пятен. Сохрани состояние основного контекста, включи destination-out и выполни drawImage(mask,0,0), затем restore(). Проверь в getImageData(x,y,1,1).data[3], что центр контрольного вырезанного пятна имеет alpha=0, а неповреждённая область и непрозрачная краска — alpha=255. Сохрани PNG без фона через toBlob(). Сравни его на кремовой и тёмно-синей подложках, не включая эти фоны в экспорт.",
+    "detail": "Маска вычитает альфа-канал только там, где пересекается с рисунком; полупрозрачные кисти дают частичное ослабление. Для чистого печатного контура не применяй маску к отдельному слою обводки; при необходимости добавь его в source-over после вычитания. Контролируй минимальный размер отверстий на масштабе предполагаемой печати. Документация бесплатна, регистрация не нужна.",
+    "image": {
+      "alt": "Два одинаковых принта: окрашенные пятна и настоящие прозрачные отверстия после destination-out.",
+      "width": 960,
+      "height": 408,
+      "variants": [
+        {
+          "src": "assets/media/670e241d0ebf2b057ac9e23173aa4ca461a4864bfba17a9d9aea68f0d279b92f/480.webp",
+          "width": 480,
+          "type": "image/webp"
+        },
+        {
+          "src": "assets/media/670e241d0ebf2b057ac9e23173aa4ca461a4864bfba17a9d9aea68f0d279b92f/960.webp",
+          "width": 960,
+          "type": "image/webp"
+        }
+      ],
+      "sourceUrl": "https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/globalCompositeOperation",
+      "credit": "Оригинальная редакционная схема композиции Canvas."
+    }
+  },
+  "lessons": [
+    {
+      "id": "pl-w-przeciwienstwie-do",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A2–B1",
+      "title": "W przeciwieństwie do — в отличие от",
+      "story": "Сравни две вещи или условия, когда одно отличается от другого.",
+      "words": [
+        {
+          "term": "w przeciwieństwie do",
+          "translation": "в отличие от"
+        },
+        {
+          "term": "poprzedni",
+          "translation": "предыдущий"
+        },
+        {
+          "term": "wersja",
+          "translation": "версия"
+        },
+        {
+          "term": "czytelny",
+          "translation": "читаемый"
+        },
+        {
+          "term": "zachować",
+          "translation": "сохранить"
+        }
+      ],
+      "rule": "W przeciwieństwie do + родительный падеж (kogo? czego?): wersja → wersji, poprzedni model → poprzedniego modelu. Сравнение должно быть между однотипными вещами.",
+      "dialogue": [
+        "Czy nowy projekt jest już gotowy? — Новый проект уже готов?",
+        "Tak. W przeciwieństwie do poprzedniej wersji ma czytelny napis. — Да. В отличие от предыдущей версии у него читаемая надпись."
+      ],
+      "exercise": "Поставь нужную форму: W przeciwieństwie do (stary projekt) ten ma prosty kształt. Повторение: W ciągu (dzień) dam znać.",
+      "answer": "W przeciwieństwie do starego projektu ten ma prosty kształt. W ciągu dnia dam znać.",
+      "refs": [
+        "wsjp-contrast"
+      ]
+    },
+    {
+      "id": "en-ellipsis",
+      "track": "en",
+      "language": "Английский",
+      "level": "C1",
+      "title": "Ellipsis — не повторять понятное из контекста",
+      "story": "Сделай английское обсуждение правок короче, убирая уже известную часть сказуемого.",
+      "words": [
+        {
+          "term": "to refine",
+          "translation": "доработать"
+        },
+        {
+          "term": "to retain",
+          "translation": "сохранить"
+        },
+        {
+          "term": "to revise",
+          "translation": "пересмотреть, исправить"
+        },
+        {
+          "term": "draft",
+          "translation": "черновая версия"
+        }
+      ],
+      "rule": "Если действие уже понятно, после to, вспомогательного или модального глагола можно не повторять его: We planned to refine the model, but didn't have time to. I checked the first draft; she hasn't. В английском не нужно повторять всю глагольную группу.",
+      "dialogue": [
+        "Have you checked the new lighting setup?",
+        "Not yet, but I will. I did check the camera framing."
+      ],
+      "exercise": "Убери повтор: I wanted to revise the preview, but I didn't have time to revise the preview. I can render the final scene, but my colleague can't render the final scene.",
+      "answer": "I wanted to revise the preview, but I didn't have time to. I can render the final scene, but my colleague can't.",
+      "refs": [
+        "bc-ellipsis"
+      ]
+    },
+    {
+      "id": "ja-suki-desu",
+      "track": "discovery",
+      "language": "Японский",
+      "level": "A0",
+      "title": "〜が好きです — что мне нравится",
+      "story": "На вопрос о любимой еде ответь одной короткой вежливой фразой.",
+      "words": [
+        {
+          "term": "好き (suki)",
+          "translation": "нравится"
+        },
+        {
+          "term": "カレー (karē)",
+          "translation": "карри"
+        },
+        {
+          "term": "ラーメン (rāmen)",
+          "translation": "рамэн"
+        },
+        {
+          "term": "何 (nani)",
+          "translation": "что"
+        },
+        {
+          "term": "私 (watashi)",
+          "translation": "я"
+        }
+      ],
+      "rule": "Положительная фраза: название предмета + が (ga) + 好きです (suki desu). Для вопроса добавь か (ka): 何が好きですか？ — Что вам нравится? Если человек уже понятен из контекста, 私は можно опустить.",
+      "dialogue": [
+        "何が好きですか？ (Nani ga suki desu ka?) — Что вам нравится?",
+        "カレーが好きです。 (Karē ga suki desu.) — Мне нравится карри."
+      ],
+      "exercise": "Скажи вежливо «Мне нравится рамэн», используя ラーメン (rāmen).",
+      "answer": "ラーメンが好きです。 (Rāmen ga suki desu.)",
+      "refs": [
+        "irodori-suki"
+      ]
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-27",
+  "revision": "0517-45e4aa22"
+}

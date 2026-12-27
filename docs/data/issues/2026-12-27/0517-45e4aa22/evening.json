@@ -1,0 +1,382 @@
+{
+  "sources": {
+    "station-miramax": {
+      "title": "Станционный смотритель: официальный фильм и трейлер",
+      "publisher": "Miramax",
+      "url": "https://www.miramax.com/movie/the-station-agent/",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:14:00+01:00"
+    },
+    "station-san-sebastian": {
+      "title": "The Station Agent: фестивальный каталог и хронометраж",
+      "publisher": "San Sebastián Film Festival",
+      "url": "https://www.sansebastianfestival.com/2003/sections_and_films/official_section/7/510014/in",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:14:00+01:00"
+    },
+    "station-french": {
+      "title": "The Station Agent: рецензия Филипа Френча",
+      "publisher": "The Observer",
+      "url": "https://www.theguardian.com/theobserver/2004/mar/28/features.review37",
+      "kind": "review",
+      "checkedAt": "2026-12-27T05:14:00+01:00",
+      "publishedAt": "2004-03-28"
+    },
+    "triplets-sony": {
+      "title": "Трио из Бельвилля: официальный постер и фильм",
+      "publisher": "Sony Pictures Entertainment",
+      "url": "https://www.sonypictures.com/movies/thetripletsofbelleville",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:14:00+01:00"
+    },
+    "triplets-press": {
+      "title": "Трио из Бельвилля: пресс-кит и интервью режиссёра",
+      "publisher": "Sony Pictures Classics",
+      "url": "https://www.sonyclassics.com/triplets/triplets_presskit.pdf#page=1",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:14:00+01:00"
+    },
+    "triplets-turan": {
+      "title": "Трио из Бельвилля: рецензия Кеннета Турана",
+      "publisher": "Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2003-nov-26-et-triplets26-story.html",
+      "kind": "review",
+      "checkedAt": "2026-12-27T05:14:00+01:00",
+      "publishedAt": "2003-11-26"
+    },
+    "momo-gkids": {
+      "title": "Письмо для Момо: официальный фильм и трейлер",
+      "publisher": "GKIDS",
+      "url": "https://gkids.com/films/a-letter-to-momo/",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:14:00+01:00"
+    },
+    "momo-poster": {
+      "title": "A Letter to Momo: официальный постер и кадры, стр. 2–3",
+      "publisher": "GKIDS",
+      "url": "https://cataloguepdfs.s3.us-west-2.amazonaws.com/GKIDS_Airline_Avails_2024-03-29_Update-compressed.pdf#page=2",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:14:00+01:00"
+    },
+    "momo-turan": {
+      "title": "A Letter to Momo: рецензия Кеннета Турана",
+      "publisher": "Los Angeles Times",
+      "url": "https://www.latimes.com/entertainment/movies/la-et-mn-letter-to-momo-review-20140829-column.html",
+      "kind": "review",
+      "checkedAt": "2026-12-27T05:14:00+01:00",
+      "publishedAt": "2014-08-29"
+    },
+    "vermeer-sony": {
+      "title": "Вермеер Тима: официальный фильм и галерея",
+      "publisher": "Sony Pictures Classics",
+      "url": "https://www.sonyclassics.com/timsvermeer/",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:14:00+01:00"
+    },
+    "vermeer-lincoln": {
+      "title": "Tim’s Vermeer: программа показа",
+      "publisher": "Film at Lincoln Center",
+      "url": "https://www.filmlinc.org/films/teller-tims-vermeer/",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:14:00+01:00"
+    },
+    "vermeer-kermode": {
+      "title": "Вермеер Тима: рецензия Марка Кермоуда",
+      "publisher": "The Observer",
+      "url": "https://www.theguardian.com/film/2014/jan/19/tims-vermeer-review-mark-kermode",
+      "kind": "review",
+      "checkedAt": "2026-12-27T05:14:00+01:00",
+      "publishedAt": "2014-01-19"
+    },
+    "tea-publisher": {
+      "title": "The Book of Tea: издание Penguin Classics и обложка",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/308458/the-book-of-tea-by-kakuzo-okakura/",
+      "checkedAt": "2026-12-27T05:17:05+01:00",
+      "kind": "primary"
+    },
+    "tea-text": {
+      "title": "The Book of Tea: полный текст издания 1906 года",
+      "publisher": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Book_of_Tea",
+      "checkedAt": "2026-12-27T05:17:05+01:00",
+      "kind": "primary"
+    },
+    "tea-scan": {
+      "title": "The Book of Tea: скан 1906 года, Public Domain Mark",
+      "publisher": "Wikimedia Commons / Internet Archive",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Book_of_Tea.djvu",
+      "checkedAt": "2026-12-27T05:17:05+01:00",
+      "kind": "primary"
+    },
+    "tea-title-page": {
+      "title": "The Book of Tea: титульная страница 1906 года",
+      "publisher": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/Page:The_Book_of_Tea.djvu/9",
+      "checkedAt": "2026-12-27T05:17:05+01:00",
+      "kind": "primary"
+    },
+    "tea-review": {
+      "title": "The Book of Tea: рецензия",
+      "publisher": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/culture/2015/11/07/books/book-reviews/book-tea-transcendent-view-life-art-japan/",
+      "checkedAt": "2026-12-27T05:17:05+01:00",
+      "kind": "review",
+      "publishedAt": "2015-11-07"
+    },
+    "nao-publisher": {
+      "title": "The Nao of Brown: издание, обложка и отрывок",
+      "publisher": "SelfMadeHero",
+      "url": "https://www.selfmadehero.com/books/the-nao-of-brown",
+      "checkedAt": "2026-12-27T05:17:05+01:00",
+      "kind": "primary"
+    },
+    "nao-review": {
+      "title": "The Nao of Brown: рецензия",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/2012/dec/30/nao-of-brown-glyn-dillon-review",
+      "checkedAt": "2026-12-27T05:17:05+01:00",
+      "kind": "review",
+      "publishedAt": "2012-12-30"
+    },
+    "blank-canvas-publisher": {
+      "title": "Blank Canvas: My So-Called Artist’s Journey, Vol. 1: издание и обложка",
+      "publisher": "Seven Seas Entertainment",
+      "url": "https://sevenseasentertainment.com/books/blank-canvas-my-so-called-artists-journey-kakukaku-shikajika-vol-1/",
+      "checkedAt": "2026-12-27T05:17:05+01:00",
+      "kind": "primary"
+    },
+    "blank-canvas-review": {
+      "title": "Blank Canvas, Vol. 1: рецензия",
+      "publisher": "No Flying No Tights",
+      "url": "https://noflyingnotights.com/blog/2019/06/27/blank-canvas-my-so-called-artists-journey-vol-1/",
+      "checkedAt": "2026-12-27T05:17:05+01:00",
+      "kind": "review",
+      "publishedAt": "2019-06-27"
+    }
+  },
+  "items": [
+    {
+      "id": "station-agent-2003",
+      "category": "film",
+      "title": "Станционный смотритель",
+      "originalTitle": "The Station Agent",
+      "year": 2003,
+      "creators": [
+        "Том Маккарти"
+      ],
+      "genres": [
+        "Драма",
+        "Комедия"
+      ],
+      "minutes": 88,
+      "summary": "Любитель поездов Фин наследует заброшенную станцию и переезжает туда ради уединения. Но его новые соседи, художница Оливия и разговорчивый Джо, постепенно меняют привычный уклад.",
+      "why": "Негромкое, местами смешное кино о дружбе, которая рождается сама собой, без торжественных признаний.",
+      "watchFor": "Как разговорчивость Джо оттеняет редкие, очень точные реплики Фина; иногда важнее общая пауза, чем диалог.",
+      "refs": [
+        "station-miramax",
+        "station-san-sebastian"
+      ],
+      "critics": {
+        "summary": "Филип Френч отмечает правдивость маленьких повседневных событий и сдержанную игру Питера Динклэйджа.",
+        "refs": [
+          "station-french"
+        ]
+      }
+    },
+    {
+      "id": "triplets-belleville-2003",
+      "category": "animation",
+      "title": "Трио из Бельвилля",
+      "originalTitle": "Les Triplettes de Belleville / The Triplets of Belleville",
+      "year": 2003,
+      "creators": [
+        "Сильвен Шоме"
+      ],
+      "genres": [
+        "Рисованная анимация",
+        "Комедия",
+        "Гротеск"
+      ],
+      "minutes": 80,
+      "summary": "Когда велосипедист Шампион исчезает во время гонки, его бабушка и верный пёс Бруно отправляются на поиски в город Бельвилль. Там им помогает эксцентричное трио бывших звёзд эстрады.",
+      "why": "Почти бессловесная комедия с французским визуальным юмором и джазовым ритмом. Отличный пример того, как один силуэт передаёт характер; местами довольно мрачная сатира.",
+      "watchFor": "Контраст тонких фигур и огромных геометричных силуэтов, а также движение колёс и машин: режиссёр деликатно встроил 3D в рисованную анимацию.",
+      "refs": [
+        "triplets-sony",
+        "triplets-press"
+      ],
+      "critics": {
+        "summary": "Кеннет Туран выделяет самостоятельный графический язык фильма и выразительность жестов, благодаря которым диалоги почти не нужны.",
+        "refs": [
+          "triplets-turan"
+        ]
+      }
+    },
+    {
+      "id": "letter-momo-2011",
+      "category": "anime",
+      "title": "Письмо для Момо",
+      "originalTitle": "ももへの手紙 / A Letter to Momo",
+      "year": 2011,
+      "creators": [
+        "Хироюки Окиура"
+      ],
+      "genres": [
+        "Аниме",
+        "Фэнтези",
+        "Семейная драма"
+      ],
+      "minutes": 120,
+      "summary": "После смерти отца Момо вместе с матерью переезжает на небольшой японский остров. На чердаке она встречает трёх непоседливых ёкаев, которые превращают тихую жизнь острова в череду странных происшествий.",
+      "why": "История о взрослении и утрате неожиданно сочетает традиционные японские предания с хулиганской комедией.",
+      "watchFor": "Тонкую штриховку и свет на террасах и синтоистских святилищах; почти фотографическое пространство контрастирует с гротескной пластикой ёкаев.",
+      "refs": [
+        "momo-gkids",
+        "momo-poster"
+      ],
+      "critics": {
+        "summary": "Кеннет Туран хвалит выразительность рисованных пейзажей и способность фильма сочетать нелепую комедию с искренней печалью.",
+        "refs": [
+          "momo-turan"
+        ]
+      }
+    },
+    {
+      "id": "tims-vermeer-2013",
+      "category": "documentary",
+      "title": "Вермеер Тима",
+      "originalTitle": "Tim’s Vermeer",
+      "year": 2013,
+      "creators": [
+        "Теллер"
+      ],
+      "genres": [
+        "Документальное кино",
+        "Искусство",
+        "Оптика"
+      ],
+      "minutes": 80,
+      "summary": "Изобретатель Тим Дженисон воссоздаёт обстановку картины Вермеера «Урок музыки» и экспериментирует с оптическими приборами, пытаясь проверить гипотезу о технике живописца.",
+      "why": "Увлекательный эксперимент на границе искусства, инженерии и наблюдения. Это проверка одной гипотезы, а не окончательное доказательство того, как работал Вермеер.",
+      "watchFor": "Как точное расположение предметов и зеркал превращает свет и перспективу в измеримые величины.",
+      "refs": [
+        "vermeer-sony",
+        "vermeer-lincoln"
+      ],
+      "critics": {
+        "summary": "Марк Кермоуд выделяет увлекательное соединение художественного и научного подходов в реконструкции Дженисона.",
+        "refs": [
+          "vermeer-kermode"
+        ]
+      }
+    },
+    {
+      "id": "book-of-tea-1906",
+      "category": "book",
+      "title": "Книга чая",
+      "originalTitle": "The Book of Tea",
+      "year": 1906,
+      "creators": [
+        "Окакура Какудзо"
+      ],
+      "genres": [
+        "Эссе",
+        "Японская эстетика"
+      ],
+      "summary": "В эссе 1906 года японский искусствовед объясняет философию чайной церемонии через архитектуру, цветы, искусство и повседневные ритуалы.",
+      "why": "Подходит для неторопливого воскресного чтения; помогает понять, как простые предметы и пустое пространство становятся выразительными.",
+      "watchFor": "В главе о чайной комнате обрати внимание, как намеренная асимметрия и незаполненные участки оставляют место воображению.",
+      "formatInfo": "128 страниц в издании Penguin Classics (2010)",
+      "refs": [
+        "tea-publisher",
+        "tea-text",
+        "tea-scan",
+        "tea-title-page"
+      ],
+      "critics": {
+        "summary": "Рецензия The Japan Times рассматривает эссе не как справочник о чае, а как целостное размышление о жизни, искусстве и природе.",
+        "refs": [
+          "tea-review"
+        ]
+      },
+      "image": {
+        "alt": "Титульный лист книги The Book of Tea Окакуры Какудзо, издание 1906 года на кремовой бумаге",
+        "width": 960,
+        "height": 1632,
+        "variants": [
+          {
+            "src": "assets/media/809b010cd7d6a4b349bec23779f1de3b7b6d92d5e94573ec7838573804e0e454/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/809b010cd7d6a4b349bec23779f1de3b7b6d92d5e94573ec7838573804e0e454/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "credit": "Окакура Какудзо. The Book of Tea, G. P. Putnam’s Sons, 1906, титульная страница; скан Internet Archive / Wikimedia Commons. Уменьшено и преобразовано в WebP без кадрирования. Public Domain Mark 1.0.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Book_of_Tea.djvu"
+      }
+    },
+    {
+      "id": "nao-of-brown-2012",
+      "category": "comic",
+      "title": "Дао Нао",
+      "originalTitle": "The Nao of Brown",
+      "year": 2012,
+      "creators": [
+        "Глин Диллон"
+      ],
+      "genres": [
+        "Графический роман",
+        "Психологическая драма"
+      ],
+      "summary": "Лондонская иллюстраторка Нао работает в магазине дизайнерских игрушек, пытается найти своё место в жизни и справиться с навязчивыми мыслями.",
+      "why": "Тонкая история о границах контроля и самоощущении, с выразительной акварельной графикой; затрагивает непростую тему ОКР.",
+      "watchFor": "Как прозрачные акварельные городские пейзажи сменяются более плотными цветными интерьерами и иначе нарисованными сказочными эпизодами.",
+      "formatInfo": "216 страниц, цветное издание SelfMadeHero",
+      "refs": [
+        "nao-publisher"
+      ],
+      "critics": {
+        "summary": "Рецензия The Guardian отмечает выразительность мимики героини и разнообразие визуальных техник, позволяющих показать её внутренний мир.",
+        "refs": [
+          "nao-review"
+        ]
+      }
+    },
+    {
+      "id": "blank-canvas-1-2019",
+      "category": "manga",
+      "title": "Чистый холст, том 1",
+      "originalTitle": "かくかくしかじか / Blank Canvas: My So-Called Artist’s Journey, Vol. 1",
+      "year": 2019,
+      "creators": [
+        "Акико Хигасимура"
+      ],
+      "genres": [
+        "Автобиография",
+        "Взросление",
+        "Искусство"
+      ],
+      "summary": "Школьница Акико мечтает рисовать мангу и записывается на художественные занятия, но знакомство с необычным строгим преподавателем переворачивает её представления о таланте.",
+      "why": "Смешная и честная история становления художницы, где самоуверенность сталкивается с необходимостью практики.",
+      "watchFor": "Как эмоциональные зарисовки школьных событий чередуются с точными рисунками художественных инструментов и голосом взрослой рассказчицы.",
+      "formatInfo": "Том 1, 156 страниц; англоязычное издание Seven Seas (2019)",
+      "refs": [
+        "blank-canvas-publisher"
+      ],
+      "critics": {
+        "summary": "Обозреватель Томас отмечает самоиронию автора и убедительный контраст между подростковым взглядом и взрослым осмыслением своего опыта.",
+        "refs": [
+          "blank-canvas-review"
+        ]
+      }
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-27",
+  "revision": "0517-45e4aa22"
+}

@@ -1,0 +1,67 @@
+{
+  "sources": {
+    "mpk-holiday": {
+      "title": "Праздничное расписание MPK: 27 декабря",
+      "publisher": "MPK Wrocław",
+      "url": "https://mpk.wroc.pl/komunikat/1188/2027-01-10-okres-bozego-narodzenia-i-nowego-roku",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:40+01:00"
+    },
+    "bwa-crystal": {
+      "title": "Pałac Kryształowy — выставка",
+      "publisher": "BWA Wrocław",
+      "url": "https://bwa.wroc.pl/wydarzenie/palac-krysztalowy/",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:40+01:00"
+    },
+    "bwa-visit": {
+      "title": "Праздничные часы и бесплатный вход",
+      "publisher": "BWA Wrocław",
+      "url": "https://bwa.wroc.pl/en/plan-your-visit/",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:40+01:00"
+    },
+    "bwa-glowny": {
+      "title": "Галерея на главном вокзале",
+      "publisher": "BWA Wrocław",
+      "url": "https://bwa.wroc.pl/en/gallery/bwa-wroclaw-glowny/",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:40+01:00"
+    },
+    "bwa-sic": {
+      "title": "Галерея SIC!",
+      "publisher": "BWA Wrocław",
+      "url": "https://bwa.wroc.pl/en/gallery/sic/",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:40+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "mpk-holiday-dec27",
+      "category": "local",
+      "title": "В воскресенье трамваи ходят раз в 30 минут",
+      "summary": "27 декабря трамваи идут по праздничному графику каждые 30 минут; линии 1, 6, 12, 14, 19, 22, 24 начинают работу с 08:00. Автобусы 124, 130, 146, 149 не ходят; 602 снова работает по воскресному расписанию.",
+      "why": "Заложи дополнительное время на дорогу, проверь конкретный маршрут перед выходом.",
+      "refs": [
+        "mpk-holiday"
+      ]
+    },
+    {
+      "id": "bwa-crystal-palace-2026",
+      "category": "local",
+      "title": "Бесплатная выставка «Хрустальный дворец»",
+      "summary": "После праздничного перерыва галереи BWA вновь открыты. Выставка Pałac Kryształowy проходит до 28 февраля 2027 в BWA Wrocław Główny (Piłsudskiego 105) и SIC! (pl. Kościuszki 9/10). Вход бесплатный.",
+      "why": "Рассмотри, как свет и отражения меняют воспринимаемую геометрию стекла. Часы лучше проверить перед визитом; безопасное окно 12:00–17:45.",
+      "refs": [
+        "bwa-crystal",
+        "bwa-visit",
+        "bwa-glowny",
+        "bwa-sic"
+      ]
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-27",
+  "revision": "0517-45e4aa22"
+}

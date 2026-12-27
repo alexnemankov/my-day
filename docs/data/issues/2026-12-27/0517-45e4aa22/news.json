@@ -1,0 +1,328 @@
+{
+  "sources": {
+    "zoo-2026": {
+      "title": "Итоги ZOO Wrocław за 2026 год",
+      "publisher": "ZOO Wrocław",
+      "url": "https://zoo.wroclaw.pl/zoo-wroclaw-2026-rok-w-liczbach/",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:40+01:00",
+      "publishedAt": "2026-12-22"
+    },
+    "city-zoo-2026": {
+      "title": "Городской итоговый обзор зоопарка",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/zielony-wroclaw/przyjazdy-wyjazdy-narodziny-i-ponad-15-miliona-gosci-zoo-wroclaw-podsumowuje-2026",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:40+01:00",
+      "publishedAt": "2026-12-26T09:20:00+01:00"
+    },
+    "poland-civil-service-order": {
+      "title": "Распоряжение премьер-министра № 2 от 5 января",
+      "publisher": "Monitor Polski / Gov.pl",
+      "url": "https://www.gov.pl/attachment/41436e87-ece6-46cd-ae9b-cc7e5d7cf972#page=1",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:00+01:00",
+      "publishedAt": "2026-01-09"
+    },
+    "poland-archive-closure": {
+      "title": "Архив и читальный зал закрыты 28 декабря",
+      "publisher": "Archiwum Akt Nowych",
+      "url": "https://aan.gov.pl/wp/2026/12/23/28-grudnia-2026-r-poniedzialek-archiwum-akt-nowych-oraz-czytelnia-beda-nieczynne/",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:00+01:00",
+      "publishedAt": "2026-12-23"
+    },
+    "poland-ulc-closure": {
+      "title": "Управление гражданской авиации: выходной 28 декабря",
+      "publisher": "Urząd Lotnictwa Cywilnego",
+      "url": "https://ulc.gov.pl/aktualnosci/28-grudnia-2026-r-urzad-lotnictwa-cywilnego-bedzie-nieczynny",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:00+01:00",
+      "publishedAt": "2026-12-21"
+    },
+    "ling-ant-announcement": {
+      "title": "Ant Group открывает Ling-3.3-flash",
+      "publisher": "Ant Group",
+      "url": "https://www.antgroup.com/en/news-media/press-releases/1798263000000",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:00+01:00",
+      "publishedAt": "2026-12-26"
+    },
+    "ling-model-card": {
+      "title": "Ling-3.3-flash: модель и документация",
+      "publisher": "inclusionAI",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:00+01:00"
+    },
+    "nanolize-harness-pr": {
+      "title": "Nano Code2Video: открытая реализация исследовательского пайплайна",
+      "publisher": "NVIDIA Labs",
+      "url": "https://github.com/NVlabs/nanolize/pull/86",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:00+01:00",
+      "publishedAt": "2026-12-24"
+    },
+    "nanolize-repo": {
+      "title": "Nano Code2Video: примеры, исходники и затраты",
+      "publisher": "NVIDIA Labs",
+      "url": "https://github.com/NVlabs/nanolize",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:00+01:00"
+    },
+    "spinevfxbuddy-061": {
+      "title": "SpineVFXBuddy 0.6.1: журнал изменений",
+      "publisher": "SpineVFXBuddy",
+      "url": "https://spinevfxbuddy.app/changelog",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:00+01:00",
+      "publishedAt": "2026-12-26"
+    },
+    "boom-bust-steam": {
+      "title": "Boom and Bust: A Minister's Dilemma в Steam",
+      "publisher": "Valtice Center for Economic and Statistical Research",
+      "url": "https://store.steampowered.com/app/5783200/Boom_and_Bust_A_Ministers_Dilemma/",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:00+01:00"
+    },
+    "boom-bust-launch": {
+      "title": "Анонс запуска игры в Steam",
+      "publisher": "The Strategy Informer / сообщение разработчика",
+      "url": "https://www.thestrategyinformer.com/radar/games/boom-and-bust-a-minister-s-dilemma-5783200/",
+      "kind": "report",
+      "checkedAt": "2026-12-27T05:15:00+01:00",
+      "publishedAt": "2026-12-21"
+    },
+    "secret-saint-announcement": {
+      "title": "Официальный анонс второго сезона A Tale of the Secret Saint",
+      "publisher": "Официальный сайт аниме",
+      "url": "https://daiseijo-anime.com/news/index00550000.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:00+01:00",
+      "publishedAt": "2026-12-26"
+    },
+    "secret-saint-news": {
+      "title": "Подтверждён второй сезон A Tale of the Secret Saint",
+      "publisher": "Anime Corner",
+      "url": "https://animecorner.me/a-tale-of-the-secret-saint-season-2-announced/",
+      "kind": "report",
+      "checkedAt": "2026-12-27T05:15:00+01:00",
+      "publishedAt": "2026-12-26"
+    },
+    "adam-distributor": {
+      "title": "Adam: четыре дня предпремьерных показов",
+      "publisher": "Monolith Films",
+      "url": "https://www.monolith.pl/aktualnosci/w-wita-wrci-mayszomania-ruszya-przedsprzeda-biletw-na-film-adam--4-dni-pokazw-przedpremierowych-i-tylko-jeden-seans-dziennie",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:00+01:00"
+    },
+    "adam-helios-bielany": {
+      "title": "Предпремьерный показ Adam, Aleja Bielany",
+      "publisher": "Helios",
+      "url": "https://helios.pl/wroclaw/kino-helios-aleja-bielany/aktualnosci/adam-23370",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:00+01:00"
+    },
+    "adam-rankino": {
+      "title": "Adam: расписание предпремьерных показов",
+      "publisher": "Rankino",
+      "url": "https://www.rankino.pl/kronika/adam-malysz-film-pokazy-przedpremierowe-swieta",
+      "kind": "report",
+      "checkedAt": "2026-12-27T05:15:00+01:00",
+      "publishedAt": "2026-12-26"
+    },
+    "ludwig-britbox": {
+      "title": "Официальный трейлер рождественского выпуска Ludwig",
+      "publisher": "BritBox",
+      "url": "https://press.britbox.com/post/he-s-making-a-list-britbox-debuts-official-trailer-for-ludwig-ch",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:00+01:00",
+      "publishedAt": "2026-12-11"
+    },
+    "ludwig-na-premiere": {
+      "title": "Премьеры BritBox в декабре 2026 года",
+      "publisher": "BritBox",
+      "url": "https://press.britbox.com/post/britbox-closes-out-2026-with-the-other-bennet-sister-ludwig-and-",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:00+01:00",
+      "publishedAt": "2026-12-17"
+    },
+    "nasa-spacewalk-103": {
+      "title": "NASA подтвердила план выхода 103 для замены насоса",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:17:25+01:00",
+      "publishedAt": "2026-12-26"
+    },
+    "nasa-live": {
+      "title": "Прямые трансляции NASA",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/live/",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:17:25+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "wroclaw-zoo-2026-totals",
+      "category": "wroclaw",
+      "title": "В зоопарке Вроцлава за год появилось более 830 детёнышей",
+      "summary": "Город 26 декабря опубликовал итоговый обзор: за 2026 год в ZOO Wrocław родились или вылупились более 830 детёнышей 124 видов. Зоопарк принял свыше 1,5 млн посещений.",
+      "why": "Работа с редкими видами даёт конкретный результат: во Вроцлаве впервые в польских зоопарках вылупились комодский варан и белогорлый калао.",
+      "detail": "Первичный годовой отчёт зоопарка опубликован 22 декабря; речь об итогах года, не о рождениях 26 декабря.",
+      "publishedAt": "2026-12-26",
+      "refs": [
+        "zoo-2026",
+        "city-zoo-2026"
+      ],
+      "image": {
+        "alt": "Редакционная инфографика: в 2026 году в зоопарке Вроцлава родилось или вылупилось более 830 детёнышей 124 видов, свыше 1,5 млн посещений.",
+        "width": 960,
+        "height": 408,
+        "variants": [
+          {
+            "src": "assets/media/ae4bf34a30f7233d72dc60fb181ee7a0c9d387ba52ac7cd994482788112bda16/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/ae4bf34a30f7233d72dc60fb181ee7a0c9d387ba52ac7cd994482788112bda16/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "credit": "Оригинальная редакционная инфографика по итоговому отчёту ZOO Wrocław.",
+        "sourceUrl": "https://zoo.wroclaw.pl/zoo-wroclaw-2026-rok-w-liczbach/"
+      },
+      "eventDate": "2026-12-22"
+    },
+    {
+      "id": "poland-civil-service-28-dec",
+      "category": "poland",
+      "title": "28 декабря часть польских госучреждений закрыта",
+      "summary": "В понедельник 28 декабря у работников корпуса государственной службы выходной взамен второго дня Рождества, выпавшего на субботу. Этот день отдыха установлен распоряжением премьер-министра от 5 января, опубликованным 9 января. Архив новых актов подтвердил закрытие 23 декабря, а Управление гражданской авиации — 21 декабря.",
+      "why": "Перед поездкой в государственное учреждение лучше проверить его собственный график: это не общий выходной для всех компаний и учреждений.",
+      "eventDate": "2026-12-28",
+      "publishedAt": "2026-12-23",
+      "refs": [
+        "poland-civil-service-order",
+        "poland-archive-closure",
+        "poland-ulc-closure"
+      ]
+    },
+    {
+      "id": "iss-cooling-repair-spacewalk",
+      "category": "world",
+      "title": "Сегодня астронавты продолжат ремонт системы охлаждения МКС",
+      "summary": "26 декабря NASA подтвердило план второго выхода в открытый космос на 27 декабря, 13:30 по Варшаве. Анил Менон и Джошуа Кутрик продолжат замену неисправного насоса наружного контура охлаждения МКС. Один из двух контуров отключился 21 декабря; экипаж в безопасности, второй контур работает штатно.",
+      "why": "Задача — вернуть резервирование системы терморегулирования станции. Трансляция NASA запланирована с 12:00 по Варшаве; при необходимости состоится третий выход.",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-26",
+      "refs": [
+        "nasa-spacewalk-103",
+        "nasa-live"
+      ]
+    },
+    {
+      "id": "ling-3-3-flash-open",
+      "category": "ai",
+      "title": "Ant Group открыла мультимодальную Ling-3.3-flash",
+      "summary": "26 декабря компания объявила об открытии весов модели под лицензией MIT. Ling-3.3-flash поддерживает текст, изображения и видео в контексте до миллиона токенов. У неё 560 млрд параметров, из которых на токен активны 25 млрд.",
+      "why": "Модель ориентирована на сложные задачи агентов и автоматизацию. Открытые веса не означают, что её легко запустить на обычной видеокарте: официальный пример развёртывания использует несколько GPU.",
+      "eventDate": "2026-12-26",
+      "publishedAt": "2026-12-26",
+      "refs": [
+        "ling-ant-announcement",
+        "ling-model-card"
+      ]
+    },
+    {
+      "id": "nvidia-nano-code2video",
+      "category": "3d",
+      "title": "NVIDIA открыла код многоагентного 3D-видеопайплайна",
+      "summary": "24 декабря исследователи добавили в NVlabs/nanolize Nano Code2Video: система распределяет между агентами сборку редактируемых Blender-сцен, сравнение кадров и рендеринг. В репозитории есть семь демонстраций и отдельный набор инструкций для одного агента.",
+      "why": "Это пример создания редактируемой сцены вместо генерации готовых пикселей. Полезно изучить подход к проверке кадров, но полный исследовательский пример требует GPU-кластера.",
+      "detail": "Для 40-секундного Rally in the Rain команда указывает 515 сеансов агентов и 4 518,60 доллара расходов на модели, без расходов на GPU. Результат мог включать несколько запусков и ручные правки.",
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-24",
+      "refs": [
+        "nanolize-harness-pr",
+        "nanolize-repo"
+      ]
+    },
+    {
+      "id": "spinevfxbuddy-061-free-trails",
+      "category": "motion",
+      "title": "SpineVFXBuddy открыл Trail и Mesh всем тарифам",
+      "summary": "26 декабря вышла версия 0.6.1. Теперь проекты со слоями Trail и Mesh можно сохранять, записывать и экспортировать даже на бесплатном тарифе. В настройках можно выбрать стандартную частоту кадров, сетку, параметры записи и версию экспорта Spine.",
+      "why": "Возможность тестировать шлейфы и деформируемые слои в 2D FX без платного тарифа; при этом правила экспорта нескольких пользовательских анимаций остаются прежними.",
+      "eventDate": "2026-12-26",
+      "publishedAt": "2026-12-26",
+      "refs": [
+        "spinevfxbuddy-061"
+      ]
+    },
+    {
+      "category": "stock_video",
+      "status": "no_update",
+      "reason": "Не найдено новых подтверждённых правил загрузки или выплат для авторов Adobe Stock, Shutterstock и Pond5 за праздничные дни. Обсуждения в сообществах не являются изменением правил."
+    },
+    {
+      "id": "boom-bust-steam-release",
+      "category": "games",
+      "title": "Boom and Bust: A Minister’s Dilemma вышла в Steam",
+      "summary": "26 декабря стратегия от Valtice Center for Economic and Statistical Research вышла в Steam. Игрок управляет финансами вымышленной Корзаркии, выбирает бюджет, налоги и денежную политику, а затем наблюдает их последствия для взаимосвязанной экономики.",
+      "why": "Необычный предметный симулятор с потоками документов, решениями в условиях неполной информации и моделью хозяйства на 25 отраслей.",
+      "eventDate": "2026-12-26",
+      "publishedAt": "2026-12-21",
+      "refs": [
+        "boom-bust-steam",
+        "boom-bust-launch"
+      ]
+    },
+    {
+      "id": "secret-saint-season-2",
+      "category": "anime",
+      "title": "A Tale of the Secret Saint получит второй сезон",
+      "summary": "26 декабря в день окончания первого сезона создатели подтвердили производство продолжения. Дата премьеры пока не объявлена. История рассказывает о девушке, которая стремится стать рыцарем и скрывает способности великой святой.",
+      "why": "Продолжение фэнтези об ответственности и двойной жизни героини; можно завершить первый сезон, не опасаясь, что история осталась без объявленного продолжения.",
+      "eventDate": "2026-12-26",
+      "publishedAt": "2026-12-26",
+      "refs": [
+        "secret-saint-announcement",
+        "secret-saint-news"
+      ]
+    },
+    {
+      "id": "adam-malysz-preview",
+      "category": "cinema",
+      "title": "Сегодня предпремьерный показ фильма «Adam»",
+      "summary": "В Польше 26 и 27 декабря проходят предпремьерные показы биографического фильма Томаша Матущака о начале спортивной карьеры Адама Малыша. Сегодня кинотеатр Helios в Aleja Bielany у Вроцлава указывает сеанс в 17:00. Регулярный прокат намечен на 22 января 2027 года.",
+      "why": "История польского спорта до эпохи массового увлечения прыжками с трамплина; в центре тяжёлые тренировки, сомнения и поддержка близких. Проверь наличие мест перед поездкой.",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-26",
+      "refs": [
+        "adam-distributor",
+        "adam-helios-bielany",
+        "adam-rankino"
+      ]
+    },
+    {
+      "id": "ludwig-christmas-special-britbox",
+      "category": "series",
+      "title": "27 декабря в Северной Америке выходит спецвыпуск Ludwig",
+      "summary": "BritBox объявил североамериканскую премьеру рождественского эпизода на 27 декабря. Джон, Люси и Генри приезжают в заснеженный йоркширский отель, где отключение электричества превращает отдых в детектив. Среди приглашённых актёров — Дэвид Суше.",
+      "why": "Классическая загадка в замкнутом пространстве, соединённая с британским юмором. Доступность в Польше не подтверждена.",
+      "eventDate": "2026-12-27",
+      "publishedAt": "2026-12-11",
+      "refs": [
+        "ludwig-britbox",
+        "ludwig-na-premiere"
+      ]
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-27",
+  "revision": "0517-45e4aa22"
+}

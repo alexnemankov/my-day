@@ -1,0 +1,230 @@
+{
+  "sources": {
+    "city-weather": {
+      "title": "Текущая погода и прогноз Вроцлава",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/pogoda-wroclaw/",
+      "kind": "weather",
+      "checkedAt": "2026-12-27T05:15:40+01:00"
+    },
+    "hourly-weather": {
+      "title": "Почасовой прогноз на воскресенье 27 декабря",
+      "publisher": "Dziś w Polsce / Open-Meteo",
+      "url": "https://dziswpolsce.pl/pogoda/wroclaw/",
+      "kind": "weather",
+      "checkedAt": "2026-12-27T05:15:40+01:00"
+    },
+    "solar-times": {
+      "title": "Восход и закат в декабре 2026",
+      "publisher": "timeanddate.com",
+      "url": "https://www.timeanddate.com/sun/poland/wroclaw?month=12",
+      "kind": "weather",
+      "checkedAt": "2026-12-27T05:15:40+01:00"
+    },
+    "tea-1906": {
+      "title": "The Book of Tea, глава II",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/769/769-h/769-h.htm",
+      "kind": "primary",
+      "checkedAt": "2026-12-27T05:15:40+01:00"
+    }
+  },
+  "greeting": "Доброе утро",
+  "brief": "В воскресенье во Вроцлаве к полудню потеплеет до +8…+9 °C. Зоопарк подвёл итоги года: более 830 детёнышей 124 видов. Сегодня в практикуме — настоящая прозрачная потёртость на принте, а вечером — «Книга чая», эссе о японской эстетике.",
+  "focus": "Заметь ценность простых вещей",
+  "weather": {
+    "status": "ok",
+    "city": "Вроцлав",
+    "asOf": "2026-12-27T05:15:40+01:00",
+    "condition": "clear",
+    "tempC": 2,
+    "feelsC": -1,
+    "sunrise": "2026-12-27T07:55:00+01:00",
+    "sunset": "2026-12-27T15:50:00+01:00",
+    "hours": [
+      {
+        "at": "2026-12-27T06:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 6
+      },
+      {
+        "at": "2026-12-27T07:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-27T08:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 7
+      },
+      {
+        "at": "2026-12-27T09:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-27T10:00:00+01:00",
+        "tempC": 7,
+        "condition": "rain",
+        "precipPct": 5,
+        "windKmh": 9
+      },
+      {
+        "at": "2026-12-27T11:00:00+01:00",
+        "tempC": 8,
+        "condition": "cloudy",
+        "precipPct": 5,
+        "windKmh": 11
+      },
+      {
+        "at": "2026-12-27T12:00:00+01:00",
+        "tempC": 8,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 15
+      },
+      {
+        "at": "2026-12-27T13:00:00+01:00",
+        "tempC": 8,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 13
+      },
+      {
+        "at": "2026-12-27T14:00:00+01:00",
+        "tempC": 8,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 13
+      },
+      {
+        "at": "2026-12-27T15:00:00+01:00",
+        "tempC": 7,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 10
+      },
+      {
+        "at": "2026-12-27T16:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 7
+      },
+      {
+        "at": "2026-12-27T17:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-27T18:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-27T19:00:00+01:00",
+        "tempC": 5,
+        "condition": "clear",
+        "precipPct": 0,
+        "windKmh": 9
+      },
+      {
+        "at": "2026-12-27T20:00:00+01:00",
+        "tempC": 4,
+        "condition": "clear",
+        "precipPct": 0,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-27T21:00:00+01:00",
+        "tempC": 3,
+        "condition": "clear",
+        "precipPct": 0,
+        "windKmh": 8
+      },
+      {
+        "at": "2026-12-27T22:00:00+01:00",
+        "tempC": 3,
+        "condition": "clear",
+        "precipPct": 0,
+        "windKmh": 7
+      },
+      {
+        "at": "2026-12-27T23:00:00+01:00",
+        "tempC": 3,
+        "condition": "cloudy",
+        "precipPct": 0,
+        "windKmh": 8
+      }
+    ],
+    "tips": [
+      "Городской портал утром показывает +2 °C, ощущается −1 °C. Почасовой прогноз другого источника теплее; к обеду оба обещают +8…+9 °C.",
+      "Наиболее тёплое окно для прогулки 11:00–14:00: порывы ветра могут достигать 32 км/ч, пригодится ветровка. Модель даёт низкую вероятность осадков.",
+      "Закат в 15:50. Для съёмки проверь облачность ближе к вечеру."
+    ],
+    "refs": [
+      "city-weather",
+      "hourly-weather",
+      "solar-times"
+    ]
+  },
+  "calendar": {
+    "status": "unavailable",
+    "items": []
+  },
+  "plans": {
+    "status": "unavailable",
+    "items": []
+  },
+  "advice": [
+    {
+      "id": "contrast-matte",
+      "title": "Проверь принт на двух подложках",
+      "why": "Светлый и тёмный фон сразу показывают, где потёртость нарисована, а где действительно прозрачна.",
+      "minutes": 10,
+      "kind": "growth"
+    }
+  ],
+  "quote": {
+    "text": "Важен был сам процесс завершения, а не завершённость.",
+    "original": "It was the completing, not the completion, which was really vital.",
+    "author": "Окакура Какудзо",
+    "work": "The Book of Tea (1906)",
+    "context": "Редакционный перевод. Во второй главе автор описывает внимание к процессу и переменам в эстетике эпохи Сун.",
+    "refs": [
+      "tea-1906"
+    ]
+  },
+  "highlights": [
+    {
+      "section": "news",
+      "id": "wroclaw-zoo-2026-totals",
+      "title": "830+ детёнышей в зоопарке"
+    },
+    {
+      "section": "learn",
+      "id": "canvas-print-knockout",
+      "title": "Canvas: прозрачная потёртость"
+    },
+    {
+      "section": "evening",
+      "id": "book-of-tea-1906",
+      "title": "«Книга чая»: эстетика простоты"
+    }
+  ],
+  "v": 1,
+  "date": "2026-12-27",
+  "revision": "0517-45e4aa22"
+}

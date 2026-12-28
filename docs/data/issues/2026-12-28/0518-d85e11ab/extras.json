@@ -1,0 +1,45 @@
+{
+  "v": 1,
+  "date": "2026-12-28",
+  "revision": "0518-d85e11ab",
+  "sources": {
+    "mpk-holiday": {
+      "title": "График MPK на Рождество и Новый год",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/komunikacja/rozklad-jazdy-mpk-wroclaw-swieta-bozego-narodzenia-2026-i-nowy-rok-2027-tramwaje-i-autobusy",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00",
+      "publishedAt": "2026-12-23T09:35:00+01:00"
+    },
+    "kuratorium-28": {
+      "title": "28 grudnia 2026 r. dniem wolnym od pracy",
+      "publisher": "Kuratorium Oświaty we Wrocławiu",
+      "url": "https://www.kuratorium.wroclaw.pl/komunikat-28-grudnia-2026-r-dniem-wolnym-od-pracy/",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00",
+      "publishedAt": "2026-12-22"
+    }
+  },
+  "items": [
+    {
+      "id": "mpk-workdays-28",
+      "category": "local",
+      "title": "MPK возвращается к будничному расписанию",
+      "summary": "28–30 декабря трамваи и автобусы идут по рабочим графикам, кроме школьных рейсов автобуса 133 до Iwin. Для трамваев рабочий график сохраняется 31 декабря.",
+      "why": "Планируй поездки после праздничных ограничений, сверяя конкретную линию.",
+      "refs": [
+        "mpk-holiday"
+      ]
+    },
+    {
+      "id": "kuratorium-closed-28",
+      "category": "local",
+      "title": "Сегодня закрыто Kuratorium Oświaty",
+      "summary": "28 декабря офис управления образованием во Вроцлаве, его филиалы и архивный отдел в Легнице не работают из-за компенсационного выходного за 26 декабря.",
+      "why": "Проверь часы ведомств, прежде чем отправляться туда.",
+      "refs": [
+        "kuratorium-28"
+      ]
+    }
+  ]
+}

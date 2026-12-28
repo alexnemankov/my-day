@@ -1,0 +1,337 @@
+{
+  "v": 1,
+  "date": "2026-12-28",
+  "revision": "0518-d85e11ab",
+  "sources": {
+    "paris-texas-1984-primary": {
+      "title": "Paris, Texas",
+      "publisher": "Criterion Collection",
+      "url": "https://www.criterion.com/films/1502-paris-texas",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    },
+    "paris-texas-1984-review": {
+      "title": "Paris, Texas review — Peter Bradshaw",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/film/2022/jul/27/paris-texas-review-harry-dean-stanton-unforgettable-in-haunting-classic",
+      "kind": "review",
+      "checkedAt": "2026-12-28T05:13:01+01:00",
+      "publishedAt": "2022-07-27"
+    },
+    "fantastic-mr-fox-2009-primary": {
+      "title": "Fantastic Mr. Fox",
+      "publisher": "Criterion Collection",
+      "url": "https://www.criterion.com/films/28565",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    },
+    "fantastic-mr-fox-2009-review": {
+      "title": "Fantastic Mr. Fox — Peter Bradshaw",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/film/2009/oct/22/fantastic-mr-fox-review",
+      "kind": "review",
+      "checkedAt": "2026-12-28T05:13:01+01:00",
+      "publishedAt": "2009-10-22"
+    },
+    "princess-kaguya-2013-primary": {
+      "title": "Официальная карточка и галерея кадров",
+      "publisher": "Studio Ghibli",
+      "url": "https://www.ghibli.jp/works/kaguyahime/",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    },
+    "princess-kaguya-2013-review": {
+      "title": "The Tale of the Princess Kaguya review — Mark Kermode",
+      "publisher": "The Observer / The Guardian",
+      "url": "https://www.theguardian.com/film/2015/mar/22/tale-of-princess-kaguya-review-kermode",
+      "kind": "review",
+      "checkedAt": "2026-12-28T05:13:01+01:00",
+      "publishedAt": "2015-03-22"
+    },
+    "finding-vivian-maier-2013-primary": {
+      "title": "Finding Vivian Maier",
+      "publisher": "Maloof Collection",
+      "url": "https://www.vivianmaier.com/film-finding-vivian-maier/",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    },
+    "finding-vivian-maier-2013-review": {
+      "title": "Finding Vivian Maier review — Mark Kermode",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/film/2014/jul/20/finding-vivian-maier-review-exposure-photographer-nanny",
+      "kind": "review",
+      "checkedAt": "2026-12-28T05:13:01+01:00",
+      "publishedAt": "2014-07-20"
+    },
+    "wind-in-the-willows-1908-primary": {
+      "title": "The Wind in the Willows",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/293413/the-wind-in-the-willows-by-kenneth-grahame/",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    },
+    "wind-in-the-willows-1908-review": {
+      "title": "100 best novels — Robert McCrum",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/2014/jun/09/100-best-novels-the-wind-in-the-willows-kenneth-grahame",
+      "kind": "review",
+      "checkedAt": "2026-12-28T05:13:01+01:00",
+      "publishedAt": "2014-06-09"
+    },
+    "encyclopedia-early-earth-2013-primary": {
+      "title": "The Encyclopedia of Early Earth",
+      "publisher": "Little, Brown / Hachette",
+      "url": "https://www.hachettebookgroup.com/titles/isabel-greenberg/the-encyclopedia-of-early-earth/9780316225816/",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    },
+    "encyclopedia-early-earth-2013-review": {
+      "title": "The Encyclopedia of Early Earth — review",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/2013/nov/02/encyclopedia-early-earth-isabel-greenberg-review",
+      "kind": "review",
+      "checkedAt": "2026-12-28T05:13:01+01:00",
+      "publishedAt": "2013-11-02"
+    },
+    "girl-from-other-side-1-2017-primary": {
+      "title": "The Girl from the Other Side, Vol. 1",
+      "publisher": "Seven Seas",
+      "url": "https://sevenseasentertainment.com/books/the-girl-from-the-other-side-siuil-a-run-vol-1/",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    },
+    "girl-from-other-side-1-2017-review": {
+      "title": "The Girl from the Other Side, Volume 1 review — Sarah",
+      "publisher": "Anime UK News",
+      "url": "https://animeuknews.net/2017/03/the-girl-from-the-other-side-siuil-a-run-volume-1-review/",
+      "kind": "review",
+      "checkedAt": "2026-12-28T05:13:01+01:00",
+      "publishedAt": "2017-03-15"
+    },
+    "willows-cover": {
+      "title": "The Wind in the Willows: обложка первого издания (1908), PD-Art / PDM 1.0",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Wind_in_the_Willows_cover.jpg",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "paris-texas-1984",
+      "category": "film",
+      "title": "Париж, Техас",
+      "originalTitle": "Paris, Texas",
+      "year": 1984,
+      "creators": [
+        "Вим Вендерс"
+      ],
+      "genres": [
+        "Драма",
+        "Роуд-муви"
+      ],
+      "summary": "Мужчина, исчезнувший на несколько лет, выходит из техасской пустыни и начинает заново узнавать свою семью.",
+      "why": "Тихое взрослое кино о расстоянии между людьми и возможности восстановить связь.",
+      "watchFor": "Как неон мотелей и пустынные горизонты передают настроение героя без слов.",
+      "refs": [
+        "paris-texas-1984-primary"
+      ],
+      "critics": {
+        "summary": "Питер Брэдшоу выделяет незабываемую игру Гарри Дина Стэнтона и меланхоличную красоту американских пейзажей.",
+        "refs": [
+          "paris-texas-1984-review"
+        ]
+      },
+      "minutes": 145
+    },
+    {
+      "id": "fantastic-mr-fox-2009",
+      "category": "animation",
+      "title": "Бесподобный мистер Фокс",
+      "originalTitle": "Fantastic Mr. Fox",
+      "year": 2009,
+      "creators": [
+        "Уэс Андерсон"
+      ],
+      "genres": [
+        "Кукольная анимация",
+        "Приключения",
+        "Комедия"
+      ],
+      "summary": "Лис, решивший вести спокойную семейную жизнь, не может устоять перед соблазном снова перехитрить соседних фермеров.",
+      "why": "Тёплая, смешная история с превосходным ритмом и очаровательной рукотворной фактурой.",
+      "watchFor": "Подвижная шерсть кукол, симметричные декорации и сухой юмор в паузах.",
+      "refs": [
+        "fantastic-mr-fox-2009-primary"
+      ],
+      "critics": {
+        "summary": "Брэдшоу отмечает живую фактуру покадровой анимации, театральность композиции и причудливые диалоги.",
+        "refs": [
+          "fantastic-mr-fox-2009-review"
+        ]
+      },
+      "minutes": 87
+    },
+    {
+      "id": "princess-kaguya-2013",
+      "category": "anime",
+      "title": "Сказание о принцессе Кагуя",
+      "originalTitle": "かぐや姫の物語 / The Tale of the Princess Kaguya",
+      "year": 2013,
+      "creators": [
+        "Исао Такахата"
+      ],
+      "genres": [
+        "Аниме",
+        "Фольклор",
+        "Драма"
+      ],
+      "summary": "Старый бамбукоруб находит крошечную девочку внутри стебля. Она стремительно взрослеет, а надежды отца на придворную жизнь сталкиваются с её любовью к природе.",
+      "why": "Японская сказка о свободе, нарисованная так, будто ожили линии кисти и бумага.",
+      "watchFor": "Как ширина, резкость и движение штрихов меняются вместе с эмоциями героини.",
+      "refs": [
+        "princess-kaguya-2013-primary"
+      ],
+      "critics": {
+        "summary": "Кермод обращает внимание на акварель, угольный рисунок и выразительность кажущейся простоты анимации.",
+        "refs": [
+          "princess-kaguya-2013-review"
+        ]
+      },
+      "minutes": 137
+    },
+    {
+      "id": "finding-vivian-maier-2013",
+      "category": "documentary",
+      "title": "В поисках Вивиан Майер",
+      "originalTitle": "Finding Vivian Maier",
+      "year": 2013,
+      "creators": [
+        "Джон Малуф",
+        "Чарли Сискел"
+      ],
+      "genres": [
+        "Документальное кино",
+        "Фотография",
+        "Искусство"
+      ],
+      "summary": "Обнаруженный архив уличных фотографий запускает поиски истории женщины, которая снимала десятилетиями, почти не показывая работы публике.",
+      "why": "Фильм задаёт вопрос о том, что делает художника заметным и кто вправе распоряжаться его наследием.",
+      "watchFor": "Разницу между фотографиями и попытками окружающих объяснить характер их автора.",
+      "refs": [
+        "finding-vivian-maier-2013-primary"
+      ],
+      "critics": {
+        "summary": "Кермод видит главный вопрос в том, хотела ли сама Майер известности, которую ей принесла посмертная публикация.",
+        "refs": [
+          "finding-vivian-maier-2013-review"
+        ]
+      },
+      "minutes": 84
+    },
+    {
+      "id": "wind-in-the-willows-1908",
+      "category": "book",
+      "title": "Ветер в ивах",
+      "originalTitle": "The Wind in the Willows",
+      "year": 1908,
+      "creators": [
+        "Кеннет Грэм"
+      ],
+      "genres": [
+        "Сказочная проза",
+        "Приключения",
+        "Дружба"
+      ],
+      "summary": "Крот открывает речной мир и знакомится с Водяной Крысой, Барсуком и неугомонным Жабом.",
+      "why": "Уютная классика о доме, дружбе и удовольствии от маленьких приключений.",
+      "watchFor": "Как запахи, звуки, погода и смена сезонов делают речной берег почти самостоятельным героем.",
+      "refs": [
+        "wind-in-the-willows-1908-primary",
+        "willows-cover"
+      ],
+      "critics": {
+        "summary": "Маккрам отмечает, что взрослые читатели находят в книге не меньше мудрости и юмора, чем дети.",
+        "refs": [
+          "wind-in-the-willows-1908-review"
+        ]
+      },
+      "formatInfo": "176 страниц в Penguin Classics (2012)",
+      "image": {
+        "alt": "Тёмно-зелёная обложка первого издания The Wind in the Willows 1908 года, с золотым орнаментом и заголовком.",
+        "width": 1024,
+        "height": 1599,
+        "variants": [
+          {
+            "src": "assets/media/1e3631b9e0bc1964aa0413498176b8888c48f1d7eb73ebac324ea488830fd785/330.webp",
+            "width": 330,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/1e3631b9e0bc1964aa0413498176b8888c48f1d7eb73ebac324ea488830fd785/600.webp",
+            "width": 600,
+            "type": "image/webp"
+          }
+        ],
+        "credit": "W. Graham Robertson (ум. 1948), обложка первого издания 1908. Wikimedia Commons, Public Domain Mark 1.0 / PD-Art. Изображение уменьшено без обрезки.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Wind_in_the_Willows_cover.jpg"
+      }
+    },
+    {
+      "id": "encyclopedia-early-earth-2013",
+      "category": "comic",
+      "title": "Энциклопедия ранней Земли",
+      "originalTitle": "The Encyclopedia of Early Earth",
+      "year": 2013,
+      "creators": [
+        "Изабель Гринберг"
+      ],
+      "genres": [
+        "Графический роман",
+        "Мифология",
+        "Сказка"
+      ],
+      "summary": "Странствующий рассказчик с Северного полюса встречает любовь на Южном, но таинственная сила не позволяет им прикоснуться друг к другу. Их история складывается из множества других легенд.",
+      "why": "Для любителей народных сказаний и рисунка, напоминающего свежую интерпретацию старинных гравюр.",
+      "watchFor": "Как вложенные легенды, ограниченная палитра и условный масштаб строят целый мир.",
+      "refs": [
+        "encyclopedia-early-earth-2013-primary"
+      ],
+      "critics": {
+        "summary": "Рецензия отмечает связь вложенных историй с древними мифами и их современное графическое переосмысление.",
+        "refs": [
+          "encyclopedia-early-earth-2013-review"
+        ]
+      },
+      "formatInfo": "176 страниц в издании Little, Brown"
+    },
+    {
+      "id": "girl-from-other-side-1-2017",
+      "category": "manga",
+      "title": "Девочка с другой стороны, том 1",
+      "originalTitle": "The Girl from the Other Side: Siúil, a Rún, Vol. 1",
+      "year": 2017,
+      "creators": [
+        "Нагабэ"
+      ],
+      "genres": [
+        "Манга",
+        "Тёмное фэнтези",
+        "Сказка"
+      ],
+      "summary": "В мире, разделённом на две области, маленькая Шива живёт рядом с загадочным существом, которое защищает её, не имея права прикоснуться к ней.",
+      "why": "Нежная и тревожная сказка в чёрно-белом рисунке, особенно для любителей японской графики.",
+      "watchFor": "Пустоты, выразительные силуэты и сцены, где отношения героев раскрываются без текста.",
+      "refs": [
+        "girl-from-other-side-1-2017-primary"
+      ],
+      "critics": {
+        "summary": "Рецензент выделяет контраст графики, зернистую мрачную фактуру и выразительное бессловесное повествование.",
+        "refs": [
+          "girl-from-other-side-1-2017-review"
+        ]
+      },
+      "formatInfo": "180 страниц, Seven Seas, английское издание 2017 года; том 1"
+    }
+  ]
+}

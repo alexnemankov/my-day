@@ -1,0 +1,294 @@
+{
+  "v": 1,
+  "date": "2026-12-28",
+  "revision": "0518-d85e11ab",
+  "sources": {
+    "city-simulator": {
+      "title": "Wrocławski Symulator: gra prawie jak GTA",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/przedsiebiorczy-wroclaw/wroclawski-symulator-gra-prawie-jak-gta-wroclaw",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00",
+      "publishedAt": "2026-12-27T13:52:00+01:00"
+    },
+    "poznan-museum": {
+      "title": "Фоторепортаж о Национальном дне победоносного Великопольского восстания",
+      "publisher": "Wielkopolskie Muzeum Niepodległości",
+      "url": "https://www.wmn.poznan.pl/moje-aktualnosci/narodowy-dzien-zwycieskiego-powstania-wielkopolskiego/",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    },
+    "poznan-program": {
+      "title": "Программа 108-й годовщины: Познань и Варшава",
+      "publisher": "OK Poznań",
+      "url": "https://okpoznan.pl/aktualnosci/475_108-rocznica-wybuchu-powstania-wielkopolskiego-27122026-r",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    },
+    "poznan-news": {
+      "title": "108-я годовщина Великопольского восстания",
+      "publisher": "TVP3 Poznań",
+      "url": "https://poznan.tvp.pl/97241574/108-rocznica-powstania-wielkopolskiego-27-grudnia-obchody-w-poznaniu-zawija-syreny-stana-autobusy-i-tramwaje",
+      "kind": "report",
+      "checkedAt": "2026-12-28T05:13:01+01:00",
+      "publishedAt": "2026-12-27"
+    },
+    "nasa-pump": {
+      "title": "Astronauts Complete Second Spacewalk for Pump Module Replacement",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00",
+      "publishedAt": "2026-12-27"
+    },
+    "openeta-git": {
+      "title": "OpenETA — объявление и код",
+      "publisher": "OpenMOSS",
+      "url": "https://github.com/OpenMOSS/OpenETA",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00",
+      "publishedAt": "2026-12-25"
+    },
+    "openeta-model": {
+      "title": "ETA-RL-27B: model card",
+      "publisher": "OpenMOSS Team",
+      "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    },
+    "drift-rc2": {
+      "title": "Drift v1.0.0-rc.2",
+      "publisher": "CutWire Studios",
+      "url": "https://github.com/CutWire-Studios/Drift/releases/tag/v1.0.0-rc.2",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00",
+      "publishedAt": "2026-12-27"
+    },
+    "shotcut-alpha": {
+      "title": "Try out Alpha Version 26.12.26: A Preview of 27.1",
+      "publisher": "Shotcut",
+      "url": "https://forum.shotcut.org/t/try-out-alpha-version-26-12-26-a-preview-of-27-1/52454",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00",
+      "publishedAt": "2026-12-27"
+    },
+    "epic-mv3": {
+      "title": "Monument Valley 3 — базовая игра, срок акции",
+      "publisher": "Epic Games Store",
+      "url": "https://store.epicgames.com/p/monument-valley-3-e8f642?lang=ru",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    },
+    "mv3-report": {
+      "title": "Cozy atmospheric puzzler stars as post-Christmas Epic Games Store mystery free game",
+      "publisher": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/Cozy-atmospheric-puzzler-stars-as-post-Christmas-Epic-Games-Store-mystery-free-game.1489465.0.html",
+      "kind": "report",
+      "checkedAt": "2026-12-28T05:13:01+01:00",
+      "publishedAt": "2026-12-27"
+    },
+    "charisma-main-pv": {
+      "title": "Основной трейлер и расписание премьеры Charisma",
+      "publisher": "Charisma — официальный сайт",
+      "url": "https://charisma-house.com/news/3347/",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00",
+      "publishedAt": "2026-12-27"
+    },
+    "federation-two-cities": {
+      "title": "A Tale of Two Cities — карточка продюсера и команда",
+      "publisher": "Federation Studios",
+      "url": "https://federationstudios.com/is/a-tale-of-two-cities/",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    },
+    "saraputt-two-cities": {
+      "title": "Британский релиз A Tale of Two Cities",
+      "publisher": "Sara Putt Associates",
+      "url": "https://saraputt.co.uk/a-tale-of-two-cities/",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00",
+      "publishedAt": "2026-12-15"
+    },
+    "tvguide-two-cities": {
+      "title": "Расписание четырёх эпизодов A Tale of Two Cities",
+      "publisher": "TV Guide",
+      "url": "https://www.tvguide.co.uk/articles/a-tale-of-two-cities-bbc-one-adaptation-charles-dickens-epic-social-drama-plot-cast-start-date-filming-locations/",
+      "kind": "report",
+      "checkedAt": "2026-12-28T05:13:01+01:00",
+      "publishedAt": "2026-12-20"
+    },
+    "knh-show": {
+      "title": "Przesilenie zimowe — карточка сеанса",
+      "publisher": "Kino Nowe Horyzonty",
+      "url": "https://www.kinonh.pl/op.s?id=21844",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    },
+    "radio-knh-dec19": {
+      "title": "Filmowy grudzień w Kinie Nowe Horyzonty — интервью с представителем кинотеатра",
+      "publisher": "Radio Rodzina",
+      "url": "https://www.radiorodzina.pl/nasze-audycje/filmowy-grudzien-w-kinie-nowe-horyzonty/",
+      "kind": "report",
+      "publishedAt": "2026-12-19",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "wroclaw-simulator-3d",
+      "category": "wroclaw",
+      "title": "Вроцлав стал трёхмерным браузерным симулятором",
+      "summary": "Городской портал рассказал о частном браузерном проекте Tycode: по данным разработчиков, в цифровую модель вошли 152 тыс. реальных зданий на основе открытых карт и геоданных. Город можно изучать пешком, на автомобиле или велосипеде.",
+      "why": "Наглядный пример применения геоданных и 3D-графики для интерактивного городского опыта.",
+      "publishedAt": "2026-12-27T13:52:00+01:00",
+      "eventDate": "2026-12-25",
+      "refs": [
+        "city-simulator"
+      ],
+      "detail": "Премьера, по словам разработчиков, состоялась вечером 25 декабря. Это не официальное приложение мэрии; возможность запуска игры отдельно не подтверждена.",
+      "image": {
+        "alt": "Редакционная схема: открытые картографические данные переходят в интерактивную трёхмерную модель; разработчики сообщают о 152 тыс. зданий.",
+        "width": 960,
+        "height": 408,
+        "variants": [
+          {
+            "src": "assets/media/f685af85ceb5af81965c56ab9ebcee21f03e2b4ab01c4fb0624a9684efd0ca24/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/f685af85ceb5af81965c56ab9ebcee21f03e2b4ab01c4fb0624a9684efd0ca24/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "credit": "Оригинальная редакционная схема по сообщению Wrocław.pl о проекте Tycode; условный квартал, не кадр игры.",
+        "sourceUrl": "https://www.wroclaw.pl/przedsiebiorczy-wroclaw/wroclawski-symulator-gra-prawie-jak-gta-wroclaw"
+      }
+    },
+    {
+      "id": "wielkopolska-108-anniversary",
+      "category": "poland",
+      "title": "Польша отмечает 108-летие Великопольского восстания",
+      "summary": "26–27 декабря в Познани прошли памятные мероприятия, в том числе реконструкция прибытия Игнация Падеревского на историческом поезде. Сегодня программа продолжится в Варшаве: запланировано возложение цветов у Могилы Неизвестного Солдата и на Воинском кладбище.",
+      "why": "История восстановления независимости Польши становится ближе через музейную хронику и открытые памятные мероприятия.",
+      "publishedAt": "2026-12-27",
+      "eventDate": "2026-12-28",
+      "refs": [
+        "poznan-news",
+        "poznan-museum",
+        "poznan-program"
+      ],
+      "detail": "Материал TVP3 опубликован 27 декабря, музей представил фотохронику событий. Сегодняшняя программа пока остаётся анонсом."
+    },
+    {
+      "id": "iss-spare-pump-installed",
+      "category": "world",
+      "title": "На МКС установлен запасной насос",
+      "summary": "NASA сообщила, что во время второго выхода в открытый космос астронавты установили запасной насосный модуль и подключили пять электрических кабелей. Следующий выход для подключения четырёх жидкостных линий планируется не ранее 29 декабря.",
+      "why": "Вчера речь шла о плане ремонта; теперь есть подтверждённый новый результат, но работа ещё не завершена.",
+      "publishedAt": "2026-12-27",
+      "eventDate": "2026-12-27",
+      "refs": [
+        "nasa-pump"
+      ]
+    },
+    {
+      "id": "openeta-rl-robotics",
+      "category": "ai",
+      "title": "OpenMOSS открыла инструменты обучения ИИ-агентов",
+      "summary": "OpenETA-RL предлагает открытую среду обучения и оценки для робототехники; веса ETA-RL-27B доступны под Apache 2.0. Команда сообщила об успехе в 1 736 из 2 190 симуляционных эпизодов.",
+      "why": "Можно изучать воспроизводимый подход к обучению агента в симуляции. Это результаты собственной оценки команды, не гарантия работы на физическом роботе.",
+      "publishedAt": "2026-12-25",
+      "eventDate": "2026-12-25",
+      "refs": [
+        "openeta-git",
+        "openeta-model"
+      ]
+    },
+    {
+      "id": "drift-rc2-3d",
+      "category": "3d",
+      "title": "Drift RC2 получил инструменты 3D-сборки в видеоредакторе",
+      "summary": "Предварительный релиз Drift добавляет 3D-узлы и скрипты, текст, клоны, материалы, освещение, тени, HDR, bloom и глубину резкости.",
+      "why": "Интересный пример объединения пространственной визуализации и монтажа; RC2 стоит изучать на тестовом проекте.",
+      "publishedAt": "2026-12-27",
+      "eventDate": "2026-12-27",
+      "refs": [
+        "drift-rc2"
+      ]
+    },
+    {
+      "id": "shotcut-vulkan-alpha",
+      "category": "motion",
+      "title": "Shotcut тестирует Vulkan и инструменты анимации",
+      "summary": "В альфа-версии 26.12.26 заявлены GPU-пайплайн Windows/Linux/macOS, циклы ключевых кадров, независимое сглаживание, motion blur и более быстрый скраббинг.",
+      "why": "Можно познакомиться с будущими инструментами монтажа, не заменяя ими стабильную рабочую версию.",
+      "publishedAt": "2026-12-27",
+      "eventDate": "2026-12-26",
+      "refs": [
+        "shotcut-alpha"
+      ]
+    },
+    {
+      "category": "stock_video",
+      "status": "no_update",
+      "reason": "За последние праздничные дни не найдено свежих подтверждённых официальных изменений правил загрузки или выплат авторам видео на Adobe Stock, Shutterstock и Pond5."
+    },
+    {
+      "id": "monument-valley-3-epic-free",
+      "category": "games",
+      "title": "Monument Valley 3 бесплатно до 17:00",
+      "summary": "На странице Epic Games Store для ПК указана скидка 100%. Акция заканчивается 28 декабря в 16:00 UTC, то есть в 17:00 по Варшаве. Это одиночная головоломка от ustwo games с невозможной архитектурой, оптическими иллюзиями и меняющимися приливами.",
+      "why": "Хороший пример того, как перспектива и геометрия становятся механикой игры, а не только декорацией.",
+      "publishedAt": "2026-12-27",
+      "eventDate": "2026-12-28",
+      "refs": [
+        "epic-mv3",
+        "mv3-report"
+      ],
+      "detail": "Проверено утром 28 декабря; предложение ограничено сроком, наличие нужно сверить на странице магазина."
+    },
+    {
+      "id": "charisma-main-trailer",
+      "category": "anime",
+      "title": "Вышел основной трейлер аниме Charisma",
+      "summary": "27 декабря создатели показали новый трейлер комедии о семи необычных соседях по дому. Первый эфир запланирован на 7 января 2027 года в Японии; японская онлайн-премьера — в ночь на 8 января.",
+      "why": "Трейлер показывает, как дизайн персонажей и визуальный юмор передают индивидуальность семи героев. Международный релиз пока не подтверждён.",
+      "publishedAt": "2026-12-27",
+      "eventDate": "2027-01-07",
+      "refs": [
+        "charisma-main-pv"
+      ]
+    },
+    {
+      "id": "holdovers-echo-28dec",
+      "category": "cinema",
+      "title": "Вечером «Оставленные» на большом экране во Вроцлаве",
+      "summary": "Сегодня, 28 декабря, в 19:30 Kino Nowe Horyzonty (Kazimierza Wielkiego 19a–21) покажет «Оставленных» (Przesilenie zimowe, 2023) Александра Пэйна в цикле Echo. Продолжительность 133 минуты, оригинальная английская дорожка с субтитрами.",
+      "why": "Зимняя история о трёх оставшихся на праздники в пустом интернате людях возвращается в кинозал. Это специальный показ, а не новый релиз. Проверь наличие билетов перед визитом.",
+      "publishedAt": "2026-12-19",
+      "eventDate": "2026-12-28",
+      "detail": "Анонс программы опубликован 19 декабря, официальный сайт кинотеатра подтверждает сеанс 28 декабря.",
+      "refs": [
+        "radio-knh-dec19",
+        "knh-show"
+      ]
+    },
+    {
+      "id": "two-cities-bbc-dec28",
+      "category": "series",
+      "title": "BBC завершает праздничный показ «Повести о двух городах»",
+      "summary": "27 декабря в Великобритании стартовала четырёхсерийная экранизация романа Диккенса с Китом Харингтоном, Франсуа Сивилем и Миррен Мак. По расписанию TV Guide, последние две части показывают 28 декабря на BBC One.",
+      "why": "Новая интерпретация исторической драмы соединяет судьбы героев в Лондоне и Париже накануне Французской революции. Доступность в Польше не подтверждена.",
+      "publishedAt": "2026-12-20",
+      "eventDate": "2026-12-28",
+      "refs": [
+        "federation-two-cities",
+        "saraputt-two-cities",
+        "tvguide-two-cities"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "v": 1,
+  "date": "2026-12-28",
+  "revision": "0518-d85e11ab",
+  "sources": {
+    "three-material-clip": {
+      "title": "Material: clippingPlanes",
+      "publisher": "Three.js Docs",
+      "url": "https://threejs.org/docs/pages/Material.html#clippingPlanes",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    },
+    "three-renderer-clip": {
+      "title": "WebGLRenderer: localClippingEnabled",
+      "publisher": "Three.js Docs",
+      "url": "https://threejs.org/docs/pages/WebGLRenderer#localClippingEnabled",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    },
+    "wsjp-chyba-ze": {
+      "title": "chyba że",
+      "publisher": "Wielki słownik języka polskiego PAN",
+      "url": "https://wsjp.pl/haslo/podglad/2343/chyba-ze",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    },
+    "bc-impersonal-passive": {
+      "title": "C1: Advanced passives review",
+      "publisher": "British Council LearnEnglish",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/advanced-passives-review",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    },
+    "irodori-imasu": {
+      "title": "Irodori Starter, Lesson 8, p. 22",
+      "publisher": "The Japan Foundation",
+      "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L08.pdf#page=22",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    }
+  },
+  "course": {
+    "category": "course",
+    "id": "three-local-clipping-cutaway",
+    "title": "Three.js: вскрыть корпус, не меняя геометрию",
+    "summary": "Локальная плоскость обрезки открывает внутренние узлы модели, сохраняя исходные меши.",
+    "why": "Интерактивный разрез помогает объяснять работу механизмов без дополнительных моделей и перестройки сцены.",
+    "refs": [
+      "three-material-clip",
+      "three-renderer-clip"
+    ],
+    "url": "https://threejs.org/docs/pages/Material.html#clippingPlanes",
+    "language": "Документация на английском, упражнение на русском",
+    "level": "Средний–продвинутый: Three.js / WebGL",
+    "minutes": 35,
+    "outcome": "Небольшой интерактивный технический разрез с ползунком и двумя контрольными изображениями: корпус целиком и открытый механизм.",
+    "exercise": "Создай из BoxGeometry корпус шириной 3 единицы в центре сцены, внутри него размести условный вал и два небольших цветных механических узла. Поставь камеру со стороны отрицательной оси X, включи renderer.localClippingEnabled = true. Создай plane = new THREE.Plane(new THREE.Vector3(1,0,0), 1.6) и назначь clippingPlanes: [plane] только отдельному материалу корпуса; материал внутренних деталей и пола оставь без обрезки. Добавь ползунок от −0.2 до 1.6, меняющий plane.constant, затем обновляй изображение. Зафиксируй два состояния: 1.6 — внешний корпус целиком, 0 — видна внутренняя часть. Убедись, что внутренние детали и пол не обрезаются, а изменение ползунка не перестраивает геометрию.",
+    "detail": "Плоскость задана в мировых координатах; скрываются фрагменты с отрицательным знаковым расстоянием до неё. Этот приём не создаёт физической поверхности среза: для заливки сечения потребуется отдельная техника. Если включены тени, проверь clipShadows у материала. Документация бесплатна, регистрация не нужна.",
+    "image": {
+      "alt": "Схематическое сравнение корпуса целиком и корпуса с локальной обрезкой материала, который открывает цветные внутренние детали.",
+      "width": 960,
+      "height": 408,
+      "variants": [
+        {
+          "src": "assets/media/4a0664e2ad806fe8ead80ae4198a67557731549a3190d6c4c0be489d4c91fa49/480.webp",
+          "width": 480,
+          "type": "image/webp"
+        },
+        {
+          "src": "assets/media/4a0664e2ad806fe8ead80ae4198a67557731549a3190d6c4c0be489d4c91fa49/960.webp",
+          "width": 960,
+          "type": "image/webp"
+        }
+      ],
+      "credit": "Оригинальная редакционная схема принципа local clipping; не экран приложения.",
+      "sourceUrl": "https://threejs.org/docs/pages/Material.html#clippingPlanes"
+    }
+  },
+  "lessons": [
+    {
+      "id": "pl-chyba-ze",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A2–B1",
+      "title": "Chyba że — если только не",
+      "story": "Уточни план и назови одно условие, которое его изменит.",
+      "words": [
+        {
+          "term": "chyba że",
+          "translation": "если только не, разве что"
+        },
+        {
+          "term": "spacer",
+          "translation": "прогулка"
+        },
+        {
+          "term": "odwołać",
+          "translation": "отменить"
+        },
+        {
+          "term": "zacznie padać",
+          "translation": "начнётся дождь"
+        },
+        {
+          "term": "przedłużyć się",
+          "translation": "затянуться"
+        }
+      ],
+      "rule": "Chyba że вводит исключение к тому, что сказано раньше. В полном предложении ставь перед союзом запятую. Условное придаточное не требует обязательного отрицания: Wyjdziemy, chyba że zacznie padać — выйдем, если только не начнётся дождь.",
+      "dialogue": [
+        "Idziemy dziś na spacer? — Идём сегодня гулять?",
+        "Tak, chyba że zacznie padać. — Да, если только не начнётся дождь."
+      ],
+      "exercise": "Соедини два предложения, выразив исключение: Przyjdę o szóstej. Spotkanie się przedłuży.",
+      "answer": "Przyjdę o szóstej, chyba że spotkanie się przedłuży.",
+      "refs": [
+        "wsjp-chyba-ze"
+      ]
+    },
+    {
+      "id": "en-impersonal-passive",
+      "track": "en",
+      "language": "Английский",
+      "level": "C1",
+      "title": "Is believed to — передавать сведения нейтрально",
+      "story": "В отчёте отделяй установленные факты от чужих предположений.",
+      "words": [
+        {
+          "term": "to estimate",
+          "translation": "оценивать приблизительно"
+        },
+        {
+          "term": "to report",
+          "translation": "сообщать"
+        },
+        {
+          "term": "to believe",
+          "translation": "полагать"
+        },
+        {
+          "term": "to verify",
+          "translation": "проверять достоверность"
+        }
+      ],
+      "rule": "Для передачи мнения используют It is believed that + придаточное или subject + is believed to + инфинитив. Событие, которое произошло раньше момента сообщения, передавай через to have + V3. Такая конструкция не превращает предположение в факт.",
+      "dialogue": [
+        "What does the preliminary report say?",
+        "The component is believed to have failed before the inspection, but this has not been verified."
+      ],
+      "exercise": "Переформулируй: Engineers estimate that the prototype weighs 40 kg. People believe that the fault appeared yesterday.",
+      "answer": "The prototype is estimated to weigh 40 kg. The fault is believed to have appeared yesterday.",
+      "refs": [
+        "bc-impersonal-passive"
+      ]
+    },
+    {
+      "id": "ja-ga-imasu",
+      "track": "discovery",
+      "language": "Японский",
+      "level": "A0",
+      "title": "〜がいます — здесь есть собака",
+      "story": "На прогулке скажи, что в определённом месте есть животное.",
+      "words": [
+        {
+          "term": "犬 (inu)",
+          "translation": "собака"
+        },
+        {
+          "term": "猫 (neko)",
+          "translation": "кошка"
+        },
+        {
+          "term": "公園 (kōen)",
+          "translation": "парк"
+        },
+        {
+          "term": "ここ (koko)",
+          "translation": "здесь"
+        },
+        {
+          "term": "います (imasu)",
+          "translation": "есть, находится (о людях и животных)"
+        }
+      ],
+      "rule": "Для людей и животных: место + に (ni) + кто + が (ga) + います (imasu). Для неодушевлённых предметов вместо います используется あります (arimasu). Вопрос строится добавлением か (ka).",
+      "dialogue": [
+        "ここに犬がいますか？ (Koko ni inu ga imasu ka?) — Здесь есть собака?",
+        "はい、います。 (Hai, imasu.) — Да, есть."
+      ],
+      "exercise": "Скажи: «В парке есть кошка», используя 公園 (kōen) и 猫 (neko).",
+      "answer": "公園に猫がいます。 (Kōen ni neko ga imasu.)",
+      "refs": [
+        "irodori-imasu"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "v": 1,
+  "date": "2026-12-28",
+  "revision": "0518-d85e11ab",
+  "sources": {
+    "city-weather": {
+      "title": "Погода во Вроцлаве: текущее наблюдение",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/dla-mieszkanca/weather/weather",
+      "kind": "weather",
+      "checkedAt": "2026-12-28T05:12:00+01:00"
+    },
+    "hourly-weather": {
+      "title": "Почасовой прогноз на 28 декабря",
+      "publisher": "MeteoAtlas",
+      "url": "https://meteoatlas.pl/polska/wroclaw-52790",
+      "kind": "weather",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    },
+    "solar-times": {
+      "title": "Восход и закат 28 декабря 2026",
+      "publisher": "Kalendarz LiveCity",
+      "url": "https://kalendarz.livecity.pl/sunrise-sunset/Wroc%C5%82aw/28-grudnia-2026",
+      "kind": "weather",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    },
+    "walden": {
+      "title": "Walden: Where I Lived, and What I Lived For",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/205/205-h/205-h.htm",
+      "kind": "primary",
+      "checkedAt": "2026-12-28T05:13:01+01:00"
+    }
+  },
+  "greeting": "Доброе утро",
+  "brief": "Во Вроцлаве сегодня прохладно и ветрено, с дождём утром и в середине дня. Городской портал рассказал о новом интерактивном симуляторе с тысячами реальных зданий. В практикуме открываем внутренности 3D-модели локальной обрезкой, а вечером наблюдаем, как японская анимация превращает штрих в эмоцию.",
+  "focus": "Покажи главное, не перегружая детали",
+  "weather": {
+    "status": "ok",
+    "city": "Вроцлав",
+    "asOf": "2026-12-28T05:12:00+01:00",
+    "condition": "clear",
+    "tempC": 3,
+    "feelsC": -1,
+    "sunrise": "2026-12-28T07:55:14+01:00",
+    "sunset": "2026-12-28T15:51:27+01:00",
+    "hours": [
+      {
+        "at": "2026-12-28T06:00:00+01:00",
+        "tempC": 3,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 17
+      },
+      {
+        "at": "2026-12-28T07:00:00+01:00",
+        "tempC": 3,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 18
+      },
+      {
+        "at": "2026-12-28T08:00:00+01:00",
+        "tempC": 4,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 23
+      },
+      {
+        "at": "2026-12-28T09:00:00+01:00",
+        "tempC": 4,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 22
+      },
+      {
+        "at": "2026-12-28T10:00:00+01:00",
+        "tempC": 4,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 20
+      },
+      {
+        "at": "2026-12-28T11:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 22
+      },
+      {
+        "at": "2026-12-28T12:00:00+01:00",
+        "tempC": 7,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 24
+      },
+      {
+        "at": "2026-12-28T13:00:00+01:00",
+        "tempC": 7,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 25
+      },
+      {
+        "at": "2026-12-28T14:00:00+01:00",
+        "tempC": 7,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 25
+      },
+      {
+        "at": "2026-12-28T15:00:00+01:00",
+        "tempC": 7,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 25
+      },
+      {
+        "at": "2026-12-28T16:00:00+01:00",
+        "tempC": 7,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 25
+      },
+      {
+        "at": "2026-12-28T17:00:00+01:00",
+        "tempC": 7,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 24
+      },
+      {
+        "at": "2026-12-28T18:00:00+01:00",
+        "tempC": 6,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 24
+      },
+      {
+        "at": "2026-12-28T19:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 23
+      },
+      {
+        "at": "2026-12-28T20:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 25
+      },
+      {
+        "at": "2026-12-28T21:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 25
+      },
+      {
+        "at": "2026-12-28T22:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 25
+      },
+      {
+        "at": "2026-12-28T23:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 25
+      }
+    ],
+    "tips": [
+      "Городской портал утром показывает +3 °C, ощущается −1 °C. По прогнозу дождь возможен утром и в обед.",
+      "Окно для прогулки около 15:00–15:45: +7 °C, по почасовому прогнозу без дождя, ветер около 25 км/ч. На всякий случай возьми непромокаемую куртку.",
+      "Закат в 15:51. Вечером возможно возвращение дождя; проверяй свежий прогноз перед выходом."
+    ],
+    "refs": [
+      "city-weather",
+      "hourly-weather",
+      "solar-times"
+    ]
+  },
+  "calendar": {
+    "status": "unavailable",
+    "items": []
+  },
+  "plans": {
+    "status": "unavailable",
+    "items": []
+  },
+  "advice": [
+    {
+      "id": "camera-before-clipping",
+      "title": "Проверь разрез с двух ракурсов",
+      "why": "Одна и та же плоскость может удачно раскрыть механизм с одной точки и скрыть его с другой.",
+      "minutes": 10,
+      "kind": "growth"
+    }
+  ],
+  "quote": {
+    "text": "Влиять на качество дня — вот высшее из искусств.",
+    "original": "To affect the quality of the day, that is the highest of arts.",
+    "author": "Генри Дэвид Торо",
+    "work": "Walden (1854)",
+    "context": "Редакционный перевод. В главе о том, ради чего он жил у пруда, Торо говорит о внимательном отношении к повседневности.",
+    "refs": [
+      "walden"
+    ]
+  },
+  "highlights": [
+    {
+      "section": "news",
+      "id": "wroclaw-simulator-3d",
+      "title": "Вроцлав в интерактивной 3D-модели"
+    },
+    {
+      "section": "learn",
+      "id": "three-local-clipping-cutaway",
+      "title": "Three.js: открыть корпус без ремоделинга"
+    },
+    {
+      "section": "evening",
+      "id": "princess-kaguya-2013",
+      "title": "«Принцесса Кагуя»: оживший штрих"
+    }
+  ]
+}

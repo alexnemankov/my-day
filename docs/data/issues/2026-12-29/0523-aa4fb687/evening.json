@@ -1,0 +1,307 @@
+{
+  "v": 1,
+  "date": "2026-12-29",
+  "revision": "0523-aa4fb687",
+  "sources": {
+    "hunt-for-wilderpeople-2016-primary": {
+      "title": "Hunt for the Wilderpeople",
+      "publisher": "Официальный сайт фильма",
+      "url": "https://wilderpeople.film/",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "hunt-for-wilderpeople-2016-review": {
+      "title": "Hunt for the Wilderpeople review",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/film/2016/sep/18/hunt-for-the-wilderpeople-review-unpolished-charm",
+      "kind": "review",
+      "checkedAt": "2026-12-29T05:23:00+01:00",
+      "publishedAt": "2016-09-18"
+    },
+    "secret-of-kells-2009-primary": {
+      "title": "The Secret of Kells",
+      "publisher": "Cartoon Saloon",
+      "url": "https://www.cartoonsaloon.ie/irish-animation-studio/feature-films/the-secret-of-kells/",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "secret-of-kells-2009-review": {
+      "title": "The Secret of Kells, programme notes",
+      "publisher": "BFI / Sight and Sound",
+      "url": "https://bfidatadigipres.github.io/cartoon%20saloon%20at%2025/2024/01/06/secret-of-kells/",
+      "kind": "review",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "hana-alice-2015-primary": {
+      "title": "The Case of Hana & Alice",
+      "publisher": "Nippon TV",
+      "url": "https://www.ntv.co.jp/english/pc/2015/02/the-case-of-hana-and-alice.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "hana-alice-2015-review": {
+      "title": "Review: The Case of Hana and Alice",
+      "publisher": "Animation World Network",
+      "url": "https://www.awn.com/animationworld/review-case-hana-and-alice",
+      "kind": "review",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "rams-2018-primary": {
+      "title": "Rams",
+      "publisher": "Гэри Хаствит",
+      "url": "https://www.hustwit.com/rams/",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "rams-2018-review": {
+      "title": "Review: Rams",
+      "publisher": "POV Magazine",
+      "url": "https://povmagazine.com/review-rams/",
+      "kind": "review",
+      "checkedAt": "2026-12-29T05:23:00+01:00",
+      "publishedAt": "2018-12-07"
+    },
+    "snow-leopard-1978-primary": {
+      "title": "The Snow Leopard",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/321995/the-snow-leopard-by-peter-matthiessen-introduction-by-pico-iyer/",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "snow-leopard-1978-review": {
+      "title": "Zen and the Art of Watching",
+      "publisher": "TIME",
+      "url": "https://time.com/archive/6881351/books-zen-and-the-art-of-watching/",
+      "kind": "review",
+      "checkedAt": "2026-12-29T05:23:00+01:00",
+      "publishedAt": "1978-08-07"
+    },
+    "sabrina-2018-primary": {
+      "title": "Sabrina",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/853585/sabrina-by-nick-drnaso/",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "sabrina-2018-review": {
+      "title": "Sabrina",
+      "publisher": "Publishers Weekly",
+      "url": "https://www.publishersweekly.com/9781770463165",
+      "kind": "review",
+      "checkedAt": "2026-12-29T05:23:00+01:00",
+      "publishedAt": "2018-01-08"
+    },
+    "summit-of-gods-1-2009-primary": {
+      "title": "The Summit of the Gods, Vol. 1",
+      "publisher": "IPG / Fanfare-Ponent Mon",
+      "url": "https://www.ipgbook.com/summit-of-the-gods-vol-1-products-9788496427877.php",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "summit-of-gods-1-2009-review": {
+      "title": "The Summit of the Gods 1",
+      "publisher": "The Slings & Arrows",
+      "url": "https://theslingsandarrows.com/the-summit-of-the-gods-1/",
+      "kind": "review",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "hunt-for-wilderpeople-2016",
+      "category": "film",
+      "title": "Охота на дикарей",
+      "originalTitle": "Hunt for the Wilderpeople",
+      "year": 2016,
+      "creators": [
+        "Тайка Вайтити"
+      ],
+      "genres": [
+        "Приключения",
+        "Комедия",
+        "Драма"
+      ],
+      "summary": "Подросток Рики и его угрюмый приёмный дядя оказываются в новозеландской глуши, где недоразумение превращается в настоящее преследование.",
+      "why": "Тёплая, неожиданно смешная история о дружбе людей, у которых поначалу нет ничего общего.",
+      "watchFor": "Горные пейзажи и монтаж по главам обыгрывают масштаб маленьких приключений.",
+      "refs": [
+        "hunt-for-wilderpeople-2016-primary"
+      ],
+      "critics": {
+        "summary": "Венди Айд выделяет естественность героев и трогательные детали в необычном комедийном дуэте.",
+        "refs": [
+          "hunt-for-wilderpeople-2016-review"
+        ]
+      },
+      "minutes": 101
+    },
+    {
+      "id": "secret-of-kells-2009",
+      "category": "animation",
+      "title": "Тайна Келлс",
+      "originalTitle": "The Secret of Kells",
+      "year": 2009,
+      "creators": [
+        "Томм Мур",
+        "Нора Туми"
+      ],
+      "genres": [
+        "Рисованная анимация",
+        "Фольклор",
+        "Фэнтези"
+      ],
+      "summary": "Мальчик Брендан учится искусству рукописной книги в средневековом ирландском монастыре и ради её завершения отправляется в зачарованный лес.",
+      "why": "Прекрасный пример того, как средневековый орнамент может стать языком современной анимации.",
+      "watchFor": "Геометрические леса, плоские пространства и узоры, которые оживают при движении персонажей.",
+      "refs": [
+        "secret-of-kells-2009-primary"
+      ],
+      "critics": {
+        "summary": "Тревор Джонстон отмечает, что плоские объёмы и повторяющиеся мотивы не ограничивают анимацию, а переосмысляют средневековую графику.",
+        "refs": [
+          "secret-of-kells-2009-review"
+        ]
+      }
+    },
+    {
+      "id": "hana-alice-2015",
+      "category": "anime",
+      "title": "Случай Ханы и Алисы",
+      "originalTitle": "花とアリス殺人事件 / The Case of Hana & Alice",
+      "year": 2015,
+      "creators": [
+        "Сюндзи Иваи"
+      ],
+      "genres": [
+        "Аниме",
+        "Комедия",
+        "Повседневность"
+      ],
+      "summary": "Новенькая Алиса слышит странный школьный слух об исчезновении ученика и вместе с замкнутой соседкой Ханой становится самодеятельным сыщиком.",
+      "why": "Лёгкая загадка превращается в тонкое кино о зарождении дружбы.",
+      "watchFor": "Ротоскопическая пластика жестов и контраст простых контуров с живописным фоном.",
+      "refs": [
+        "hana-alice-2015-primary"
+      ],
+      "critics": {
+        "summary": "Рецензия отмечает сочетание CG и ротоскопии, нарочитую шероховатость и человечность героинь.",
+        "refs": [
+          "hana-alice-2015-review"
+        ]
+      },
+      "minutes": 100
+    },
+    {
+      "id": "rams-2018",
+      "category": "documentary",
+      "title": "Рамс",
+      "originalTitle": "Rams",
+      "year": 2018,
+      "creators": [
+        "Гэри Хаствит"
+      ],
+      "genres": [
+        "Документальное кино",
+        "Промышленный дизайн"
+      ],
+      "summary": "Дитер Рамс рассказывает о философии дизайна, своей работе над бытовыми предметами и тревоге из-за культуры одноразовых вещей.",
+      "why": "Необычайно актуальная попытка понять, где заканчивается украшательство и начинается настоящий дизайн.",
+      "watchFor": "Как лаконичная съёмка и монтаж следуют принципам героя.",
+      "refs": [
+        "rams-2018-primary"
+      ],
+      "critics": {
+        "summary": "Пэт Маллен отмечает, что строгая композиция и экономный монтаж воплощают принципы самого Рамса.",
+        "refs": [
+          "rams-2018-review"
+        ]
+      },
+      "minutes": 74
+    },
+    {
+      "id": "snow-leopard-1978",
+      "category": "book",
+      "title": "Снежный барс",
+      "originalTitle": "The Snow Leopard",
+      "year": 1978,
+      "creators": [
+        "Питер Маттиссен"
+      ],
+      "genres": [
+        "Путевые заметки",
+        "Природа",
+        "Философия"
+      ],
+      "summary": "Писатель и биолог отправляются в высокогорья Непала изучать голубых баранов и искать следы редкой кошки.",
+      "why": "Путешествие соединяет наблюдение за природой и медитацию о переменах и потерях.",
+      "watchFor": "Физическая тяжесть пути сочетается с паузами и точными наблюдениями за природой.",
+      "refs": [
+        "snow-leopard-1978-primary"
+      ],
+      "critics": {
+        "summary": "Р. З. Шеппард выделяет переплетение горной хроники, природы и личной истории автора.",
+        "refs": [
+          "snow-leopard-1978-review"
+        ]
+      },
+      "formatInfo": "368 страниц, Penguin Classics, 2008"
+    },
+    {
+      "id": "sabrina-2018",
+      "category": "comic",
+      "title": "Сабрина",
+      "originalTitle": "Sabrina",
+      "year": 2018,
+      "creators": [
+        "Ник Дрнасо"
+      ],
+      "genres": [
+        "Графический роман",
+        "Драма",
+        "Медиа"
+      ],
+      "summary": "После исчезновения молодой женщины её близкие пытаются справиться с неизвестностью, которую подогревают слухи и конспирологи в интернете.",
+      "why": "Сильное, тревожное исследование того, как поток информации способен изолировать человека.",
+      "watchFor": "Скупые геометрические кадры, блеклые цвета, повторение бытовых жестов и паузы между панелями.",
+      "refs": [
+        "sabrina-2018-primary"
+      ],
+      "critics": {
+        "summary": "Рецензия отмечает тщательно выстроенный рассказ и контраст повседневности с растущей паранойей.",
+        "refs": [
+          "sabrina-2018-review"
+        ]
+      },
+      "formatInfo": "204 страницы, Drawn & Quarterly"
+    },
+    {
+      "id": "summit-of-gods-1-2009",
+      "category": "manga",
+      "title": "Вершина богов, том 1",
+      "originalTitle": "The Summit of the Gods, Vol. 1",
+      "year": 2009,
+      "creators": [
+        "Дзиро Танигути",
+        "Баку Юмэмакура"
+      ],
+      "genres": [
+        "Манга",
+        "Альпинизм",
+        "Приключения"
+      ],
+      "summary": "Японский фотограф обнаруживает в Катманду старый фотоаппарат, который может быть связан с загадкой экспедиции Эвереста 1924 года.",
+      "why": "Редкая манга об альпинизме как одержимости и о цене стремления к вершине.",
+      "watchFor": "Тонкая штриховка скал, облаков и снега подчёркивает масштаб гор и одиночество человека.",
+      "refs": [
+        "summit-of-gods-1-2009-primary"
+      ],
+      "critics": {
+        "summary": "Рецензия отмечает эффектные горные пейзажи, подробную ручную штриховку и напряжённую структуру расследования.",
+        "refs": [
+          "summit-of-gods-1-2009-review"
+        ]
+      },
+      "formatInfo": "328 страниц, английское издание Fanfare/Ponent Mon, июль 2009, том 1"
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "v": 1,
+  "date": "2026-12-29",
+  "revision": "0523-aa4fb687",
+  "sources": {
+    "three-tube": {
+      "title": "TubeGeometry",
+      "publisher": "Three.js Docs",
+      "url": "https://threejs.org/docs/pages/TubeGeometry.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "three-shader": {
+      "title": "ShaderMaterial",
+      "publisher": "Three.js Docs",
+      "url": "https://threejs.org/docs/pages/ShaderMaterial.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "three-tube-source": {
+      "title": "TubeGeometry r180, исходный код",
+      "publisher": "Three.js GitHub",
+      "url": "https://github.com/mrdoob/three.js/blob/r180/src/geometries/TubeGeometry.js",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "wsjp-zaleznosci": {
+      "title": "w zależności od",
+      "publisher": "Wielki słownik języka polskiego PAN",
+      "url": "https://wsjp.pl/haslo/podglad/71353/w-zaleznosci-od",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "bc-as-if": {
+      "title": "Unreal time: as if / as though",
+      "publisher": "British Council LearnEnglish",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/unreal-time",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "iro-dni": {
+      "title": "Irodori Starter, Lesson 9 p. 8",
+      "publisher": "The Japan Foundation",
+      "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L09.pdf#page=8",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    }
+  },
+  "course": {
+    "category": "course",
+    "id": "three-tube-energy-pulse",
+    "title": "Three.js: световой импульс по кабелю",
+    "summary": "Двигающийся градиент на поверхности трубки показывает направление передачи сигнала без отдельных шариков.",
+    "why": "Один меш и обновление одного uniform позволяют создать понятный технический эффект без пересборки геометрии.",
+    "refs": [
+      "three-tube",
+      "three-shader",
+      "three-tube-source"
+    ],
+    "url": "https://threejs.org/docs/pages/ShaderMaterial.html",
+    "language": "Документация на английском, упражнение на русском",
+    "level": "Средний–продвинутый: Three.js / GLSL",
+    "minutes": 40,
+    "outcome": "Изогнутый кабель между двумя условными модулями; голубой световой импульс проходит по нему за 3 секунды с чистым возвратом в начало.",
+    "exercise": "Создай CatmullRomCurve3 из 4–5 точек и TubeGeometry(path, 96, 0.045, 8, false). В vertex shader передай uv.x во varying float vU; обычную позицию вычисли через projectionMatrix * modelViewMatrix * vec4(position,1.0). Во fragment shader вычисли d = abs(vU-uProgress), pulse = 1.0-smoothstep(0.03,0.12,d), а цвет — mix(приглушённый синий, яркий циан, pulse). Задавай uniform uProgress от −0.13 до 1.13 за 3 секунды и повторяй цикл; сравни кадры t=0 и t=3. Размести две короткие трубки с фазовым сдвигом и убедись, что геометрия не пересоздаётся.",
+    "detail": "У TubeGeometry координата UV.x идёт вдоль пути, полученного через getPointAt. Световая полоса не является частицей; это цветовой эффект. На открытом кабеле импульс исчезает за концом ленты перед повторением. ShaderMaterial работает с WebGLRenderer; документация общедоступна без регистрации.",
+    "image": {
+      "alt": "Два кадра одной схемы с условными модулями и кабелем: вытянутый световой импульс перемещается вдоль кабеля слева направо.",
+      "width": 960,
+      "height": 408,
+      "variants": [
+        {
+          "src": "assets/media/aeff89d2c40fe2e310813ff6c3c4d85e8bf4c89429a321df273cae92b91ed552/480.webp",
+          "width": 480,
+          "type": "image/webp"
+        },
+        {
+          "src": "assets/media/aeff89d2c40fe2e310813ff6c3c4d85e8bf4c89429a321df273cae92b91ed552/960.webp",
+          "width": 960,
+          "type": "image/webp"
+        }
+      ],
+      "credit": "Оригинальная редакционная схема принципа UV-градиента; не скриншот.",
+      "sourceUrl": "https://threejs.org/docs/pages/ShaderMaterial.html"
+    }
+  },
+  "lessons": [
+    {
+      "id": "pl-w-zaleznosci-od",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A2–B1",
+      "title": "W zależności od — в зависимости от",
+      "story": "Назови условие, от которого зависит решение о сроках.",
+      "words": [
+        {
+          "term": "w zależności od",
+          "translation": "в зависимости от"
+        },
+        {
+          "term": "pogoda",
+          "translation": "погода"
+        },
+        {
+          "term": "ruch",
+          "translation": "движение, трафик"
+        },
+        {
+          "term": "termin",
+          "translation": "срок, дата"
+        },
+        {
+          "term": "zmieniać się",
+          "translation": "меняться"
+        }
+      ],
+      "rule": "После w zależności od ставь родительный падеж (dopełniacz): od pogody, od ruchu, od terminu. Если вместо существительного целое придаточное, используй w zależności od tego, czy…",
+      "dialogue": [
+        "Ile potrwa podróż? — Сколько продлится поездка?",
+        "Od dwóch do trzech godzin, w zależności od ruchu. — От двух до трёх часов, в зависимости от трафика."
+      ],
+      "exercise": "Вставь правильную форму: Plan zmieni się w zależności od (pogoda).",
+      "answer": "Plan zmieni się w zależności od pogody.",
+      "refs": [
+        "wsjp-zaleznosci"
+      ]
+    },
+    {
+      "id": "en-as-if-unreal",
+      "track": "en",
+      "language": "Английский",
+      "level": "C1",
+      "title": "As if / as though — видимость и реальность",
+      "story": "Точно опиши, какое впечатление создаёт движение в сцене.",
+      "words": [
+        {
+          "term": "as if / as though",
+          "translation": "как будто"
+        },
+        {
+          "term": "to glide",
+          "translation": "скользить"
+        },
+        {
+          "term": "to float",
+          "translation": "парить"
+        },
+        {
+          "term": "to be anchored",
+          "translation": "быть закреплённым"
+        },
+        {
+          "term": "weightless",
+          "translation": "невесомый"
+        }
+      ],
+      "rule": "As if / as though описывает впечатление. Past Simple или were могут передавать воображаемую ситуацию в настоящем, Past Perfect — воображаемое уже произошедшее событие. Если говорящий считает ситуацию вполне возможной, обычные времена тоже допустимы.",
+      "dialogue": [
+        "Why does the animation look unnatural?",
+        "The platform moves as if it were weightless, although it is meant to be made of steel."
+      ],
+      "exercise": "Переформулируй с as though: The object looks stationary, but it is actually moving.",
+      "answer": "The object looks as though it were stationary, but it is actually moving.",
+      "refs": [
+        "bc-as-if"
+      ]
+    },
+    {
+      "id": "ja-nanyoubi",
+      "track": "discovery",
+      "language": "Японский",
+      "level": "A0",
+      "title": "何曜日ですか？ — какой сегодня день недели?",
+      "story": "Спроси день недели, используя простую вежливую конструкцию.",
+      "words": [
+        {
+          "term": "今日 (kyō)",
+          "translation": "сегодня"
+        },
+        {
+          "term": "明日 (ashita)",
+          "translation": "завтра"
+        },
+        {
+          "term": "何曜日 (nan-yōbi)",
+          "translation": "какой день недели"
+        },
+        {
+          "term": "火曜日 (kayōbi)",
+          "translation": "вторник"
+        },
+        {
+          "term": "水曜日 (suiyōbi)",
+          "translation": "среда"
+        },
+        {
+          "term": "木曜日 (mokuyōbi)",
+          "translation": "четверг"
+        }
+      ],
+      "rule": "Модель вопроса: 今日 は 何曜日 ですか (Kyō wa nan-yōbi desu ka?) — какой сегодня день недели? Частица は читается wa, финальная か обозначает вопрос. В ответе достаточно названия дня + です.",
+      "dialogue": [
+        "今日は何曜日ですか？ (Kyō wa nan-yōbi desu ka?) — Какой сегодня день недели?",
+        "火曜日です。 (Kayōbi desu.) — Вторник."
+      ],
+      "exercise": "Спроси, какой день недели завтра, и ответь «среда».",
+      "answer": "明日は何曜日ですか？ (Ashita wa nan-yōbi desu ka?) 水曜日です。 (Suiyōbi desu.)",
+      "refs": [
+        "iro-dni"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "v": 1,
+  "date": "2026-12-29",
+  "revision": "0523-aa4fb687",
+  "sources": {
+    "museum": {
+      "title": "Godziny otwarcia w okresie świątecznym",
+      "publisher": "Muzeum Architektury",
+      "url": "https://ma.wroc.pl/en/article/merry-christmas-nad-happy-new-year-2/",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "mycelium": {
+      "title": "Mycelium: formy z królestwa grzybów",
+      "publisher": "Muzeum Architektury",
+      "url": "https://ma.wroc.pl/pl/artykul/mycelium-formy-z-krolestwa-grzybow/",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "price": {
+      "title": "Informacje dla zwiedzających",
+      "publisher": "Muzeum Architektury",
+      "url": "https://ma.wroc.pl/pl/informacje/",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "rail": {
+      "title": "Architektura postoju: иллюстрированный атлас вокзалов",
+      "publisher": "Muzeum Architektury",
+      "url": "https://ma.wroc.pl/en/article/architektura-postoju-ilustrowany-atlas-wybranych-dworcow-dolnego-slaska/",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "newyear": {
+      "title": "Sylwester 2026: zmiany w komunikacji",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/komunikacja/sylwester-2026-we-wroclawiu-zmiany-w-komunikacji-zamkniete-ulice-objazdy-i-parkingi",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "mycelium-architecture",
+      "category": "local",
+      "title": "Архитектура из грибного мицелия",
+      "summary": "Выставка Mycelium в Музее архитектуры (Bernardyńska 7) открыта сегодня 10:00–17:00, обычный билет 20 zł, льготный 14 zł; в среду вход бесплатный. Проект посвящён материалам и органическим формам.",
+      "why": "Полезно увидеть живые природные структуры как материал для дизайна.",
+      "refs": [
+        "museum",
+        "mycelium",
+        "price"
+      ]
+    },
+    {
+      "id": "rail-stations-atlas",
+      "category": "local",
+      "title": "Вокзалы Нижней Силезии в графическом атласе",
+      "summary": "В том же музее до 10 января выставлен иллюстрированный атлас избранных вокзалов Нижней Силезии Госии Кулик.",
+      "why": "Можно совместить два экспозиционных сюжета и посмотреть, как художник передаёт архитектурные особенности.",
+      "refs": [
+        "rail",
+        "museum"
+      ]
+    },
+    {
+      "id": "newyear-transport",
+      "category": "local",
+      "title": "Заранее: перекрытия на Новый год",
+      "summary": "31 декабря с 18:00 до 1 января 04:00 город планирует перекрытия и объезды в центре, в том числе в районе Kazimierza Wielkiego.",
+      "why": "Перед поездкой в центр 31 декабря стоит свериться с официальной схемой маршрутов.",
+      "refs": [
+        "newyear"
+      ]
+    }
+  ]
+}

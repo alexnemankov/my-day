@@ -1,0 +1,278 @@
+{
+  "v": 1,
+  "date": "2026-12-29",
+  "revision": "0523-aa4fb687",
+  "sources": {
+    "olbin": {
+      "title": "Pierwszy etap remontu wielkiego podwórka na Ołbinie skończony",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/inwestycje-wroclaw/pierwszy-etap-remontu-wielkiego-podworka-na-olbinie-skonczony-bruk-zastapil-gruntowy-dojazd",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00",
+      "publishedAt": "2026-12-28T18:42:00+01:00"
+    },
+    "cabinet": {
+      "title": "Porządek obrad Rady Ministrów, 29 grudnia",
+      "publisher": "Kancelaria Prezesa Rady Ministrów",
+      "url": "https://www.gov.pl/web/premier/porzadek-obrad-rm-2026",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00",
+      "publishedAt": "2026-12-23"
+    },
+    "iride": {
+      "title": "Six radar satellites join Italy’s IRIDE",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00",
+      "publishedAt": "2026-12-28"
+    },
+    "gemini": {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "publisher": "Google DeepMind",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00",
+      "publishedAt": "2026-12-27"
+    },
+    "three": {
+      "title": "DepthTexture with MSAA on Quest 2, issue #36151",
+      "publisher": "Three.js GitHub",
+      "url": "https://github.com/mrdoob/three.js/issues/36151",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00",
+      "publishedAt": "2026-12-28"
+    },
+    "effectcraft": {
+      "title": "EffectCraft mesh generation #5810",
+      "publisher": "EffectCraft GitHub",
+      "url": "https://github.com/storytold/effectcraft/pull/5810",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00",
+      "publishedAt": "2026-12-28"
+    },
+    "nightly": {
+      "title": "Nightly v0.27.0, 28 декабря",
+      "publisher": "EffectCraft GitHub",
+      "url": "https://github.com/storytold/effectcraft/releases/tag/v0.27.0-nightly.20261228.52219119362.1.gb2af70654a77",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00",
+      "publishedAt": "2026-12-28"
+    },
+    "epic": {
+      "title": "Alien: Isolation, бесплатное предложение PC",
+      "publisher": "Epic Games Store",
+      "url": "https://store.epicgames.com/p/alien-isolation?lang=pl",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "anime": {
+      "title": "Firefly Wedding, анонс второго сезона",
+      "publisher": "Официальный сайт аниме",
+      "url": "https://hotaru-anime.com/news/409/",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00",
+      "publishedAt": "2026-12-26"
+    },
+    "cinema": {
+      "title": "Natura miłości, карточка сеанса",
+      "publisher": "Kino Nowe Horyzonty",
+      "url": "https://www.kinonh.pl/op.s?id=23412",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "cityCinema": {
+      "title": "Natura miłości, афиша",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/go/wydarzenia/kino/1419565-natura-milosci",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "netflix": {
+      "title": "High Korea: Under the Influence premieres December 29",
+      "publisher": "Netflix",
+      "url": "https://about.netflix.com/en/news/high-korea-under-the-influence-premieres-december-29",
+      "kind": "primary",
+      "checkedAt": "2026-12-29T05:23:00+01:00",
+      "publishedAt": "2026-11-30"
+    },
+    "justwatch": {
+      "title": "High Korea: Under the Influence, Польша",
+      "publisher": "JustWatch",
+      "url": "https://www.justwatch.com/pl/serial/high-korea-under-the-influence",
+      "kind": "report",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "game-report": {
+      "title": "Epic reveals Alien: Isolation as a mystery free game",
+      "publisher": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/Epic-Games-Store-drops-acclaimed-AAA-survival-horror-as-latest-mystery-free-game.1490206.0.html",
+      "kind": "report",
+      "publishedAt": "2026-12-28",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    },
+    "cinema-preview": {
+      "title": "Przedpremiery świąteczno-noworoczne",
+      "publisher": "Kino Nowe Horyzonty",
+      "url": "https://www.kinonh.pl/akt.s?id=6438",
+      "kind": "primary",
+      "publishedAt": "2026-12-16",
+      "checkedAt": "2026-12-29T05:23:00+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "olbin-courtyard",
+      "category": "wroclaw",
+      "title": "На Ольбине завершён первый этап реконструкции двора",
+      "summary": "В квартале Sienkiewicza–Reja–Nowowiejska–Piastowska на ул. Krzywa уложили гранитную брусчатку и проложили водоотвод. Теперь проект двора площадью 1,7 га переходит к парковкам, озеленению и рекреационным зонам.",
+      "why": "Пример того, как во Вроцлаве переустраивают крупные внутренние дворы, сочетая доступ и зелёные зоны.",
+      "refs": [
+        "olbin"
+      ],
+      "publishedAt": "2026-12-28T18:42:00+01:00",
+      "eventDate": "2026-12-28",
+      "detail": "Город оценивает весь проект примерно в 15 млн zł, окончание ожидается в первом полугодии 2028 года.",
+      "image": {
+        "alt": "Условная схема двух этапов двора на Ольбине: готовая брусчатка и водоотвод, затем озеленение, парковки и рекреация.",
+        "width": 960,
+        "height": 408,
+        "variants": [
+          {
+            "src": "assets/media/43a80e8084182880b0fac895f533e5b0ced9012a82882add11bff5a4e6bb39b7/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/43a80e8084182880b0fac895f533e5b0ced9012a82882add11bff5a4e6bb39b7/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "credit": "Оригинальная редакционная схема по сообщению Wrocław.pl. Не является точной картой или проектом.",
+        "sourceUrl": "https://www.wroclaw.pl/inwestycje-wroclaw/pierwszy-etap-remontu-wielkiego-podworka-na-olbinie-skonczony-bruk-zastapil-gruntowy-dojazd"
+      }
+    },
+    {
+      "id": "cabinet-digital-records",
+      "category": "poland",
+      "title": "Правительство обсудит отказ от повторной подачи цифровых документов",
+      "summary": "В повестке заседания Совета министров сегодня в 12:00 значится проект UDER96: предлагается отказаться от требования приносить отдельные документы, уже имеющиеся в цифровых государственных реестрах.",
+      "why": "Меньше повторных справок может упростить общение с учреждениями.",
+      "refs": [
+        "cabinet"
+      ],
+      "publishedAt": "2026-12-23",
+      "eventDate": "2026-12-29",
+      "detail": "Это проект и пункт повестки, а не вступивший в силу закон."
+    },
+    {
+      "id": "iride-radar",
+      "category": "world",
+      "title": "Италия расширила спутниковую систему наблюдения Земли",
+      "summary": "ESA сообщила о добавлении шести радиолокационных спутников Nimbus SAR после запуска Vega-C. В группировке IRIDE теперь 45 спутников; радары дополняют оптические наблюдения.",
+      "why": "Данные позволяют анализировать движение грунта, воду, берега и инфраструктуру даже при облачности.",
+      "refs": [
+        "iride"
+      ],
+      "publishedAt": "2026-12-28",
+      "eventDate": "2026-12-28"
+    },
+    {
+      "id": "gemini-crypto-safeguards",
+      "category": "ai",
+      "title": "DeepMind вводит ограничения на криптоанализ",
+      "summary": "Google DeepMind объявила о защитных ограничениях для возможностей криптоанализа Gemini Carbon и Neon и об уточнении правил работы с широко используемым шифрованием.",
+      "why": "Это изменение политики и мер безопасности, а не анонс новой модели.",
+      "refs": [
+        "gemini"
+      ],
+      "publishedAt": "2026-12-27",
+      "eventDate": "2026-12-27"
+    },
+    {
+      "id": "three-quest-msaa-depth",
+      "category": "3d",
+      "title": "Three.js: проверка depthTexture и MSAA на Quest 2",
+      "summary": "В репозитории Three.js 28 декабря открыли сообщение с воспроизводимым примером проблемы depthTexture при MSAA на Quest 2. Исправление пока не подтверждено.",
+      "why": "Если VR-сцена использует постобработку глубины, стоит проверить её на целевом устройстве.",
+      "refs": [
+        "three"
+      ],
+      "publishedAt": "2026-12-28",
+      "eventDate": "2026-12-28"
+    },
+    {
+      "id": "effectcraft-nightly",
+      "category": "motion",
+      "title": "EffectCraft обновил генерацию 3D-геометрии",
+      "summary": "В ночную сборку вошёл объединённый код построения примитивов и объёмного текста. Некорректные формы получают предупреждения; некоторые фаски могут выглядеть иначе.",
+      "why": "Тестировать на отдельном проекте: изменения полезны для типографики и 3D-монтажа, но это не стабильный релиз.",
+      "refs": [
+        "effectcraft",
+        "nightly"
+      ],
+      "publishedAt": "2026-12-28",
+      "eventDate": "2026-12-28"
+    },
+    {
+      "category": "stock_video",
+      "status": "no_update",
+      "reason": "Не найдено свежих подтверждённых изменений правил загрузки или выплат авторам видеостоков за последние 72 часа."
+    },
+    {
+      "id": "alien-isolation-epic",
+      "category": "games",
+      "title": "Alien: Isolation бесплатно для PC до 17:00",
+      "summary": "Epic Games Store показывает базовую игру со скидкой 100% до 16:00 UTC 29 декабря, то есть 17:00 по Варшаве. Это предложение для Windows, не для Xbox и не комплект DLC.",
+      "why": "Атмосферный стелс-хоррор с сильной художественной постановкой; забрать можно до окончания акции.",
+      "refs": [
+        "epic",
+        "game-report"
+      ],
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "firefly-wedding-s2",
+      "category": "anime",
+      "title": "Firefly Wedding продолжится в 2027 году",
+      "summary": "Официальный сайт аниме после финала сезона объявил продолжение и опубликовал тизер. Точный месяц премьеры пока не назван.",
+      "why": "Можно посмотреть тизер, не принимая неподтверждённую дату за расписание.",
+      "refs": [
+        "anime"
+      ],
+      "publishedAt": "2026-12-26",
+      "eventDate": "2026-12-26"
+    },
+    {
+      "id": "natura-milosci-preview",
+      "category": "cinema",
+      "title": "«Natura miłości» — предпремьера сегодня в 20:00",
+      "summary": "В Kino Nowe Horyzonty назначен показ испанской драмы El ser querido Родриго Сорогойена. Режиссёр пытается восстановить связь с дочерью после 13 лет; хронометраж 135 минут.",
+      "why": "История о семье и кинопроизводстве подходит для спокойного авторского киновечера.",
+      "refs": [
+        "cinema",
+        "cityCinema",
+        "cinema-preview"
+      ],
+      "eventDate": "2026-12-29",
+      "detail": "Обычный прокат начинается 1 января. Наличие свободных мест необходимо проверить в кассе.",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "high-korea-netflix",
+      "category": "series",
+      "title": "Netflix: премьера документального сериала High Korea",
+      "summary": "На 29 декабря Netflix назначил мировой выпуск High Korea: Under the Influence о зависимости и общественных последствиях в Южной Корее, с интервью журналистов и участников событий.",
+      "why": "Документальный взгляд на общественную проблему вне газетных заголовков.",
+      "refs": [
+        "netflix",
+        "justwatch"
+      ],
+      "publishedAt": "2026-11-30",
+      "eventDate": "2026-12-29",
+      "detail": "Премьера заявлена официально, польская карточка присутствует в JustWatch; фактическое воспроизведение не подтверждено."
+    }
+  ]
+}

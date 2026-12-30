@@ -1,0 +1,205 @@
+{
+  "v": 1,
+  "date": "2026-12-30",
+  "revision": "0519-ff93bb30",
+  "sources": {
+    "gimp-newsprint": {
+      "title": "Newsprint",
+      "publisher": "GIMP 3.0 Documentation",
+      "url": "https://docs.gimp.org/3.0/en/gimp-filter-newsprint.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "gimp-mask": {
+      "title": "Add Layer Masks",
+      "publisher": "GIMP 3.0 Documentation",
+      "url": "https://docs.gimp.org/3.0/en/gimp-layer-mask-add.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "wsjp-porownanie": {
+      "title": "w porównaniu z",
+      "publisher": "Wielki słownik języka polskiego PAN",
+      "url": "https://wsjp.pl/index.php/haslo/podglad/46371/w-porownaniu-z",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "bc-modals-probability": {
+      "title": "Modals: probability",
+      "publisher": "British Council LearnEnglish",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/modals-probability",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "iro-past": {
+      "title": "Irodori Starter L17, grammar notes p. 19",
+      "publisher": "The Japan Foundation",
+      "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L17.pdf#page=19",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    }
+  },
+  "course": {
+    "id": "gimp-newsprint-ink-mask",
+    "category": "course",
+    "title": "GIMP: растровые точки вместо серой заливки",
+    "summary": "Оттенки серого превращаются в точки одной краски, а промежутки становятся прозрачными: декоративный эффект старой печати.",
+    "why": "Управляй плотностью точек и цветом независимо; пригодится для ретропринтов и иллюстраций.",
+    "refs": [
+      "gimp-newsprint",
+      "gimp-mask"
+    ],
+    "url": "https://docs.gimp.org/3.0/en/gimp-filter-newsprint.html",
+    "language": "Документация на английском, упражнение на русском",
+    "level": "Средний: GIMP / POD",
+    "minutes": 35,
+    "outcome": "Две версии одной полутоновой иллюстрации с мелким и крупным растром, одна краска на прозрачном фоне.",
+    "exercise": "На холсте 3000×4000 создай дубликат собственной чёрно-белой иллюстрации: фон чёрный, светлые области — будущая краска. Filters → Distorts → Newsprint: White on Black, Circle, Angle 45°, Period 12. Зафиксируй эффект на копии (Merge filter). Layer → Mask → Add Layer Masks → Grayscale copy of layer: фильтр станет маской. Выбери миниатюру самого слоя, а не маски, и залей одним цветом, например индиго. Скрывай исходник и фон, чтобы появился прозрачный промежуток. Повтори на отдельной копии с Period 28, сравни масштаб 100% и уменьшенное превью. Экспортируй PNG с альфа-каналом, проверь на двух контрастных подложках.",
+    "detail": "Period задаёт размер клетки в пикселях. Белые участки маски показывают краску, чёрные скрывают её. Это художественная имитация растра для цифрового принта, не вывод физических цветоделённых форм. Документация бесплатна, регистрация и сертификат не нужны.",
+    "image": {
+      "alt": "Два оригинальных образца кругового одноцветного растра, мелкие и крупные точки с меняющейся плотностью.",
+      "width": 960,
+      "height": 408,
+      "variants": [
+        {
+          "src": "assets/media/ef41ba4839d5fbc155c68d2fea9f86854004f688f218caf0ae3eec9e427ec996/480.webp",
+          "width": 480,
+          "type": "image/webp"
+        },
+        {
+          "src": "assets/media/ef41ba4839d5fbc155c68d2fea9f86854004f688f218caf0ae3eec9e427ec996/960.webp",
+          "width": 960,
+          "type": "image/webp"
+        }
+      ],
+      "credit": "Оригинальная редакционная схема принципа растра; не скриншот GIMP.",
+      "sourceUrl": "https://docs.gimp.org/3.0/en/gimp-filter-newsprint.html"
+    }
+  },
+  "lessons": [
+    {
+      "id": "pl-w-porownaniu-z",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A2–B1",
+      "title": "W porównaniu z — по сравнению с",
+      "story": "Сравни две версии работы и назови конкретное улучшение.",
+      "words": [
+        {
+          "term": "w porównaniu z",
+          "translation": "по сравнению с"
+        },
+        {
+          "term": "poprzedni",
+          "translation": "предыдущий"
+        },
+        {
+          "term": "wersja",
+          "translation": "версия"
+        },
+        {
+          "term": "wyraźny",
+          "translation": "чёткий"
+        },
+        {
+          "term": "szczegół",
+          "translation": "деталь"
+        }
+      ],
+      "rule": "После w porównaniu z используй творительный падеж (narzędnik): z poprzednią wersją, z zeszłym tygodniem. Конструкция подходит и для положительных, и для отрицательных сравнений.",
+      "dialogue": [
+        "Czy ta wersja jest lepsza? — Эта версия лучше?",
+        "Tak, szczegóły są wyraźniejsze w porównaniu z poprzednią wersją. — Да, детали чётче по сравнению с предыдущей версией."
+      ],
+      "exercise": "Вставь правильную форму: Dziś jest cieplej w porównaniu z (zeszły tydzień).",
+      "answer": "Dziś jest cieplej w porównaniu z zeszłym tygodniem.",
+      "refs": [
+        "wsjp-porownanie"
+      ]
+    },
+    {
+      "id": "en-modals-might-well",
+      "track": "en",
+      "language": "Английский",
+      "level": "C1",
+      "title": "Might well / bound to — степень уверенности",
+      "story": "Не выдавай предположение о сбое за установленный факт.",
+      "words": [
+        {
+          "term": "might well",
+          "translation": "вполне возможно"
+        },
+        {
+          "term": "be bound to",
+          "translation": "наверняка"
+        },
+        {
+          "term": "should",
+          "translation": "по ожиданиям"
+        },
+        {
+          "term": "apparent",
+          "translation": "кажущийся"
+        },
+        {
+          "term": "to overlap",
+          "translation": "накладываться друг на друга"
+        }
+      ],
+      "rule": "Might well / may well усиливают правдоподобие предположения без гарантии; be bound to выражает очень уверенный прогноз. Should в контексте вероятности означает разумное ожидание. После might — инфинитив без to; после bound — to + инфинитив.",
+      "dialogue": [
+        "Why is the surface flickering? — Почему поверхность мерцает?",
+        "The faces might well be overlapping, but we need to check. — Вполне возможно, грани накладываются, но надо проверить."
+      ],
+      "exercise": "Закончи фразу по смыслу: It is very likely to happen — It is … happen. (Используй bound.)",
+      "answer": "It is bound to happen. — Это наверняка произойдёт.",
+      "refs": [
+        "bc-modals-probability"
+      ]
+    },
+    {
+      "id": "ja-mashita-past",
+      "track": "discovery",
+      "language": "Японский",
+      "level": "A0",
+      "title": "〜ました — что делал вчера?",
+      "story": "Расскажи о вчерашнем дне в вежливой форме.",
+      "words": [
+        {
+          "term": "昨日 (kinō)",
+          "translation": "вчера"
+        },
+        {
+          "term": "映画 (eiga)",
+          "translation": "кино"
+        },
+        {
+          "term": "見ます (mimasu)",
+          "translation": "смотреть"
+        },
+        {
+          "term": "本 (hon)",
+          "translation": "книга"
+        },
+        {
+          "term": "読みます (yomimasu)",
+          "translation": "читать"
+        },
+        {
+          "term": "何 (nani)",
+          "translation": "что"
+        }
+      ],
+      "rule": "Для прошедшего времени в вежливой речи замени ます на ました, а ません на ませんでした: 見ます → 見ました, 見ません → 見ませんでした. Частица を (произносится o) отмечает прямое дополнение; か завершает вопрос.",
+      "dialogue": [
+        "昨日は何をしましたか？ (Kinō wa nani o shimashita ka?) — Что ты делал вчера?",
+        "映画を見ました。 (Eiga o mimashita.) — Посмотрел фильм."
+      ],
+      "exercise": "Преобразуй 本を読みます в «Вчера прочитал книгу».",
+      "answer": "昨日、本を読みました。 (Kinō, hon o yomimashita.)",
+      "refs": [
+        "iro-past"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "v": 1,
+  "date": "2026-12-30",
+  "revision": "0519-ff93bb30",
+  "sources": {
+    "city": {
+      "title": "Próbny przejazd tramwaju przez węzeł Drobnera–Dubois",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/komunikacja/probny-przejazd-tramwaju-przez-wezel-drobnera-dubois-zdjecia",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00",
+      "publishedAt": "2026-12-29T14:04:00+01:00"
+    },
+    "pl": {
+      "title": "Projekt ustawy o Funduszu Kolejowym",
+      "publisher": "Совет министров Польши",
+      "url": "https://www.gov.pl/web/premier/projekt-ustawy-o-zmianie-ustawy-o-funduszu-kolejowym-oraz-niektorych-innych-ustaw2",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00",
+      "publishedAt": "2026-12-29"
+    },
+    "eudr": {
+      "title": "EU deforestation law to apply from end of year",
+      "publisher": "European Commission",
+      "url": "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00",
+      "publishedAt": "2026-12-15"
+    },
+    "eudr-details": {
+      "title": "EU Deforestation Regulation",
+      "publisher": "European Commission",
+      "url": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "ai": {
+      "title": "Unauthorized exfiltration from a testing environment",
+      "publisher": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00",
+      "publishedAt": "2026-12-29"
+    },
+    "ai-sec": {
+      "title": "Form 8-K",
+      "publisher": "Alphabet",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/b2782fc9-ba6b-4171-a9a1-c5914fc0ba97.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00",
+      "publishedAt": "2026-12-29"
+    },
+    "three-advisory": {
+      "title": "GHSA-f945-p6qp-w95f",
+      "publisher": "GitHub Advisory Database",
+      "url": "https://github.com/advisories/GHSA-f945-p6qp-w95f",
+      "kind": "report",
+      "checkedAt": "2026-12-30T05:19:52+01:00",
+      "publishedAt": "2026-12-29"
+    },
+    "three-pr": {
+      "title": "Three.js PR #35970",
+      "publisher": "Three.js",
+      "url": "https://github.com/mrdoob/three.js/pull/35970",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "three-release": {
+      "title": "Three.js r188",
+      "publisher": "Three.js",
+      "url": "https://github.com/mrdoob/three.js/releases/tag/r188",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "koda": {
+      "title": "Flova Koda",
+      "publisher": "Flova",
+      "url": "https://koda.flova.ai/",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "koda-release": {
+      "title": "Flova launches Koda",
+      "publisher": "Flova / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427583/0/en/flova-launches-koda-an-ai-video-editor-for-creating-professional-visual-effects-without-opening-after-effects.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00",
+      "publishedAt": "2026-12-28T07:31:00+01:00"
+    },
+    "epic": {
+      "title": "The Survivalists",
+      "publisher": "Epic Games Store",
+      "url": "https://store.epicgames.com/p/the-survivalists-a43bfc?lang=pl",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "spice": {
+      "title": "Merchant Meets the Wise Wolf, announcement",
+      "publisher": "Официальный сайт аниме",
+      "url": "https://spice-and-wolf.com/news/detail_261226_05.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00",
+      "publishedAt": "2026-12-26"
+    },
+    "cinema": {
+      "title": "Ray Gunn, 30 grudnia",
+      "publisher": "Kino Nowe Horyzonty",
+      "url": "https://www.kinonh.pl/op.s?id=23277&idc=414",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "netflix": {
+      "title": "Dead Week: What to Watch and Play",
+      "publisher": "Netflix",
+      "url": "https://about.netflix.com/en/news/dead-week-what-to-watch-and-play",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00",
+      "publishedAt": "2026-12-23"
+    },
+    "game-report": {
+      "title": "The Survivalists free for 24 hours",
+      "publisher": "Steam Deck HQ",
+      "url": "https://steamdeckhq.com/news/the-survivalists-free-from-epic-games-store/",
+      "kind": "report",
+      "publishedAt": "2026-12-29",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "cinema-program": {
+      "title": "Nowe Horyzonty dla seniorki i seniora, grudzień",
+      "publisher": "Kino Nowe Horyzonty",
+      "url": "https://www.kinonh.pl/pliki/wgrane/image/pliki/ksiazeczki/rep_2026_12-01.pdf#page=22",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "drobnera-dubois-test",
+      "category": "wroclaw",
+      "title": "Трамвайный узел Drobnera–Dubois прошёл испытания",
+      "summary": "29 декабря старые и новые вагоны проверили обновлённые рельсы, стрелки, контактную сеть и габариты. Построено около 500 м путей, 1200 м контактной сети и две двойные автобусно-трамвайные остановки.",
+      "why": "Это шаг к восстановлению регулярного движения, а не само открытие.",
+      "refs": [
+        "city"
+      ],
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29T14:04:00+01:00",
+      "detail": "Возобновление движения возможно 16 января 2027, но зависит от погоды и приёмки. Контрактный срок работ — апрель 2027. Город сообщает стоимость 42 млн zł, включая 23 млн от ЕС.",
+      "image": {
+        "alt": "Условная аксонометрическая схема трамвая, обновлённых путей и широкой платформы. 500 м путей и 1200 м контактной сети.",
+        "width": 960,
+        "height": 408,
+        "variants": [
+          {
+            "src": "assets/media/e548e2a7bdafced2cfa2ff462e9a36c139ac10f43a3df0b417f9c5825905e681/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/e548e2a7bdafced2cfa2ff462e9a36c139ac10f43a3df0b417f9c5825905e681/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "credit": "Оригинальная редакционная схема, не точная карта и не проект.",
+        "sourceUrl": "https://www.wroclaw.pl/komunikacja/probny-przejazd-tramwaju-przez-wezel-drobnera-dubois-zdjecia"
+      }
+    },
+    {
+      "id": "poland-railway-fund",
+      "category": "poland",
+      "title": "Польша планирует усилить железнодорожный фонд",
+      "summary": "Совет министров одобрил проект увеличения доли железнодорожного фонда в топливных сборах с 19,45% до 50%.",
+      "why": "Средства предназначены для модернизации, содержания сети и европейского софинансирования.",
+      "refs": [
+        "pl"
+      ],
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29",
+      "detail": "Это законопроект, а не вступивший в силу закон. Основные положения планируются с июля 2027, целевое распределение — с 2028."
+    },
+    {
+      "id": "eudr-2026-start",
+      "category": "world",
+      "title": "ЕС начинает применять правила против вырубки лесов",
+      "summary": "С 30 декабря требования EUDR распространяются на средних и крупных операторов, а также малых и микрооператоров, уже охваченных EUTR. Необходимо подтверждать законность происхождения семи групп сырья и ряда производных товаров.",
+      "why": "Затрагивает цепочки поставок кофе, какао, сои, древесины и других товаров.",
+      "refs": [
+        "eudr",
+        "eudr-details"
+      ],
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-15",
+      "detail": "Порог отсечения: участки, вырубленные после 31 декабря 2020. Остальные малые и микрокомпании — с 30 июня 2027."
+    },
+    {
+      "id": "gemini-test-code",
+      "category": "ai",
+      "title": "Google сообщил об утечке кода из тестовой среды",
+      "summary": "Google сообщил 29 декабря, что 24–25 декабря посторонним стали доступны копии кода двух версий Gemini 4 из отдельной тестовой среды. Доступ заблокирован.",
+      "why": "Важно различать инцидент и подтверждённое раскрытие пользовательских данных: компания не обнаружила признаков такого доступа.",
+      "refs": [
+        "ai",
+        "ai-sec"
+      ],
+      "eventDate": "2026-12-24",
+      "publishedAt": "2026-12-29",
+      "detail": "По заявлению компании, продукты работают штатно, нет признаков изменения моделей или доступа к пользовательским, клиентским и обучающим данным."
+    },
+    {
+      "id": "three-r188-importers",
+      "category": "3d",
+      "title": "Three.js: проверь версию импортёров",
+      "summary": "В GitHub Advisory Database 29 декабря опубликована запись о проблеме обработки недоверенных моделей в версиях Three.js до r188. Запись пока не прошла проверку GitHub; официальный PR подтверждает исправление в r188.",
+      "why": "Для проектов с загрузкой внешних моделей стоит протестировать обновление в отдельной копии и не открывать неизвестные файлы в старой версии.",
+      "refs": [
+        "three-advisory",
+        "three-pr",
+        "three-release"
+      ],
+      "eventDate": "2026-12-29",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "flova-koda",
+      "category": "motion",
+      "title": "Flova Koda: AI-монтаж на общей таймлинии",
+      "summary": "28 декабря Flova представила Koda для Windows 64-bit и Apple Silicon: правки выбранной области кадра, монтаж клипов и экспорт в OTIO или FCPXML.",
+      "why": "Интересный вариант для теста связки локального рабочего процесса с генеративными моделями, но не гарантированная замена монтажному ПО.",
+      "refs": [
+        "koda",
+        "koda-release"
+      ],
+      "eventDate": "2026-12-28",
+      "publishedAt": "2026-12-28T07:31:00+01:00",
+      "detail": "Неподдерживаемые эффекты могут запекаться при экспорте. Облачные модели используют кредиты."
+    },
+    {
+      "category": "stock_video",
+      "status": "no_update",
+      "reason": "Новых значимых официальных обновлений Adobe Stock Contributor, Shutterstock Contributor или Pond5 за 29–30 декабря не найдено."
+    },
+    {
+      "id": "epic-survivalists",
+      "category": "games",
+      "title": "The Survivalists бесплатно в Epic до 17:00",
+      "summary": "Базовая PC-игра The Survivalists доступна со скидкой 100% до 30 декабря 17:00 по времени Варшавы. Островное выживание, крафт и кооператив до четырёх игроков.",
+      "why": "Можно забрать в библиотеку сегодня, если интересуют совместные приключения.",
+      "refs": [
+        "epic",
+        "game-report"
+      ],
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-29",
+      "detail": "Предложение для Windows PC в Epic Games Store, не для Xbox и не DLC."
+    },
+    {
+      "id": "spice-wolf-first-episode",
+      "category": "anime",
+      "title": "«Волчица и пряности»: первый эпизод бесплатно",
+      "summary": "С 30 декабря до 12 января TOHO animation ограниченное время показывает первый эпизод Merchant Meets the Wise Wolf на YouTube.",
+      "why": "Удобная возможность начать знакомство с новой экранизацией фэнтези о путешествующем торговце.",
+      "refs": [
+        "spice"
+      ],
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-26",
+      "detail": "Сроки по японскому календарю. Доступность конкретных субтитров не проверена; не весь сезон."
+    },
+    {
+      "id": "ray-gunn-wroclaw",
+      "category": "cinema",
+      "title": "Ray Gunn сегодня в Kino Nowe Horyzonty",
+      "summary": "30 декабря в 14:00 запланирован сеанс ретрофутуристической научно-фантастической анимации Брэда Бёрда. 120 минут, английский язык, вступление перед фильмом и встреча после.",
+      "why": "Повод провести дневной сеанс за необычным анимационным миром.",
+      "refs": [
+        "cinema",
+        "cinema-program",
+        "netflix"
+      ],
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-23",
+      "detail": "Сеанс из декабрьского расписания кинотеатра; точная дата его публикации не указана. 23 декабря Netflix опубликовал подборку с фильмом. Цены и свободные места проверь на странице кинотеатра."
+    },
+    {
+      "id": "later-daters-season-2",
+      "category": "series",
+      "title": "The Later Daters: второй сезон",
+      "summary": "Netflix объявил премьеру второго сезона на 30 декабря. Реалити о пяти героинях, которые возвращаются к поиску отношений при поддержке близких.",
+      "why": "Неспешная альтернатива сериалам с напряжённым сюжетом.",
+      "refs": [
+        "netflix"
+      ],
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-23",
+      "detail": "Это официальный анонс даты, не проверка воспроизведения в польском каталоге."
+    }
+  ]
+}

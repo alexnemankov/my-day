@@ -1,0 +1,78 @@
+{
+  "v": 1,
+  "date": "2026-12-30",
+  "revision": "0519-ff93bb30",
+  "sources": {
+    "gallery": {
+      "title": "Marcin Janusz: Fałszywe słońca",
+      "publisher": "Galeria Miejska",
+      "url": "https://galeriamiejska.pl/marcin-janusz-falszywe-slonca/",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "hours": {
+      "title": "Informacje praktyczne",
+      "publisher": "Galeria Miejska",
+      "url": "https://galeriamiejska.pl/informacje-praktyczne/",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "hackerspace": {
+      "title": "Hackerspace Wrocław",
+      "publisher": "Hackerspace Wrocław",
+      "url": "https://hswro.org/",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "hackerspace-event": {
+      "title": "Hackerspace Wrocław — events",
+      "publisher": "Организатор в Meetup",
+      "url": "https://www.meetup.com/hackerspace-wroc%C5%82aw/",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "nasa": {
+      "title": "NASA Builds SkyFall Mission’s Heat Shield",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00",
+      "publishedAt": "2026-12-29"
+    }
+  },
+  "items": [
+    {
+      "id": "false-suns-marcingallery",
+      "category": "city",
+      "title": "«Ложные солнца»: арт из земли, смолы и сахара",
+      "summary": "Бесплатная выставка Марцина Януша в Galeria Miejska, Kiełbaśnicza 28. Сегодня 10:00–18:00; до 21 января 2027.",
+      "why": "Посмотреть, как материальность и мифология превращаются в образ.",
+      "refs": [
+        "gallery",
+        "hours"
+      ]
+    },
+    {
+      "id": "hackerspace-open-20261230",
+      "category": "city",
+      "title": "В 19:00 открытая встреча Hackerspace Wrocław",
+      "summary": "Wróblewskiego 38, Dąbie/Czasoprzestrzeń. Знакомство с сообществом, электроникой, прототипированием и 3D-печатью.",
+      "why": "Возможность увидеть практические проекты и поговорить с участниками. Проверь подтверждение встречи у организатора; стоимость не указана.",
+      "refs": [
+        "hackerspace",
+        "hackerspace-event"
+      ]
+    },
+    {
+      "id": "skyfall-heat-shield",
+      "category": "science",
+      "title": "NASA готовит теплозащиту капсулы SkyFall",
+      "summary": "Центр Ames занимается теплозащитой капсулы диаметром 2,65 м для миссии, в рамках которой планируют доставить три марсианских вертолёта.",
+      "why": "Проект показывает, как материал теплозащиты влияет на сроки, стоимость и массу космического аппарата.",
+      "refs": [
+        "nasa"
+      ],
+      "detail": "Запуск планируется на 2030 год. Сейчас речь о разработке и демонстрации производства, не об успешном полёте."
+    }
+  ]
+}

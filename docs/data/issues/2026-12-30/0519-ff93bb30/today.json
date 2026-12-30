@@ -1,0 +1,230 @@
+{
+  "v": 1,
+  "date": "2026-12-30",
+  "revision": "0519-ff93bb30",
+  "sources": {
+    "hourly": {
+      "title": "Pogoda godzinowa Wrocław, 30 grudnia",
+      "publisher": "Mam Pogodę",
+      "url": "https://mampogode.pl/pogoda/wroclaw/godzinowa",
+      "kind": "weather",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "met": {
+      "title": "Pogoda dziś we Wrocławiu — 30 grudnia",
+      "publisher": "MeteoAtlas / MET Norway",
+      "url": "https://meteoatlas.pl/artykuly/pogoda-dzis-we-wroclawiu-temperatura-i-opady-30-grudnia-2026",
+      "kind": "weather",
+      "checkedAt": "2026-12-30T05:19:52+01:00",
+      "publishedAt": "2026-12-30"
+    },
+    "morris": {
+      "title": "Hopes and Fears for Art",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/3773/3773-h/3773-h.htm",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    }
+  },
+  "greeting": "Доброе утро",
+  "brief": "Во Вроцлаве сухой облачный день, до +8 °C. Трамвайный узел Drobnera–Dubois успешно прошёл испытания; регулярное движение ещё не возобновлено. В практикуме превратим полутона в одноцветный принт, а вечером посмотрим, как Сатоси Кон связывает десятилетия одним жестом.",
+  "focus": "Сделай один полезный эксперимент и доведи его до результата",
+  "weather": {
+    "status": "ok",
+    "city": "Вроцлав",
+    "asOf": "2026-12-30T02:15:00+01:00",
+    "condition": "cloudy",
+    "tempC": 6,
+    "feelsC": 2,
+    "sunrise": "2026-12-30T07:55:00+01:00",
+    "sunset": "2026-12-30T15:53:00+01:00",
+    "hours": [
+      {
+        "at": "2026-12-30T05:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 15
+      },
+      {
+        "at": "2026-12-30T06:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 14
+      },
+      {
+        "at": "2026-12-30T07:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 14
+      },
+      {
+        "at": "2026-12-30T08:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 15
+      },
+      {
+        "at": "2026-12-30T09:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 16
+      },
+      {
+        "at": "2026-12-30T10:00:00+01:00",
+        "tempC": 7,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 17
+      },
+      {
+        "at": "2026-12-30T11:00:00+01:00",
+        "tempC": 7,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 17
+      },
+      {
+        "at": "2026-12-30T12:00:00+01:00",
+        "tempC": 8,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 18
+      },
+      {
+        "at": "2026-12-30T13:00:00+01:00",
+        "tempC": 8,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 18
+      },
+      {
+        "at": "2026-12-30T14:00:00+01:00",
+        "tempC": 8,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 17
+      },
+      {
+        "at": "2026-12-30T15:00:00+01:00",
+        "tempC": 8,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 17
+      },
+      {
+        "at": "2026-12-30T16:00:00+01:00",
+        "tempC": 8,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 17
+      },
+      {
+        "at": "2026-12-30T17:00:00+01:00",
+        "tempC": 7,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 15
+      },
+      {
+        "at": "2026-12-30T18:00:00+01:00",
+        "tempC": 7,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 14
+      },
+      {
+        "at": "2026-12-30T19:00:00+01:00",
+        "tempC": 7,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 14
+      },
+      {
+        "at": "2026-12-30T20:00:00+01:00",
+        "tempC": 7,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 13
+      },
+      {
+        "at": "2026-12-30T21:00:00+01:00",
+        "tempC": 7,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 13
+      },
+      {
+        "at": "2026-12-30T22:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 14
+      },
+      {
+        "at": "2026-12-30T23:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 14
+      }
+    ],
+    "tips": [
+      "К 05:00 прогноз +6 °C, ощущается +2 °C. Днём до +8 °C; существенных осадков не ожидается.",
+      "Для прогулки подойдёт 13:30–15:30 при +8 °C. Ветер 17–18 км/ч, порывы до 37 км/ч: пригодится ветрозащитная одежда.",
+      "Закат около 15:53. Перед выходом уточни прогноз."
+    ],
+    "refs": [
+      "hourly",
+      "met"
+    ]
+  },
+  "calendar": {
+    "status": "unavailable",
+    "items": []
+  },
+  "plans": {
+    "status": "unavailable",
+    "items": []
+  },
+  "advice": [
+    {
+      "id": "compare-two-scales",
+      "title": "Сравни два масштаба одного изображения",
+      "why": "Деталь, которая хорошо читается при 100%, может теряться в маленьком превью.",
+      "minutes": 10,
+      "kind": "growth"
+    }
+  ],
+  "quote": {
+    "text": "Пусть в твоём доме не будет ничего, что ты не считаешь полезным или красивым.",
+    "original": "Have nothing in your houses that you do not know to be useful or believe to be beautiful.",
+    "author": "Уильям Моррис",
+    "work": "Hopes and Fears for Art",
+    "context": "Редакционный перевод. В лекции Моррис связывает красоту быта с простотой и назначением вещей.",
+    "refs": [
+      "morris"
+    ]
+  },
+  "highlights": [
+    {
+      "section": "news",
+      "id": "drobnera-dubois-test",
+      "title": "Drobnera–Dubois: трамвайные испытания"
+    },
+    {
+      "section": "learn",
+      "id": "gimp-newsprint-ink-mask",
+      "title": "GIMP: одноцветный растр"
+    },
+    {
+      "section": "evening",
+      "id": "millennium-actress-2001",
+      "title": "«Актриса тысячелетия»: монтаж памяти"
+    }
+  ]
+}

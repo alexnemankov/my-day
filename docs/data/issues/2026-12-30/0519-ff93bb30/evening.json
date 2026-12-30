@@ -1,0 +1,322 @@
+{
+  "v": 1,
+  "date": "2026-12-30",
+  "revision": "0519-ff93bb30",
+  "sources": {
+    "true-stories-1986-primary": {
+      "title": "True Stories",
+      "publisher": "Criterion",
+      "url": "https://www.criterion.com/films/29038-true-stories",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "true-stories-1986-review": {
+      "title": "True Stories review",
+      "publisher": "Roger Ebert",
+      "url": "https://www.rogerebert.com/reviews/true-stories-1986",
+      "kind": "review",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "breadwinner-2017-primary": {
+      "title": "The Breadwinner",
+      "publisher": "GKIDS",
+      "url": "https://gkids.com/films/the-breadwinner/",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "breadwinner-2017-review": {
+      "title": "The Breadwinner review",
+      "publisher": "RogerEbert.com",
+      "url": "https://www.rogerebert.com/reviews/the-breadwinner-2017",
+      "kind": "review",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "breadwinner-ifc": {
+      "title": "The Breadwinner",
+      "publisher": "IFC Center",
+      "url": "https://www.ifccenter.com/films/the-breadwinner/",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "millennium-actress-2001-primary": {
+      "title": "Millennium Actress",
+      "publisher": "GKIDS",
+      "url": "https://store.gkids.com/products/millennium-actress-blu-ray-dvd",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "millennium-actress-2001-review": {
+      "title": "Millennium Actress review",
+      "publisher": "Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2003-sep-12-et-kenny12-story.html",
+      "kind": "review",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "california-typewriter-2016-primary": {
+      "title": "California Typewriter",
+      "publisher": "Официальный сайт фильма",
+      "url": "https://californiatypewritermovie.com/",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "california-typewriter-2016-review": {
+      "title": "California Typewriter review",
+      "publisher": "Los Angeles Times",
+      "url": "https://www.latimes.com/entertainment/movies/la-et-mn-mini-california-typewriter-review-20170831-story.html",
+      "kind": "review",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "typewriter-musicbox": {
+      "title": "California Typewriter",
+      "publisher": "Music Box Theatre",
+      "url": "https://musicboxtheatre.com/films-and-events/california-typewriter",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "peregrine-1967-primary": {
+      "title": "The Peregrine",
+      "publisher": "New York Review Books",
+      "url": "https://www.nyrb.com/products/the-peregrine",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "peregrine-1967-review": {
+      "title": "The Peregrine by J A Baker",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/2017/apr/15/the-peregrine-by-ja-baker-nature-writing",
+      "kind": "review",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "clyde-fans-2019-primary": {
+      "title": "Clyde Fans",
+      "publisher": "Drawn & Quarterly",
+      "url": "https://drawnandquarterly.com/books/clyde-fans/",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "clyde-fans-2019-review": {
+      "title": "Clyde Fans review",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/2019/may/28/clyde-fans-seth-graphic-novel-review",
+      "kind": "review",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "look-back-2021-primary": {
+      "title": "Look Back",
+      "publisher": "VIZ",
+      "url": "https://www.viz.com/look-back",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "look-back-2021-review": {
+      "title": "Look Back review",
+      "publisher": "AIPT",
+      "url": "https://aiptcomics.com/2022/09/20/look-back-review/",
+      "kind": "review",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    },
+    "look-back-edition": {
+      "title": "Look Back, official English edition",
+      "publisher": "VIZ",
+      "url": "https://www.viz.com/manga-books/manga/look-back/product/7195",
+      "kind": "primary",
+      "checkedAt": "2026-12-30T05:19:52+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "true-stories-1986",
+      "category": "film",
+      "title": "Правдивые истории",
+      "summary": "Рассказчик приезжает в вымышленный техасский городок накануне местного праздника. В повседневных встречах обнаруживается много неожиданного.",
+      "why": "Наблюдательная эксцентричная комедия, которая не высмеивает своих героев.",
+      "refs": [
+        "true-stories-1986-primary"
+      ],
+      "originalTitle": "True Stories",
+      "year": 1986,
+      "creators": [
+        "Дэвид Бирн"
+      ],
+      "genres": [
+        "Комедия",
+        "Музыка",
+        "Сатира"
+      ],
+      "watchFor": "Симметрия вывесок и витрин превращает пустые пространства в сцену.",
+      "critics": {
+        "summary": "Роджер Эберт отмечает эксцентричный замысел и отход от привычной линейной истории: отдельные портреты складываются в особый мир.",
+        "refs": [
+          "true-stories-1986-review"
+        ]
+      },
+      "minutes": 89
+    },
+    {
+      "id": "breadwinner-2017",
+      "category": "animation",
+      "title": "Добытчица",
+      "summary": "После ареста отца Парвана переодевается мальчиком, чтобы прокормить семью.",
+      "why": "Картина показывает, как сказка помогает ребёнку осмыслить тяжёлую реальность.",
+      "refs": [
+        "breadwinner-2017-primary",
+        "breadwinner-ifc"
+      ],
+      "originalTitle": "The Breadwinner",
+      "year": 2017,
+      "creators": [
+        "Нора Туми"
+      ],
+      "genres": [
+        "Рисованная анимация",
+        "Драма"
+      ],
+      "watchFor": "Фактура слоёв в сказке резко отличается от улиц Кабула.",
+      "critics": {
+        "summary": "Питер Собчински отмечает амбициозность фильма, хотя отдельные сюжетные линии, по его мнению, могли быть глубже.",
+        "refs": [
+          "breadwinner-2017-review"
+        ]
+      },
+      "minutes": 94
+    },
+    {
+      "id": "millennium-actress-2001",
+      "category": "anime",
+      "title": "Актриса тысячелетия",
+      "summary": "Интервью с бывшей кинозвездой превращается в путешествие сквозь её роли и воспоминания.",
+      "why": "Редкий пример монтажа, который связывает десятилетия одним жестом.",
+      "refs": [
+        "millennium-actress-2001-primary"
+      ],
+      "originalTitle": "千年女優 / Millennium Actress",
+      "year": 2001,
+      "creators": [
+        "Сатоси Кон"
+      ],
+      "genres": [
+        "Аниме",
+        "Драма",
+        "Метакино"
+      ],
+      "watchFor": "Следи, как бег героини продолжается после смены декораций.",
+      "critics": {
+        "summary": "Кеннет Туран ценит визуальную изобретательность и размышление о роли кино в сознании, несмотря на мелодраматизм отдельных сцен.",
+        "refs": [
+          "millennium-actress-2001-review"
+        ]
+      },
+      "minutes": 87
+    },
+    {
+      "id": "california-typewriter-2016",
+      "category": "documentary",
+      "title": "Калифорнийская пишущая машинка",
+      "summary": "Семейная мастерская в Калифорнии сохраняет старые машинки в рабочем состоянии; писатели и художники объясняют, зачем они ими пользуются.",
+      "why": "Живой портрет инструмента и тех, кто умеет его чинить.",
+      "refs": [
+        "california-typewriter-2016-primary",
+        "typewriter-musicbox"
+      ],
+      "originalTitle": "California Typewriter",
+      "year": 2016,
+      "creators": [
+        "Даг Никол"
+      ],
+      "genres": [
+        "Документальное кино",
+        "Ремесло",
+        "Дизайн"
+      ],
+      "watchFor": "Как меняется звук от одной машинки к другой.",
+      "critics": {
+        "summary": "Гэри Голдстайн хвалит продуманную сборку фильма, раскрывающую место машинки в культуре и повседневности.",
+        "refs": [
+          "california-typewriter-2016-review"
+        ]
+      },
+      "minutes": 103
+    },
+    {
+      "id": "peregrine-1967",
+      "category": "book",
+      "title": "Сапсан",
+      "summary": "Автор день за днём следует за сапсанами в восточной Англии.",
+      "why": "Строгая наблюдательность делает привычный пейзаж незнакомым.",
+      "refs": [
+        "peregrine-1967-primary"
+      ],
+      "originalTitle": "The Peregrine",
+      "year": 1967,
+      "creators": [
+        "Дж. А. Бейкер"
+      ],
+      "genres": [
+        "Природа",
+        "Наблюдения",
+        "Эссе"
+      ],
+      "watchFor": "Хищник ещё вне поля зрения, а стая уже выдала его присутствие.",
+      "critics": {
+        "summary": "Роберт Макфарлейн выделяет интенсивность наблюдения, благодаря которой книга спустя полвека остаётся чем-то большим, чем натуралистический дневник.",
+        "refs": [
+          "peregrine-1967-review"
+        ]
+      }
+    },
+    {
+      "id": "clyde-fans-2019",
+      "category": "comic",
+      "title": "Clyde Fans",
+      "summary": "Два брата по-разному переживают угасание семейной фирмы по продаже вентиляторов.",
+      "why": "О том, как стареют не только люди, но и среда вокруг них.",
+      "refs": [
+        "clyde-fans-2019-primary"
+      ],
+      "originalTitle": "Clyde Fans",
+      "year": 2019,
+      "creators": [
+        "Сет"
+      ],
+      "genres": [
+        "Графический роман",
+        "Драма"
+      ],
+      "watchFor": "Вывески и мебель говорят о прошлом не меньше диалогов.",
+      "critics": {
+        "summary": "Рэйчел Кук выделяет эмпатию автора к застывшим в рутинах героям и театральную силу длинного внутреннего монолога.",
+        "refs": [
+          "clyde-fans-2019-review"
+        ]
+      }
+    },
+    {
+      "id": "look-back-2021",
+      "category": "manga",
+      "title": "Оглянись",
+      "summary": "Две школьницы с разными характерами сближаются благодаря рисованию манги.",
+      "why": "Точный короткий рассказ о дружбе и о том, что заставляет возвращаться к столу.",
+      "refs": [
+        "look-back-2021-primary",
+        "look-back-edition"
+      ],
+      "originalTitle": "ルックバック / Look Back",
+      "year": 2021,
+      "creators": [
+        "Тацуки Фудзимото"
+      ],
+      "genres": [
+        "Манга",
+        "Драма",
+        "Творчество"
+      ],
+      "watchFor": "Повтор одного ракурса со спины показывает течение времени без пояснений.",
+      "critics": {
+        "summary": "Рецензия отмечает изобретательность повторяющегося ракурса со спины и убедительное исследование амбиций юных художниц.",
+        "refs": [
+          "look-back-2021-review"
+        ]
+      }
+    }
+  ]
+}

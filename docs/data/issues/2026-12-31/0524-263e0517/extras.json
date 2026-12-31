@@ -1,0 +1,72 @@
+{
+  "v": 1,
+  "date": "2026-12-31",
+  "revision": "0524-263e0517",
+  "sources": {
+    "nye-transit": {
+      "title": "Sylwester 2026 — zmiany w komunikacji i objazdy",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/komunikacja/sylwester-2026-we-wroclawiu-zmiany-w-komunikacji-zamkniete-ulice-objazdy-i-parkingi",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:21:08+01:00",
+      "publishedAt": "2026-12-21T13:45:00+01:00"
+    },
+    "mww-exhibit": {
+      "title": "Rzeczywistość symultaniczna",
+      "publisher": "Muzeum Współczesne Wrocław",
+      "url": "https://muzeumwspolczesne.pl/wystawy/rzeczywistosc-symultaniczna/",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:21:08+01:00"
+    },
+    "mww-hours": {
+      "title": "Wizyta – godziny i bilety",
+      "publisher": "Muzeum Współczesne Wrocław",
+      "url": "https://muzeumwspolczesne.pl/wizyta/",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:21:08+01:00"
+    },
+    "market": {
+      "title": "Wrocławski Jarmark Bożonarodzeniowy – informacje dla odwiedzających",
+      "publisher": "Организатор ярмарки",
+      "url": "https://www.jarmarkbozonarodzeniowy.com/kontakt",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:21:08+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "nye-transit-2026",
+      "category": "city",
+      "title": "В центре будут объезды с 18:00 до 4:00",
+      "summary": "Сегодня с 18:00 до 4:00 1 января закрывается участок Kazimierza Wielkiego между Krupnicza и пересечением św. Katarzyny, Oławska и Skargi. Меняются маршруты восьми трамвайных линий.",
+      "why": "Перед поездкой в центр или обратно проверь новые остановки и маршруты; часть трамваев будет ходить до 2:00 каждые 20 минут.",
+      "refs": [
+        "nye-transit"
+      ],
+      "detail": "Дополнительные трамваи: 3, 7, 10, 11, 13 и 18. Ночные 241, 245, 247, 251 и 259 с полуночи до 2:00 примерно каждые 30 минут. Обновление городского сообщения 30 декабря 12:16."
+    },
+    {
+      "id": "simultaneous-reality-mww",
+      "category": "city",
+      "title": "Бесплатная фотографическая выставка в MWW",
+      "summary": "Rzeczywistość symultaniczna — выставка фотографов о множественности перспектив, памяти и образах. Сегодня музей открыт 12:00–18:00 (четверг, вход бесплатный), pl. Strzegomski 2.",
+      "why": "Визуальный референс для композиции и последовательной работы с точками зрения.",
+      "refs": [
+        "mww-exhibit",
+        "mww-hours"
+      ],
+      "detail": "Пятый этаж, выставка до 10 января 2027; касса закрывается за 15 минут до музея, 1 января музей закрыт."
+    },
+    {
+      "id": "market-new-year-2026",
+      "category": "city",
+      "title": "Ярмарка: праздничный режим до ночи",
+      "summary": "На Рыночной площади торговые домики сегодня открыты до 17:00, еда и напитки — до 02:00 ночи 1 января. Вход на ярмарку бесплатный.",
+      "why": "Можно запланировать дневную или вечернюю прогулку с учётом транспортных объездов и дождя.",
+      "refs": [
+        "market"
+      ],
+      "detail": "1 января ярмарка закрыта, затем работает до 7 января включительно."
+    }
+  ]
+}

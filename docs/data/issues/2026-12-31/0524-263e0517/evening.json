@@ -1,0 +1,320 @@
+{
+  "v": 1,
+  "date": "2026-12-31",
+  "revision": "0524-263e0517",
+  "sources": {
+    "sally-primary": {
+      "title": "When Harry Met Sally... — фильм и постер",
+      "publisher": "20th Century Studios",
+      "url": "https://www.20thcenturystudios.com/movies/when-harry-met-sally",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:21:47+01:00"
+    },
+    "sally-review": {
+      "title": "When Harry Met Sally — programme notes",
+      "publisher": "BFI Southbank",
+      "url": "https://bfidatadigipres.github.io/big%20screen%20classics/2024/12/04/when-harry-met-sally/",
+      "kind": "review",
+      "checkedAt": "2026-12-31T05:21:47+01:00",
+      "publishedAt": "2024-12-04"
+    },
+    "turtle-primary": {
+      "title": "La Tortue rouge — фильм, кадры и постер",
+      "publisher": "Festival de Cannes",
+      "url": "https://www.festival-cannes.com/en/f/la-tortue-rouge/",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:21:47+01:00"
+    },
+    "turtle-review": {
+      "title": "Film of the week: The Red Turtle",
+      "publisher": "Sight and Sound / BFI",
+      "url": "https://www.bfi.org.uk/sight-and-sound/reviews/film-week-red-turtle-dream-desert-island-movie",
+      "kind": "review",
+      "checkedAt": "2026-12-31T05:21:47+01:00"
+    },
+    "wars-primary": {
+      "title": "Summer Wars — фильм и трейлер",
+      "publisher": "GKIDS",
+      "url": "https://gkids.com/films/summer-wars/",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:21:47+01:00"
+    },
+    "wars-jfdb": {
+      "title": "Summer Wars — данные японского кинопроката",
+      "publisher": "Japanese Film Database",
+      "url": "https://jfdb.jp/en/title/1609",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:21:47+01:00"
+    },
+    "wars-review": {
+      "title": "Summer Wars review",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/film/2025/jul/28/summer-wars-review-mamoru-hosodas-birthday-party-anime-puts-the-world-at-risk-from-ai-baddie",
+      "kind": "review",
+      "checkedAt": "2026-12-31T05:21:47+01:00",
+      "publishedAt": "2025-07-28"
+    },
+    "repair-primary": {
+      "title": "The Last Repair Shop — фильм, официальный кадр",
+      "publisher": "Searchlight Pictures",
+      "url": "https://press.searchlightpictures.com/last-repair-shop",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:21:47+01:00"
+    },
+    "repair-full": {
+      "title": "The Last Repair Shop — полная версия, 39:58",
+      "publisher": "Los Angeles Times",
+      "url": "https://www.latimes.com/0000018d-32c8-d881-a1ef-7ff8bf240000-123",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:21:47+01:00"
+    },
+    "repair-review": {
+      "title": "The Last Repair Shop (2023) Short Film Review",
+      "publisher": "The Film Magazine",
+      "url": "https://www.thefilmagazine.com/the-last-repair-shop-2023-short-film-review/",
+      "kind": "review",
+      "checkedAt": "2026-12-31T05:21:47+01:00",
+      "publishedAt": "2024-03-03"
+    },
+    "reader-primary": {
+      "title": "The Uncommon Reader — книга и обложка",
+      "publisher": "Macmillan",
+      "url": "https://us.macmillan.com/books/9781429934534/theuncommonreader/",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:21:47+01:00"
+    },
+    "reader-review": {
+      "title": "The Uncommon Reader by Alan Bennett – review",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/2012/may/29/uncommon-reader-alan-bennett-review",
+      "kind": "review",
+      "checkedAt": "2026-12-31T05:21:47+01:00",
+      "publishedAt": "2012-05-29"
+    },
+    "laila-primary": {
+      "title": "Many Deaths of Laila Starr — серия и обложки",
+      "publisher": "BOOM! Studios",
+      "url": "https://www.boom-studios.com/series/many-deaths-of-laila-starr/",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:21:47+01:00"
+    },
+    "laila-review": {
+      "title": "The Many Deaths of Laila Starr",
+      "publisher": "Publishers Weekly",
+      "url": "https://www.publishersweekly.com/978-1-68415-805-8",
+      "kind": "review",
+      "checkedAt": "2026-12-31T05:21:47+01:00",
+      "publishedAt": "2021-11-12"
+    },
+    "skip-primary": {
+      "title": "Skip and Loafer Vol. 1 — издание и обложка",
+      "publisher": "Seven Seas Entertainment",
+      "url": "https://sevenseasentertainment.com/books/skip-and-loafer-vol-1/",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:21:47+01:00"
+    },
+    "skip-review": {
+      "title": "Skip & Loafer Vol.1 — critique",
+      "publisher": "Manga News",
+      "url": "https://www.manga-news.com/index.php/manga/critique/Skip-Loafer/vol-1",
+      "kind": "review",
+      "checkedAt": "2026-12-31T05:21:47+01:00",
+      "publishedAt": "2023-04-28"
+    }
+  },
+  "items": [
+    {
+      "id": "when-harry-met-sally-1989",
+      "category": "film",
+      "title": "Когда Гарри встретил Салли",
+      "originalTitle": "When Harry Met Sally...",
+      "year": 1989,
+      "creators": [
+        "Роб Райнер",
+        "Нора Эфрон"
+      ],
+      "genres": [
+        "Романтическая комедия"
+      ],
+      "summary": "Два ньюйоркских знакомых годами спорят о дружбе и любви, то встречаясь, то расходясь на несколько лет.",
+      "why": "Именно на рубеже года особенно приятно смотреть, как отношения созревают без спешки.",
+      "watchFor": "Как повторяющиеся места встреч, смена времён года и разделённый экран отмечают перемены в отношениях.",
+      "minutes": 96,
+      "refs": [
+        "sally-primary"
+      ],
+      "critics": {
+        "summary": "В программных заметках BFI Тамар Джефферс Макдональд отмечает продуманную структуру, переклички сцен и влияние фильма на романтическую комедию.",
+        "refs": [
+          "sally-review"
+        ]
+      }
+    },
+    {
+      "id": "red-turtle-2016",
+      "category": "animation",
+      "title": "Красная черепаха",
+      "originalTitle": "La Tortue rouge / The Red Turtle",
+      "year": 2016,
+      "creators": [
+        "Михаэль Дюдок де Вит"
+      ],
+      "genres": [
+        "Рисованная анимация",
+        "Притча"
+      ],
+      "summary": "Мужчина оказывается на необитаемом острове, а таинственная черепаха меняет его планы покинуть берег.",
+      "why": "Тихая история о времени и связи человека с природой, рассказанная практически без слов.",
+      "watchFor": "Переходы от зеленоватой воды к почти монохромным ночным пейзажам.",
+      "minutes": 80,
+      "refs": [
+        "turtle-primary"
+      ],
+      "critics": {
+        "summary": "Sight and Sound отмечает сдержанную палитру и выразительность рисованной двухмерной анимации.",
+        "refs": [
+          "turtle-review"
+        ]
+      }
+    },
+    {
+      "id": "summer-wars-2009",
+      "category": "anime",
+      "title": "Летние войны",
+      "originalTitle": "サマーウォーズ / Summer Wars",
+      "year": 2009,
+      "creators": [
+        "Мамору Хосода"
+      ],
+      "genres": [
+        "Аниме",
+        "Фантастика",
+        "Семейная драма"
+      ],
+      "summary": "Школьник приезжает на большое семейное торжество и неожиданно оказывается в центре кризиса цифрового мира OZ.",
+      "why": "Бодрая история о семье и солидарности, где технология не подменяет человеческие отношения.",
+      "watchFor": "Контраст домашнего пространства и ярких геометрических форм виртуального мира.",
+      "minutes": 114,
+      "refs": [
+        "wars-primary",
+        "wars-jfdb"
+      ],
+      "critics": {
+        "summary": "Фил Хоуд выделяет многослойный сюжет и визуальную смелость, хотя считает финал несколько поспешным.",
+        "refs": [
+          "wars-review"
+        ]
+      }
+    },
+    {
+      "id": "last-repair-shop-2023",
+      "category": "documentary",
+      "title": "Последняя ремонтная мастерская",
+      "originalTitle": "The Last Repair Shop",
+      "year": 2023,
+      "creators": [
+        "Крис Бауэрс",
+        "Бен Праудфут"
+      ],
+      "genres": [
+        "Документальное кино",
+        "Ремесло"
+      ],
+      "summary": "Четыре мастера Лос-Анджелеса ремонтируют музыкальные инструменты для школьников, рассказывая о собственном пути.",
+      "why": "Короткое кино о незаметной работе, которая делает чужую жизнь полнее.",
+      "watchFor": "Точные движения рук и свет на крошечных металлических деталях.",
+      "minutes": 40,
+      "refs": [
+        "repair-primary",
+        "repair-full"
+      ],
+      "critics": {
+        "summary": "Джозеф Уэйд отмечает выразительные крупные планы ремонтной работы и тактичный рассказ о доступе детей к искусству.",
+        "refs": [
+          "repair-review"
+        ]
+      }
+    },
+    {
+      "id": "uncommon-reader-2007",
+      "category": "book",
+      "title": "Непростой читатель",
+      "originalTitle": "The Uncommon Reader",
+      "year": 2007,
+      "creators": [
+        "Алан Беннетт"
+      ],
+      "genres": [
+        "Новелла",
+        "Сатира"
+      ],
+      "summary": "Королева случайно попадает в передвижную библиотеку и постепенно начинает читать книги, которые меняют её взгляд на привычную жизнь.",
+      "why": "Короткая остроумная история о неожиданном увлечении, с которого может начаться новый этап.",
+      "watchFor": "Как меняются формальные светские разговоры героини, когда появляется подлинное любопытство.",
+      "refs": [
+        "reader-primary"
+      ],
+      "critics": {
+        "summary": "Николас Лезард ценит тонкость юмора и видит в этой истории размышление о доступной каждому литературе.",
+        "refs": [
+          "reader-review"
+        ]
+      }
+    },
+    {
+      "id": "many-deaths-laila-starr-2021",
+      "category": "comic",
+      "title": "Множество смертей Лейлы Старр",
+      "originalTitle": "The Many Deaths of Laila Starr",
+      "year": 2021,
+      "creators": [
+        "Рам Ви",
+        "Филипе Андраде"
+      ],
+      "genres": [
+        "Графический роман",
+        "Магический реализм"
+      ],
+      "summary": "Смерть, потерявшая своё место после известия о будущем бессмертии людей, оказывается в смертном теле в Мумбаи.",
+      "why": "Необычный взгляд на смену жизненных этапов, подкреплённый выразительной цветной графикой.",
+      "watchFor": "Как динамичная линия и цвет меняются между шумными улицами и тихими паузами.",
+      "refs": [
+        "laila-primary"
+      ],
+      "critics": {
+        "summary": "Publishers Weekly хвалит рисунок, передающий энергию Мумбаи и задумчивые моменты, но отмечает неровный темп сюжета.",
+        "refs": [
+          "laila-review"
+        ]
+      }
+    },
+    {
+      "id": "skip-and-loafer-vol1",
+      "category": "manga",
+      "title": "Долой безделье!, том 1",
+      "originalTitle": "スキップとローファー / Skip and Loafer, Vol. 1",
+      "year": 2021,
+      "creators": [
+        "Мисаки Такамацу"
+      ],
+      "genres": [
+        "Манга",
+        "Повседневность",
+        "Романтическая комедия"
+      ],
+      "formatInfo": "Англоязычное издание Seven Seas, 200 страниц; японская сериализация началась в 2018.",
+      "summary": "Прилежная девушка из провинции поступает в токийскую школу и знакомится с одноклассником, который совсем иначе относится к жизни.",
+      "why": "Добродушный рассказ о планах, которые приходится менять, и радости от новых знакомств.",
+      "watchFor": "Как неловкости героини выражены через её позы и реакции окружающих, а не только реплики.",
+      "refs": [
+        "skip-primary"
+      ],
+      "critics": {
+        "summary": "Manga News отмечает положительный тон, благодаря которому знакомый сюжет о переезде в столицу получает собственный характер.",
+        "refs": [
+          "skip-review"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "v": 1,
+  "date": "2026-12-31",
+  "revision": "0524-263e0517",
+  "sources": {
+    "city": {
+      "title": "Inwestycje drogowe i tramwajowe we Wrocławiu w 2027 roku",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/dla-mieszkanca/inwestycje-drogowe-i-tramwajowe-we-wroclawiu-2027-terminy-zakonczenia-i-koszty",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:21:08+01:00",
+      "publishedAt": "2026-12-30T13:05:00+01:00"
+    },
+    "pl-fuel": {
+      "title": "Maksymalna cena detaliczna paliw obowiązująca 31 grudnia 2026 r.",
+      "publisher": "Ministerstwo Energii",
+      "url": "https://www.gov.pl/web/energia/maksymalna-cena-detaliczna-paliw-obowiazujaca-31-grudnia-2026-r",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:23:00+01:00",
+      "publishedAt": "2026-12-30"
+    },
+    "nasa-artemis": {
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:23:00+01:00",
+      "publishedAt": "2026-12-30"
+    },
+    "hermes-stable": {
+      "title": "Hermes Agent v1.1.2",
+      "publisher": "Nous Research",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:23:00+01:00",
+      "publishedAt": "2026-12-28"
+    },
+    "hermes-canary": {
+      "title": "Hermes Agent Canary 20261230",
+      "publisher": "Nous Research",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:23:00+01:00",
+      "publishedAt": "2026-12-30"
+    },
+    "three-tube": {
+      "title": "TubeGeometry.fromJSON throws for a CurvePath containing a LineCurve3",
+      "publisher": "Three.js GitHub",
+      "url": "https://github.com/mrdoob/three.js/issues/36194",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:23:00+01:00",
+      "publishedAt": "2026-12-30"
+    },
+    "remotion-553": {
+      "title": "Remotion v4.0.553",
+      "publisher": "Remotion",
+      "url": "https://github.com/remotion-dev/remotion/releases/tag/v4.0.553",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:23:00+01:00",
+      "publishedAt": "2026-12-30"
+    },
+    "epic-crab": {
+      "title": "Another Crab's Treasure",
+      "publisher": "Epic Games Store",
+      "url": "https://store.epicgames.com/p/another-crabs-treasure-643c46",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:23:00+01:00"
+    },
+    "gram-crab": {
+      "title": "Piętnasta gra za darmo w Epic Games Store",
+      "publisher": "gram.pl",
+      "url": "https://www.gram.pl/news/pietnasta-gra-za-darmo-w-epic-games-store-co-tym-razem-odbierzemy",
+      "kind": "report",
+      "checkedAt": "2026-12-31T05:23:00+01:00",
+      "publishedAt": "2026-12-30"
+    },
+    "monogatari": {
+      "title": "業物語 かれんオウガ — broadcast announcement",
+      "publisher": "Monogatari Series / Aniplex",
+      "url": "https://www.monogatari-series.com/news/index.html?id=71776",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:23:00+01:00",
+      "publishedAt": "2026-11-27"
+    },
+    "monogatari-onair": {
+      "title": "Monogatari Off & Monster Season — ON AIR",
+      "publisher": "Aniplex",
+      "url": "https://www.monogatari-series.com/oms/onair/",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:23:00+01:00"
+    },
+    "knh-newyear": {
+      "title": "Sylwester w Kinie Nowe Horyzonty",
+      "publisher": "Kino Nowe Horyzonty",
+      "url": "https://www.kinonh.pl/akt.s?id=6436",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:23:00+01:00",
+      "publishedAt": "2026-12-09"
+    },
+    "knh-program": {
+      "title": "Sylwester — program",
+      "publisher": "Kino Nowe Horyzonty",
+      "url": "https://www.kinonh.pl/cykl.s?id=1256",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:23:00+01:00"
+    },
+    "netflix-matsuko": {
+      "title": "Matsuko Unfiltered",
+      "publisher": "Netflix",
+      "url": "https://about.netflix.com/en/news/matsuko-unflitered",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:23:00+01:00",
+      "publishedAt": "2026-12-24"
+    }
+  },
+  "items": [
+    {
+      "id": "wroclaw-transport-2027",
+      "category": "wroclaw",
+      "title": "Вроцлав: транспортные проекты 2027 года",
+      "summary": "30 декабря город опубликовал обзор крупных транспортных инвестиций. В январе планируется завершить ремонт трамвайного депо Gaj и путей на Łokietka; в IV квартале — двухкилометровую трамвайно-автобусную трассу на Swojczyce.",
+      "why": "Новые связи и современное обслуживание трамваев должны улучшить общественный транспорт города; это планы, а не уже открытые объекты.",
+      "refs": [
+        "city"
+      ],
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30T13:05:00+01:00",
+      "detail": "На Swojczyce предусмотрены пересадка на поезд, P+R и крытая велопарковка; стоимость 139 млн zł. Для ремонта Gaj — 17 млн zł, Łokietka — 6,2 млн zł. Сроки могут измениться; конкретная дата возобновления движения через Drobnera–Dubois ещё не названа.",
+      "image": {
+        "alt": "Схема плановых этапов транспортных инвестиций Вроцлава: в январе Gaj и Łokietka, в IV квартале двухкилометровая трасса на Swojczyce с пересадкой на поезд и P+R.",
+        "width": 960,
+        "height": 408,
+        "variants": [
+          {
+            "src": "assets/media/11db1ec9115f09a693be0d72d886c86be0bd65237cd8ef0659b9519e46c4c46b/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/11db1ec9115f09a693be0d72d886c86be0bd65237cd8ef0659b9519e46c4c46b/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "credit": "Оригинальная редакционная инфографика по сообщению города, не географическая карта.",
+        "sourceUrl": "https://www.wroclaw.pl/dla-mieszkanca/inwestycje-drogowe-i-tramwajowe-we-wroclawiu-2027-terminy-zakonczenia-i-koszty"
+      }
+    },
+    {
+      "id": "poland-fuel-20261231",
+      "category": "poland",
+      "title": "Максимальные цены на топливо на 31 декабря",
+      "summary": "Сегодня установлены предельные розничные цены: бензин 95 — 5,92 zł/л, 98 — 6,55 zł/л, дизель — 6,82 zł/л.",
+      "why": "Ориентир перед поездкой: заправки вправе продавать дешевле установленного потолка.",
+      "refs": [
+        "pl-fuel"
+      ],
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "world-artemis-20261231",
+      "category": "world",
+      "title": "NASA готовит наземные испытания Artemis III",
+      "summary": "NASA сообщила, что проверка на стартовой площадке намечена не ранее 6 января 2027 года. Испытательный комплекс доставили на площадку 28 декабря.",
+      "why": "Ещё один этап подготовки инфраструктуры для будущих орбитальных испытаний и стыковки.",
+      "detail": "6 января — ориентировочный срок наземной проверки, а не дата запуска; график может измениться.",
+      "refs": [
+        "nasa-artemis"
+      ],
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "ai-hermes-20261231",
+      "category": "ai",
+      "title": "Hermes Agent: история файлов и контроль изменений",
+      "summary": "В стабильной версии 1.1.2 появились просмотр, сравнение и восстановление версий файлов, а также диалог проверки изменений памяти. 30 декабря вышла отдельная экспериментальная сборка Canary.",
+      "why": "Для автономных агентов становится важнее возможность проверить и откатить действия, а не только их скорость.",
+      "detail": "В стабильной версии также тестируется предложение запускать повторяющиеся задачи по расписанию с согласия пользователя; эксперимент касается части новых установок.",
+      "refs": [
+        "hermes-stable",
+        "hermes-canary"
+      ],
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "three-curvepath-20261231",
+      "category": "3d",
+      "title": "Three.js: TubeGeometry не восстанавливает CurvePath из JSON",
+      "summary": "30 декабря обращение о десериализации TubeGeometry с составной кривой закрыли как not planned: автоматическое восстановление таких кривых не предусмотрено.",
+      "why": "Для трубопровода или кабеля из отдельных кривых стоит сохранять параметры траектории отдельно и проверять восстановление.",
+      "refs": [
+        "three-tube"
+      ],
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "motion-remotion-20261231",
+      "category": "motion",
+      "title": "Remotion 4.0.553: два окна Studio и экспорт субтитров",
+      "summary": "В релизе от 30 декабря представлено разделение окна Studio, результат рендера теперь может возвращать дорожку субтитров, а CLI поддерживает экспорт субтитров в JSON.",
+      "why": "Удобно для сравнения сцен и подготовки отдельных версий ролика с субтитрами.",
+      "refs": [
+        "remotion-553"
+      ],
+      "eventDate": "2026-12-30",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "category": "stock_video",
+      "status": "no_update",
+      "reason": "За 30–31 декабря не найдено новых значимых официальных обновлений Adobe Stock Contributor, Shutterstock Contributor или Pond5 по видеостокам."
+    },
+    {
+      "id": "games-crab-20261231",
+      "category": "games",
+      "title": "Another Crab’s Treasure бесплатно до 17:00",
+      "summary": "Epic Games Store раздаёт базовую игру для Windows PC до 17:00 по Варшаве 31 декабря. Это подводный soulslike о раке-отшельнике, который пытается вернуть свой панцирь.",
+      "why": "Хороший повод забрать необычную игру с ярким визуальным миром и настройками помощи.",
+      "detail": "Раздача для ПК, не Xbox и не DLC.",
+      "refs": [
+        "epic-crab",
+        "gram-crab"
+      ],
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "monogatari-karen-ogre-20261231",
+      "category": "anime",
+      "title": "Monogatari: новый эпизод Karen Ogre сегодня",
+      "summary": "31 декабря новый эпизод Wazamonogatari: Karen Ogre выходит на японском телевидении в 21:00 JST (13:00 в Варшаве), на японских стримингах с 22:00 JST.",
+      "why": "Новогодняя встреча с характерной графикой и метафорическим повествованием серии.",
+      "detail": "Доступность в Польше и субтитры пока не подтверждены; расписание по японскому времени.",
+      "refs": [
+        "monogatari",
+        "monogatari-onair"
+      ],
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-11-27"
+    },
+    {
+      "id": "cinema-knh-20261231",
+      "category": "cinema",
+      "title": "Новогодний вечер Вонга Карвая в KNH",
+      "summary": "Сегодня Kino Nowe Horyzonty предлагает четыре новогодние кинопрограммы. В программе IV в 19:45 — «Чунгкингский экспресс», в 22:00 — «Падшие ангелы».",
+      "why": "Гонконгские ночные улицы и выразительный свет Вонга Карвая — альтернатива шумной вечеринке.",
+      "detail": "Пакет 270 zł, для клуба 220 zł. Включены два фильма и закуски. Свободные места не подтверждены.",
+      "refs": [
+        "knh-newyear",
+        "knh-program"
+      ],
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "series-matsuko-20261231",
+      "category": "series",
+      "title": "Завтра на Netflix стартует японское шоу Matsuko Unfiltered",
+      "summary": "Netflix объявил премьеру первых двух выпусков на 1 января: в 11:00 по Японии, то есть 03:00 по Варшаве. Первые эпизоды посвящены новогодней еде, включая осэти и моти.",
+      "why": "Знакомство с японскими новогодними обычаями через бытовую культуру и разговоры.",
+      "detail": "По объявлению, следующие выпуски будут выходить по пятницам; фактическое воспроизведение в Польше после премьеры пока не проверялось.",
+      "refs": [
+        "netflix-matsuko"
+      ],
+      "eventDate": "2027-01-01",
+      "publishedAt": "2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "v": 1,
+  "date": "2026-12-31",
+  "revision": "0524-263e0517",
+  "sources": {
+    "ae-delay-examples": {
+      "title": "After Effects expression examples — Create a trail of images",
+      "publisher": "Adobe Help Center",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-examples/expression-examples.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:21:46+01:00"
+    },
+    "ae-value-at-time": {
+      "title": "After Effects expression language reference — valueAtTime(t)",
+      "publisher": "Adobe Help Center",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-language-reference/expression-language-reference.html",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:21:46+01:00"
+    },
+    "wsjp-zgodnie": {
+      "title": "zgodnie z",
+      "publisher": "Wielki słownik języka polskiego PAN",
+      "url": "https://wsjp.pl/haslo/podglad/41462/zgodnie-z",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:21:46+01:00"
+    },
+    "bc-mixed-conditional": {
+      "title": "Conditionals: third and mixed",
+      "publisher": "British Council LearnEnglish",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:21:46+01:00"
+    },
+    "iro-tai": {
+      "title": "Irodori Starter L18, grammar notes p. 16",
+      "publisher": "The Japan Foundation",
+      "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L18.pdf#page=16",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:21:46+01:00"
+    }
+  },
+  "course": {
+    "id": "ae-value-at-time-followers",
+    "category": "course",
+    "title": "After Effects: пять объектов по одной траектории",
+    "summary": "Задай движение один раз, а остальные объекты будут повторять его с управляемой задержкой в кадрах.",
+    "why": "Удобно для последовательности механических операций, подвижных пиктограмм и графических переходов: исправление исходной траектории автоматически обновляет все копии.",
+    "refs": [
+      "ae-delay-examples",
+      "ae-value-at-time"
+    ],
+    "url": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-examples/expression-examples.html",
+    "language": "Документация на английском, упражнение на русском",
+    "level": "Средний: After Effects / expressions",
+    "minutes": 35,
+    "outcome": "4-секундная композиция 30 fps: пять цветных фигур следуют по единой S-образной траектории с задержкой по 6 кадров. Четыре копии обновляются вслед за лидером без собственных ключей.",
+    "exercise": "Создай композицию 1920×1080, 30 fps, 4 с. Установи для 2D-фигуры с именем LEAD ключи Position на кадрах 0, 45 и 90, задающие плавный S-образный путь (Bezier). Создай четыре 2D-фигуры без parent и без ключей Position. На первой копии открой expression у Position (Alt/Option + клик по секундомеру) и вставь:\nvar d=6;\nthisComp.layer('LEAD').transform.position.valueAtTime(Math.max(0,time-framesToTime(d)));\nНа остальных замени d на 12, 18 и 24. Сделай копии отличимыми по цвету, оставив одинаковые anchor points в центре. Перейди на кадр 60: сравни Position копий с Position лидера на кадрах 54, 48, 42, 36. Измени средний ключ LEAD — проверь, что весь маршрут обновился. Рендери короткий 4-секундный тест и различи остановку в начале от реального пропуска кадров.",
+    "detail": "valueAtTime считывает свойство в указанное время (в секундах), framesToTime переводит кадры в секунды с частотой композиции. Задержка здесь привязана к имени лидера, а не порядку слоёв; не создаёт циклических зависимостей. Это смещение по времени, не постоянное расстояние при переменной скорости. На старте фигуры намеренно совпадают; после последнего ключа — постепенно догоняют. Документация бесплатна, для выполнения нужен установленный After Effects.",
+    "image": {
+      "alt": "Пять объектов на одной кривой: лидер в текущем времени, четыре следующих объекта отстают на 6, 12, 18 и 24 кадра.",
+      "width": 960,
+      "height": 408,
+      "variants": [
+        {
+          "src": "assets/media/9fbcd0112d6c378fa473278e7abe9a902028e269c3d042022d6f2112777f4a3d/480.webp",
+          "width": 480,
+          "type": "image/webp"
+        },
+        {
+          "src": "assets/media/9fbcd0112d6c378fa473278e7abe9a902028e269c3d042022d6f2112777f4a3d/960.webp",
+          "width": 960,
+          "type": "image/webp"
+        }
+      ],
+      "credit": "Оригинальная редакционная схема упражнения; не снимок интерфейса After Effects.",
+      "sourceUrl": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-examples/expression-examples.html"
+    }
+  },
+  "lessons": [
+    {
+      "id": "pl-zgodnie-z",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A2–B1",
+      "title": "Zgodnie z — в соответствии с",
+      "story": "Уточни, какой план или договорённость определяет действие.",
+      "words": [
+        {
+          "term": "zgodnie z",
+          "translation": "в соответствии с"
+        },
+        {
+          "term": "plan",
+          "translation": "план"
+        },
+        {
+          "term": "ustalenia",
+          "translation": "договорённости"
+        },
+        {
+          "term": "harmonogram",
+          "translation": "график"
+        },
+        {
+          "term": "wprowadzić zmianę",
+          "translation": "внести изменение"
+        }
+      ],
+      "rule": "Zgodnie z требует творительного падежа (narzędnik): zgodnie z planem, zgodnie z wcześniejszymi ustaleniami. Эта формула означает, что действие соответствует правилу, плану или договорённости; она не просто выражает мнение.",
+      "dialogue": [
+        "Czy zmieniamy termin? — Меняем срок?",
+        "Nie, działamy zgodnie z harmonogramem. — Нет, действуем в соответствии с графиком."
+      ],
+      "exercise": "Вставь правильную форму: Przygotujemy dokument zgodnie z (wcześniejsze ustalenia).",
+      "answer": "Przygotujemy dokument zgodnie z wcześniejszymi ustaleniami. — Подготовим документ в соответствии с прежними договорённостями.",
+      "refs": [
+        "wsjp-zgodnie"
+      ]
+    },
+    {
+      "id": "en-mixed-conditionals-time",
+      "track": "en",
+      "language": "Английский",
+      "level": "C1 (практика)",
+      "title": "Mixed conditionals — два времени в одном условии",
+      "story": "Объясни, как вчерашнее решение влияет на результат сегодня.",
+      "words": [
+        {
+          "term": "to save a backup",
+          "translation": "сохранить резервную копию"
+        },
+        {
+          "term": "to recover",
+          "translation": "восстановить"
+        },
+        {
+          "term": "to anticipate",
+          "translation": "предвидеть"
+        },
+        {
+          "term": "otherwise",
+          "translation": "в противном случае"
+        },
+        {
+          "term": "available",
+          "translation": "доступный"
+        }
+      ],
+      "rule": "Чтобы вообразить результат в настоящем при другом прошлом, используй if + had + V3 и would + инфинитив. При воображаемом постоянном свойстве, которое изменило бы событие прошлого: if + Past Simple, would have + V3. Ориентируйся на время в каждой части, а не механически на название условного предложения.",
+      "dialogue": [
+        "Why can't we recover the old version? — Почему не можем восстановить старую версию?",
+        "If we had saved a backup yesterday, it would be available now. — Если бы вчера сохранили копию, она была бы доступна сейчас."
+      ],
+      "exercise": "Закончи: If the team had tested the export yesterday, the file … (be) ready now. Затем назови время условия и результата.",
+      "answer": "If the team had tested the export yesterday, the file would be ready now. — Условие в воображаемом прошлом, результат в настоящем.",
+      "refs": [
+        "bc-mixed-conditional"
+      ]
+    },
+    {
+      "id": "ja-tai-want-to-do",
+      "track": "discovery",
+      "language": "Японский",
+      "level": "A0",
+      "title": "〜たいです — что хочется сделать в новом году?",
+      "story": "Назови одно желание на следующий год и спроси о планах собеседника.",
+      "words": [
+        {
+          "term": "来年 (rainen)",
+          "translation": "следующий год"
+        },
+        {
+          "term": "休み (yasumi)",
+          "translation": "отдых, выходной"
+        },
+        {
+          "term": "旅行します (ryokō shimasu)",
+          "translation": "путешествовать"
+        },
+        {
+          "term": "温泉 (onsen)",
+          "translation": "горячий источник"
+        },
+        {
+          "term": "入ります (hairimasu)",
+          "translation": "входить, заходить"
+        },
+        {
+          "term": "何 (nani)",
+          "translation": "что"
+        }
+      ],
+      "rule": "В вежливой форме глагола убери ます и добавь たいです: 旅行します → 旅行したいです; 入ります → 入りたいです. Частица に при 入ります указывает место, куда входишь; か в конце делает фразу вопросом. При желании с прямым объектом が может заменять を, но здесь используем глаголы без такого дополнения.",
+      "dialogue": [
+        "来年は何がしたいですか？ (Rainen wa nani ga shitai desu ka?) — Что хотите сделать в следующем году?",
+        "温泉に入りたいです。 (Onsen ni hairitai desu.) — Хочу искупаться в горячем источнике."
+      ],
+      "exercise": "Преобразуй 旅行します в «В следующем году хочу путешествовать».",
+      "answer": "来年は旅行したいです。 (Rainen wa ryokō shitai desu.)",
+      "refs": [
+        "iro-tai"
+      ]
+    }
+  ]
+}

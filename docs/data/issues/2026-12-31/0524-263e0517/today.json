@@ -1,0 +1,230 @@
+{
+  "v": 1,
+  "date": "2026-12-31",
+  "revision": "0524-263e0517",
+  "sources": {
+    "hourly": {
+      "title": "Pogoda godzinowa Wrocław, 31 grudnia",
+      "publisher": "Mam Pogodę",
+      "url": "https://mampogode.pl/pogoda/wroclaw/godzinowa",
+      "kind": "weather",
+      "checkedAt": "2026-12-31T05:21:08+01:00"
+    },
+    "met": {
+      "title": "Wrocław: czy dziś będzie padać? 31 grudnia 2026",
+      "publisher": "MeteoAtlas / MET Norway",
+      "url": "https://meteoatlas.pl/artykuly/wroclaw-czy-dzis-bedzie-padac-temperatura-i-opady-31-grudnia-2026",
+      "kind": "weather",
+      "checkedAt": "2026-12-31T05:21:08+01:00",
+      "publishedAt": "2026-12-31"
+    },
+    "austen": {
+      "title": "Sense and Sensibility",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/161/161-h/161-h.htm",
+      "kind": "primary",
+      "checkedAt": "2026-12-31T05:24:31+01:00"
+    }
+  },
+  "greeting": "Доброе утро",
+  "brief": "Последнее утро года: во Вроцлаве дождь, днём до +9 °C. Город опубликовал транспортные планы на 2027 год, а вечером в центре действуют временные объезды. В практикуме зададим движение пяти фигур одной траекторией, а на вечер выберем новогоднюю комедию.",
+  "focus": "Подведи итоги года одним коротким наблюдением, не превращая отдых в работу",
+  "weather": {
+    "status": "ok",
+    "city": "Вроцлав",
+    "asOf": "2026-12-31T02:15:00+01:00",
+    "condition": "cloudy",
+    "tempC": 7,
+    "feelsC": 4,
+    "sunrise": "2026-12-31T07:55:00+01:00",
+    "sunset": "2026-12-31T15:54:00+01:00",
+    "hours": [
+      {
+        "at": "2026-12-31T05:00:00+01:00",
+        "tempC": 7,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 16
+      },
+      {
+        "at": "2026-12-31T06:00:00+01:00",
+        "tempC": 7,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 17
+      },
+      {
+        "at": "2026-12-31T07:00:00+01:00",
+        "tempC": 8,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 19
+      },
+      {
+        "at": "2026-12-31T08:00:00+01:00",
+        "tempC": 8,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 18
+      },
+      {
+        "at": "2026-12-31T09:00:00+01:00",
+        "tempC": 8,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 17
+      },
+      {
+        "at": "2026-12-31T10:00:00+01:00",
+        "tempC": 7,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 15
+      },
+      {
+        "at": "2026-12-31T11:00:00+01:00",
+        "tempC": 7,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 14
+      },
+      {
+        "at": "2026-12-31T12:00:00+01:00",
+        "tempC": 8,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 14
+      },
+      {
+        "at": "2026-12-31T13:00:00+01:00",
+        "tempC": 9,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 13
+      },
+      {
+        "at": "2026-12-31T14:00:00+01:00",
+        "tempC": 9,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 13
+      },
+      {
+        "at": "2026-12-31T15:00:00+01:00",
+        "tempC": 9,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 13
+      },
+      {
+        "at": "2026-12-31T16:00:00+01:00",
+        "tempC": 8,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 13
+      },
+      {
+        "at": "2026-12-31T17:00:00+01:00",
+        "tempC": 7,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 12
+      },
+      {
+        "at": "2026-12-31T18:00:00+01:00",
+        "tempC": 7,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 13
+      },
+      {
+        "at": "2026-12-31T19:00:00+01:00",
+        "tempC": 6,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 14
+      },
+      {
+        "at": "2026-12-31T20:00:00+01:00",
+        "tempC": 6,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 13
+      },
+      {
+        "at": "2026-12-31T21:00:00+01:00",
+        "tempC": 6,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 13
+      },
+      {
+        "at": "2026-12-31T22:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 15
+      },
+      {
+        "at": "2026-12-31T23:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 15
+      }
+    ],
+    "tips": [
+      "К 05:00 +7 °C, ощущается +4 °C. Днём до +8–9 °C, дождь утром и возможен вечером.",
+      "Наиболее удачное окно для прогулки — 13:00–14:30, без осадков по двум прогнозам; ветер около 13–14 км/ч. Утром порывы до 44 км/ч по Mam Pogodę.",
+      "Закат 15:54; ночью прохладнее. Перед выходом уточни прогноз, пригодятся ветрозащитная одежда и зонт."
+    ],
+    "refs": [
+      "hourly",
+      "met"
+    ]
+  },
+  "calendar": {
+    "status": "unavailable",
+    "items": []
+  },
+  "plans": {
+    "status": "unavailable",
+    "items": []
+  },
+  "advice": [
+    {
+      "id": "one-tiny-year-review",
+      "title": "Выбери один результат года",
+      "why": "Запиши, что получилось и какой приём стоит повторить. Так проще заметить свой прогресс без длинного списка обещаний.",
+      "minutes": 10,
+      "kind": "growth"
+    }
+  ],
+  "quote": {
+    "text": "Осознай своё счастье. Тебе нужно лишь терпение, или назови его красивее: надеждой.",
+    "original": "Know your own happiness. You want nothing but patience—or give it a more fascinating name, call it hope.",
+    "author": "Джейн Остин, миссис Дэшвуд",
+    "work": "Разум и чувства",
+    "context": "Редакционный перевод. Миссис Дэшвуд предлагает Эдварду не принимать временное уныние за безнадёжность.",
+    "refs": [
+      "austen"
+    ]
+  },
+  "highlights": [
+    {
+      "section": "news",
+      "id": "wroclaw-transport-2027",
+      "title": "2 км трамвайной трассы на Swojczyce"
+    },
+    {
+      "section": "learn",
+      "id": "ae-value-at-time-followers",
+      "title": "After Effects: движение с задержкой"
+    },
+    {
+      "section": "evening",
+      "id": "when-harry-met-sally-1989",
+      "title": "«Когда Гарри встретил Салли»: фильм к Новому году"
+    }
+  ]
+}

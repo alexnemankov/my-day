@@ -1,0 +1,329 @@
+{
+  "sources": {
+    "budapest-primary": {
+      "title": "The Grand Budapest Hotel — фильм, кадры и трейлер",
+      "publisher": "Searchlight Pictures",
+      "url": "https://www.searchlightpictures.com/thegrandbudapesthotel/",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:13:01+01:00"
+    },
+    "budapest-review": {
+      "title": "Film of the week: The Grand Budapest Hotel",
+      "publisher": "Sight and Sound / BFI",
+      "url": "https://www.bfi.org.uk/sight-and-sound/reviews/film-week-grand-budapest-hotel",
+      "kind": "review",
+      "checkedAt": "2027-01-02T05:13:01+01:00"
+    },
+    "marcel-primary": {
+      "title": "Marcel the Shell with Shoes On — фильм, трейлер и постер",
+      "publisher": "A24",
+      "url": "https://a24films.com/films/marcel-the-shell-with-shoes-on",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:13:01+01:00"
+    },
+    "marcel-review": {
+      "title": "Marcel the Shell with Shoes On — фестивальная рецензия",
+      "publisher": "New Zealand International Film Festival",
+      "url": "https://www1.nziff.co.nz/nziff-2022/auckland/marcel-the-shell-with-shoes-on/",
+      "kind": "review",
+      "checkedAt": "2027-01-02T05:13:01+01:00"
+    },
+    "wind-primary": {
+      "title": "The Wind Rises — фильм и трейлер",
+      "publisher": "GKIDS",
+      "url": "https://gkids.com/films/the-wind-rises/",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:13:01+01:00"
+    },
+    "wind-ghibli": {
+      "title": "風立ちぬ — официальные кадры",
+      "publisher": "Studio Ghibli",
+      "url": "https://www.ghibli.jp/works/kazetachinu/",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:13:01+01:00"
+    },
+    "wind-review": {
+      "title": "Review: The Wind Rises",
+      "publisher": "Sight and Sound / BFI",
+      "url": "https://www.bfi.org.uk/sight-and-sound/reviews/review-wind-rises",
+      "kind": "review",
+      "checkedAt": "2027-01-02T05:13:01+01:00"
+    },
+    "salt-primary": {
+      "title": "The Salt of the Earth — фильм, фотографии и интервью",
+      "publisher": "Sony Pictures Classics",
+      "url": "https://www.sonyclassics.com/thesaltoftheearth/",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:13:01+01:00"
+    },
+    "salt-cannes": {
+      "title": "The Salt of the Earth — данные фильма",
+      "publisher": "Festival de Cannes",
+      "url": "https://www.festival-cannes.com/en/f/the-salt-of-the-earth/",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:13:01+01:00"
+    },
+    "salt-review": {
+      "title": "The Salt of the Earth — программные заметки",
+      "publisher": "Harvard Film Archive",
+      "url": "https://harvardfilmarchive.org/calendar/the-salt-of-the-earth-2018-04",
+      "kind": "review",
+      "checkedAt": "2027-01-02T05:13:01+01:00"
+    },
+    "darkness-primary": {
+      "title": "The Left Hand of Darkness — история изданий",
+      "publisher": "Ursula K. Le Guin",
+      "url": "https://www.ursulakleguin.com/left-hand-darkness",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:13:01+01:00"
+    },
+    "darkness-cover": {
+      "title": "The Left Hand of Darkness — издание Penguin Galaxy и обложка",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/538943/the-left-hand-of-darkness-by-ursula-k-le-guin/",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:13:01+01:00"
+    },
+    "darkness-review": {
+      "title": "Back to the Hugos: The Left Hand of Darkness",
+      "publisher": "The Guardian",
+      "url": "https://www.theguardian.com/books/booksblog/2010/mar/25/left-hand-darkness-ursula-guin",
+      "kind": "review",
+      "checkedAt": "2027-01-02T05:13:01+01:00",
+      "publishedAt": "2010-03-25"
+    },
+    "property-primary": {
+      "title": "The Property — издание Drawn & Quarterly и обложка",
+      "publisher": "Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/books/853677/the-property-by-rutu-modan/9781770461154/",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:13:01+01:00"
+    },
+    "property-review": {
+      "title": "The Property — рецензия",
+      "publisher": "Jewish Book Council",
+      "url": "https://www.jewishbookcouncil.org/book/the-property",
+      "kind": "review",
+      "checkedAt": "2027-01-02T05:13:01+01:00"
+    },
+    "father-primary": {
+      "title": "父の暦 — японское издание",
+      "publisher": "Shogakukan",
+      "url": "https://shogakukan-comic.jp/book?isbn=9784091837929",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:13:01+01:00"
+    },
+    "father-cover": {
+      "title": "A Journal of My Father — английское издание и обложка",
+      "publisher": "Independent Publishers Group",
+      "url": "https://www.ipgbook.com/a-journal-of-my-father-products-9781912097432.php",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:13:01+01:00"
+    },
+    "father-review": {
+      "title": "A Journal of My Father — рецензия",
+      "publisher": "Slings & Arrows",
+      "url": "https://theslingsandarrows.com/a-journal-of-my-father/",
+      "kind": "review",
+      "checkedAt": "2027-01-02T05:13:01+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "grand-budapest-hotel-2014",
+      "category": "film",
+      "title": "Отель «Гранд Будапешт»",
+      "originalTitle": "The Grand Budapest Hotel",
+      "year": 2014,
+      "creators": [
+        "Уэс Андерсон"
+      ],
+      "genres": [
+        "Приключенческая комедия",
+        "Трагикомедия"
+      ],
+      "summary": "Консьерж старинного европейского отеля и его юный помощник оказываются вовлечены в историю похищенной картины и наследства.",
+      "why": "Зимняя сказка с юмором, прекрасной постановкой и меланхолией об исчезнувшем мире.",
+      "watchFor": "Три формата кадра различают эпохи повествования; обрати внимание, как цвет формы персонала сочетается с интерьером.",
+      "minutes": 100,
+      "refs": [
+        "budapest-primary"
+      ],
+      "critics": {
+        "summary": "Sight and Sound отмечает богатство образов и тщательно выстроенный вымышленный мир Центральной Европы, признавая, что плотная стилизация понравится не всем.",
+        "refs": [
+          "budapest-review"
+        ]
+      }
+    },
+    {
+      "id": "marcel-shell-shoes-2022",
+      "category": "animation",
+      "title": "Марсель, ракушка в ботинках",
+      "originalTitle": "Marcel the Shell with Shoes On",
+      "year": 2022,
+      "creators": [
+        "Дин Флейшер Кэмп",
+        "Дженни Слейт"
+      ],
+      "genres": [
+        "Кукольная анимация",
+        "Псевдодокументальная комедия"
+      ],
+      "summary": "Маленькая говорящая ракушка со своей бабушкой живёт в доме, пока случайная встреча с кинематографистом не открывает возможность найти потерянную семью.",
+      "why": "Тепло и юмор без суеты, а сочетание живой съёмки и стоп-моушена превращает привычный дом в большой мир.",
+      "watchFor": "Как предметы обычного размера становятся для героя мебелью и инструментами; свет и перспектива склеивают две техники.",
+      "minutes": 90,
+      "refs": [
+        "marcel-primary"
+      ],
+      "critics": {
+        "summary": "В программе NZIFF Ник Маршалл отмечает деликатный разговор об одиночестве и умелое сочетание печали с добрым юмором.",
+        "refs": [
+          "marcel-review"
+        ]
+      }
+    },
+    {
+      "id": "wind-rises-2013",
+      "category": "anime",
+      "title": "Ветер крепчает",
+      "originalTitle": "風立ちぬ / The Wind Rises",
+      "year": 2013,
+      "creators": [
+        "Хаяо Миядзаки"
+      ],
+      "genres": [
+        "Аниме",
+        "Историческая драма"
+      ],
+      "summary": "Мечтающий о полёте Дзиро выбирает профессию конструктора, встречает любовь и сталкивается с противоречиями своей эпохи.",
+      "why": "Рисованная история о призвании, ответственности за свой труд и хрупкости счастья.",
+      "watchFor": "Как ветер в траве, тканях и облаках связывает реальные сцены с мечтами героя.",
+      "minutes": 126,
+      "refs": [
+        "wind-primary",
+        "wind-ghibli"
+      ],
+      "critics": {
+        "summary": "Sight and Sound рассматривает фильм как необычный личный портрет художника-мечтателя; рабочие сцены иногда медлительны, но воображаемые полёты оживляют историю.",
+        "refs": [
+          "wind-review"
+        ]
+      }
+    },
+    {
+      "id": "salt-of-earth-2014",
+      "category": "documentary",
+      "title": "Соль земли",
+      "originalTitle": "The Salt of the Earth",
+      "year": 2014,
+      "creators": [
+        "Вим Вендерс",
+        "Жулиану Рибейру Салгаду"
+      ],
+      "genres": [
+        "Документальное кино",
+        "Фотография"
+      ],
+      "summary": "Фотограф Себастьян Салгаду рассказывает о своём пути, запечатлённых им людях, природных ландшафтах и возвращении к родной земле.",
+      "why": "Визуально сильная история о том, как искусство связано с памятью, этикой и заботой о природе. Некоторые эпизоды эмоционально тяжёлые.",
+      "watchFor": "Как авторы задерживаются на неподвижных чёрно-белых снимках и переводят взгляд со снимка на самого фотографа.",
+      "minutes": 110,
+      "refs": [
+        "salt-primary",
+        "salt-cannes"
+      ],
+      "critics": {
+        "summary": "Harvard Film Archive подчёркивает размышление о ценности и ответственности работы фотографа, а также личное измерение отношений отца и сына.",
+        "refs": [
+          "salt-review"
+        ]
+      }
+    },
+    {
+      "id": "left-hand-darkness-1969",
+      "category": "book",
+      "title": "Левая рука тьмы",
+      "originalTitle": "The Left Hand of Darkness",
+      "year": 1969,
+      "creators": [
+        "Урсула Ле Гуин"
+      ],
+      "genres": [
+        "Научная фантастика",
+        "Философский роман"
+      ],
+      "summary": "Посланник Земли прилетает на ледяную планету, чтобы установить дипломатические отношения с её обитателями, и вынужден пересмотреть собственные представления о человеческой природе.",
+      "why": "Зимнее путешествие, в котором настоящая задача героя — научиться понимать незнакомую культуру.",
+      "watchFor": "Как сообщения путешественника чередуются с мифами и местными рассказами; один мир виден с разных точек зрения.",
+      "refs": [
+        "darkness-primary",
+        "darkness-cover"
+      ],
+      "critics": {
+        "summary": "The Guardian видит силу романа в соединении приключенческого путешествия с открытым для разных прочтений разговором о дружбе и предубеждениях.",
+        "refs": [
+          "darkness-review"
+        ]
+      }
+    },
+    {
+      "id": "property-modan-2013",
+      "category": "comic",
+      "title": "Собственность",
+      "originalTitle": "The Property",
+      "year": 2013,
+      "creators": [
+        "Руту Модан"
+      ],
+      "genres": [
+        "Графический роман",
+        "Семейная драма"
+      ],
+      "summary": "Бабушка с внучкой приезжают в современную Варшаву за семейной недвижимостью, но постепенно узнают, что поиски связаны и с личной историей.",
+      "why": "Точная графическая хроника Варшавы и человеческих отношений, где прошлое проявляется в повседневных мелочах.",
+      "watchFor": "Как спокойная цветовая гамма, мимика и переходы между современной улицей и воспоминаниями передают скрытые чувства.",
+      "refs": [
+        "property-primary"
+      ],
+      "critics": {
+        "summary": "Jewish Book Council отмечает точную работу с цветом, городским пространством и жестами, через которые оживает связь поколений.",
+        "refs": [
+          "property-review"
+        ]
+      }
+    },
+    {
+      "id": "journal-of-my-father-2021",
+      "category": "manga",
+      "title": "Дневник моего отца",
+      "originalTitle": "父の暦 / A Journal of My Father",
+      "year": 2021,
+      "creators": [
+        "Дзиро Танигути"
+      ],
+      "genres": [
+        "Манга",
+        "Семейная драма"
+      ],
+      "formatInfo": "Англоязычное издание Fanfare/Ponent Mon, ISBN 9781912097432; оригинал вышел в 1994 году.",
+      "summary": "Ёити возвращается в родной Тоттори после смерти отца и слушает рассказы близких, открывающие неизвестную ему сторону его семьи.",
+      "why": "Тихий, внимательный взгляд на память и на то, как со временем меняется отношение к близким.",
+      "watchFor": "Детали старой парикмахерской, улиц и комнат: они рассказывают о прошлом не меньше реплик.",
+      "refs": [
+        "father-primary",
+        "father-cover"
+      ],
+      "critics": {
+        "summary": "Фрэнк Плаурайт в Slings & Arrows подчёркивает деликатность линии, точность бытовых деталей и сложный, не идеализированный образ отца.",
+        "refs": [
+          "father-review"
+        ]
+      }
+    }
+  ],
+  "v": 1,
+  "date": "2027-01-02",
+  "revision": "0514-af834bd9"
+}

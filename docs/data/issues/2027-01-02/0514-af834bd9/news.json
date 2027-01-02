@@ -1,0 +1,275 @@
+{
+  "sources": {
+    "city-parking": {
+      "title": "Nowy rok – nowy cennik opłat za parkowanie we Wrocławiu",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/komunikacja/nowe-ceny-abonamentow-parkowanie-we-wroclawiu",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:12:30+01:00",
+      "publishedAt": "2026-12-31T13:57:00+01:00"
+    },
+    "pl-cities": {
+      "title": "Dwanaście miejscowości zyskało status miejski",
+      "publisher": "MSWiA",
+      "url": "https://www.gov.pl/web/mswia/aktualnosci?page=1&size=10",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:12:48+01:00",
+      "publishedAt": "2026-12-31"
+    },
+    "pl-cities-act": {
+      "title": "Rozporządzenie Rady Ministrów z 29 lipca 2026 r., Dz.U. 1023",
+      "publisher": "ELI / Dziennik Ustaw",
+      "url": "https://eli.gov.pl/eli/DU/2026/1023/ogl",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:12:48+01:00",
+      "publishedAt": "2026-07-30"
+    },
+    "nasa-sky": {
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:12:48+01:00",
+      "publishedAt": "2026-12-31"
+    },
+    "unsloth-945": {
+      "title": "Creative Studio Fixes + Faster Qwen4",
+      "publisher": "Unsloth GitHub",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.945-beta",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:12:48+01:00",
+      "publishedAt": "2026-12-31"
+    },
+    "three-line2": {
+      "title": "Line2NodeMaterial: Fix trimming when segment ends on camera plane",
+      "publisher": "Three.js GitHub",
+      "url": "https://github.com/mrdoob/three.js/pull/36206",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:12:48+01:00",
+      "publishedAt": "2026-12-30"
+    },
+    "remotion-crop": {
+      "title": "Fix stale crop preview when a handle returns to its start",
+      "publisher": "Remotion GitHub",
+      "url": "https://github.com/remotion-dev/remotion/pull/15145",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:12:48+01:00",
+      "publishedAt": "2027-01-01"
+    },
+    "epic-payday": {
+      "title": "PAYDAY 3 — базовая игра",
+      "publisher": "Epic Games Store",
+      "url": "https://store.epicgames.com/p/payday-3?lang=en-US",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:12:48+01:00"
+    },
+    "pcg-payday": {
+      "title": "What's free on the Epic Games Store right now?",
+      "publisher": "PC Gamer",
+      "url": "https://www.pcgamer.com/epic-games-store-free-games-list/",
+      "kind": "report",
+      "checkedAt": "2027-01-02T05:12:48+01:00",
+      "publishedAt": "2026-12-31"
+    },
+    "cat-dragon": {
+      "title": "猫と竜 — официальный график трансляций",
+      "publisher": "Neko to Ryuu",
+      "url": "https://nekoryuu-pr.com/",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:12:48+01:00"
+    },
+    "cat-crunchyroll": {
+      "title": "The Cat and the Dragon Season 2 Anime Releases New Key Visual",
+      "publisher": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/news/latest/2026/12/25/the-cat-and-the-dragon-season-2-anime-key-visual",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:12:48+01:00",
+      "publishedAt": "2026-12-25"
+    },
+    "knh-advance": {
+      "title": "Przedpremiery świąteczno-noworoczne",
+      "publisher": "Kino Nowe Horyzonty",
+      "url": "https://www.kinonh.pl/akt.s?id=6438",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:12:48+01:00",
+      "publishedAt": "2026-12-16"
+    },
+    "knh-wildwood": {
+      "title": "Kroniki lasu. Wildwood — repertuar",
+      "publisher": "Kino Nowe Horyzonty",
+      "url": "https://www.kinonh.pl/op.s?id=23408",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:12:48+01:00"
+    },
+    "netflix-old-dog": {
+      "title": "The Second Season of Old Dog, New Tricks Premieres on Netflix on 1 January",
+      "publisher": "Netflix",
+      "url": "https://about.netflix.com/en/news/the-second-season-of-old-dog-new-tricks-premieres-on-netflix-on-1-january",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:12:48+01:00",
+      "publishedAt": "2026-10-27"
+    }
+  },
+  "items": [
+    {
+      "id": "wroclaw-parking-2027",
+      "category": "wroclaw",
+      "title": "Во Вроцлаве изменились парковочные абонементы",
+      "summary": "С 1 января годовой абонемент на одну машину для жителей зоны A/B стоит 297 zł вместо 288 zł, остальных платных зон — 198 zł вместо 192 zł.",
+      "why": "Изменение касается абонементов и дополнительных платежей за нарушение правил, а не всех почасовых тарифов сразу.",
+      "detail": "С 1 февраля первый час подорожает на 2,40 zł в зоне A и на 1,90 zł в остальных платных зонах; расширится платная зона на Powstańców Śląskich. Нынешние годовые абонементы связаны со ставкой минимальной зарплаты.",
+      "refs": [
+        "city-parking"
+      ],
+      "eventDate": "2027-01-01",
+      "publishedAt": "2026-12-31T13:57:00+01:00",
+      "image": {
+        "alt": "Годовые парковочные абонементы для жителей: в зонах A и B 288 → 297 zł, в остальных зонах 192 → 198 zł; с 1 января.",
+        "width": 960,
+        "height": 408,
+        "variants": [
+          {
+            "src": "assets/media/905aff7e1fc6a7ac7ca663737e751fa9081c6dbe14154d39bb803ae4515bd4fc/480.webp",
+            "width": 480,
+            "type": "image/webp"
+          },
+          {
+            "src": "assets/media/905aff7e1fc6a7ac7ca663737e751fa9081c6dbe14154d39bb803ae4515bd4fc/960.webp",
+            "width": 960,
+            "type": "image/webp"
+          }
+        ],
+        "credit": "Оригинальная редакционная инфографика по сообщению города.",
+        "sourceUrl": "https://www.wroclaw.pl/komunikacja/nowe-ceny-abonamentow-parkowanie-we-wroclawiu"
+      }
+    },
+    {
+      "id": "poland-new-cities-20270102",
+      "category": "poland",
+      "title": "В Польше появились 12 новых городов",
+      "summary": "С 1 января 2027 года двенадцать населённых пунктов получили статус города, в том числе Mielnik, Bakałarzewo, Filipów и Kobyla Góra. МВД опубликовало подтверждение 31 декабря.",
+      "why": "Новый статус и границы населённых пунктов нужно учитывать при обновлении карт и административных геоданных.",
+      "refs": [
+        "pl-cities",
+        "pl-cities-act"
+      ],
+      "eventDate": "2027-01-01",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "world-nasa-sky-20270102",
+      "category": "world",
+      "title": "NASA: Венера и первый метеорный поток года",
+      "summary": "NASA опубликовала январский астрономический календарь: 3 января Венера будет рядом с убывающим полумесяцем перед рассветом, в ночь с 3 на 4 января ожидается пик Квадрантид.",
+      "why": "Повод посмотреть на зимнее небо и получить референсы реальных небесных явлений, если облака не помешают.",
+      "detail": "22 января ожидается наиболее близкое полнолуние 2027 года; условия наблюдения зависят от погоды и засветки.",
+      "refs": [
+        "nasa-sky"
+      ],
+      "eventDate": "2027-01-03",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "ai-unsloth-20270102",
+      "category": "ai",
+      "title": "Unsloth Creative Studio: локальная графика и видео",
+      "summary": "31 декабря вышло бета-обновление 0.1.945 после запуска Creative Studio: сохранение настроек и входных файлов при смене моделей, объединение видеоклипов, исправления локальной генерации.",
+      "why": "Единый интерфейс может сократить число инструментов для локальной работы с изображениями и роликами.",
+      "detail": "Это бета-версия; скорость и доступные модели зависят от оборудования. Разработчики также сообщают об ускорении Qwen4 на отдельных конфигурациях.",
+      "refs": [
+        "unsloth-945"
+      ],
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "three-line-trim-20270102",
+      "category": "3d",
+      "title": "Three.js: исправление исчезающих толстых линий",
+      "summary": "31 декабря в dev-ветку добавили исправление Line2NodeMaterial: сегмент в экранных единицах больше не исчезает, если его конец находится точно в плоскости перспективной камеры.",
+      "why": "Проблема особенно заметна в технических визуализациях с движущейся камерой и экранными контурами.",
+      "detail": "Исправление включено в dev, а не объявлено отдельным стабильным релизом; другое поведение линий с worldUnits остаётся за пределами этого изменения.",
+      "refs": [
+        "three-line2"
+      ],
+      "eventDate": "2026-12-31",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "motion-remotion-crop-20270102",
+      "category": "motion",
+      "title": "Remotion: предложено исправление превью обрезки",
+      "summary": "1 января открыт pull request: при возвращении ручки обрезки к исходной позиции предварительный просмотр снова показывает исходное значение, а не устаревшую область.",
+      "why": "Для редакторов шаблонов это устраняет расхождение между интерактивным отображением и итоговым кадром.",
+      "detail": "Предложение пока не объединено с main; массовое обновление проекта только ради этого изменения преждевременно.",
+      "refs": [
+        "remotion-crop"
+      ],
+      "eventDate": "2027-01-01",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "category": "stock_video",
+      "status": "no_update",
+      "reason": "За 31 декабря — 2 января не найдено новых значимых официальных обновлений Adobe Stock Contributor, Shutterstock Contributor или Pond5 по видеостокам."
+    },
+    {
+      "id": "games-payday3-20270102",
+      "category": "games",
+      "title": "PAYDAY 3 бесплатно до 7 января, 17:00",
+      "summary": "Epic Games Store раздаёт базовую игру PAYDAY 3 для Windows до 7 января 16:00 UTC, то есть 17:00 по Варшаве. Это кооперативный экшен для 1–4 игроков.",
+      "why": "Последнюю праздничную раздачу можно забрать не спеша, за неделю вместо суток.",
+      "detail": "Возрастной рейтинг PEGI 18; бесплатно базовая версия для ПК, не DLC и не Xbox.",
+      "refs": [
+        "epic-payday",
+        "pcg-payday"
+      ],
+      "eventDate": "2027-01-02",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "anime-cat-dragon-20270102",
+      "category": "anime",
+      "title": "Кот и дракон: сегодня ранняя премьера сезона 2",
+      "summary": "2 января второй сезон The Cat and the Dragon стартует в японских сервисах dアニメストア и ABEMA в 21:30 JST (13:30 по Варшаве), за неделю до телепремьеры 9 января.",
+      "why": "Добрая фэнтези-антология о драконе, которого воспитали волшебные кошки, подойдёт для спокойного зимнего вечера.",
+      "detail": "Crunchyroll также объявил релиз 2 января; точное время и фактическую доступность в Польше перед показом нужно проверить на платформе.",
+      "refs": [
+        "cat-dragon",
+        "cat-crunchyroll"
+      ],
+      "eventDate": "2027-01-02",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "cinema-wildwood-20270102",
+      "category": "cinema",
+      "title": "Wildwood: новый анимационный фильм в KNH",
+      "summary": "Сегодня во вроцлавском Kino Nowe Horyzonty идут предпремьерные показы приключенческого фильма Трэвиса Найта «Kroniki lasu. Wildwood» (132 минуты) в 10:15, 12:30, 15:50 и 18:30.",
+      "why": "Лесной фэнтезийный мир и необычные персонажи — хороший материал для наблюдения за художественным дизайном анимации.",
+      "detail": "Кинотеатр на Kazimierza Wielkiego 19a–21. Язык конкретного сеанса и свободные места следует проверить при выборе билета.",
+      "refs": [
+        "knh-advance",
+        "knh-wildwood"
+      ],
+      "eventDate": "2027-01-02",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "series-old-dog-20270102",
+      "category": "series",
+      "title": "Вышел второй сезон Old Dog, New Tricks",
+      "summary": "По объявлению Netflix, 1 января стартовал второй сезон испанской комедии о ветеринаре Антоне и его племяннице, которая изучает поведение животных. Их подходы к работе совершенно разные.",
+      "why": "Сериал соединяет комедию характеров с узнаваемыми ситуациями из жизни ветеринарной практики.",
+      "detail": "Официальная дата подтверждена Netflix; фактическое воспроизведение в Польше не проверялось.",
+      "refs": [
+        "netflix-old-dog"
+      ],
+      "eventDate": "2027-01-01",
+      "publishedAt": "2026-10-27"
+    }
+  ],
+  "v": 1,
+  "date": "2027-01-02",
+  "revision": "0514-af834bd9"
+}

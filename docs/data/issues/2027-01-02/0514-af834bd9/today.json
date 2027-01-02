@@ -1,0 +1,237 @@
+{
+  "sources": {
+    "hourly": {
+      "title": "Pogoda godzinowa Wrocław, 2 stycznia",
+      "publisher": "Mam Pogodę",
+      "url": "https://mampogode.pl/pogoda/wroclaw/godzinowa",
+      "kind": "weather",
+      "checkedAt": "2027-01-02T05:12:30+01:00"
+    },
+    "met": {
+      "title": "Pogoda Wrocław, 2 stycznia 2027",
+      "publisher": "MeteoAtlas / MET Norway",
+      "url": "https://meteoatlas.pl/polska/wroclaw-52790",
+      "kind": "weather",
+      "checkedAt": "2027-01-02T05:12:30+01:00"
+    },
+    "wu": {
+      "title": "Wrocław Hourly Weather Forecast, Jan 2 2027",
+      "publisher": "Weather Underground",
+      "url": "https://www.wunderground.com/hourly/pl/wroc%C5%82aw/date/2027-1-2",
+      "kind": "weather",
+      "checkedAt": "2027-01-02T05:12:30+01:00"
+    },
+    "walden": {
+      "title": "Walden — Where I Lived, and What I Lived For",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/205/205-h/205-h.htm",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:12:30+01:00"
+    }
+  },
+  "weather": {
+    "status": "ok",
+    "city": "Вроцлав",
+    "asOf": "2027-01-02T02:20:00+01:00",
+    "condition": "cloudy",
+    "tempC": 6,
+    "feelsC": 2,
+    "sunrise": "2027-01-02T07:55:00+01:00",
+    "sunset": "2027-01-02T15:56:00+01:00",
+    "hours": [
+      {
+        "at": "2027-01-02T05:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 26
+      },
+      {
+        "at": "2027-01-02T06:00:00+01:00",
+        "tempC": 6,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 24
+      },
+      {
+        "at": "2027-01-02T07:00:00+01:00",
+        "tempC": 6,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 24
+      },
+      {
+        "at": "2027-01-02T08:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 23
+      },
+      {
+        "at": "2027-01-02T09:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 23
+      },
+      {
+        "at": "2027-01-02T10:00:00+01:00",
+        "tempC": 6,
+        "condition": "rain",
+        "precipPct": null,
+        "windKmh": 23
+      },
+      {
+        "at": "2027-01-02T11:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 22
+      },
+      {
+        "at": "2027-01-02T12:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 24
+      },
+      {
+        "at": "2027-01-02T13:00:00+01:00",
+        "tempC": 6,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 25
+      },
+      {
+        "at": "2027-01-02T14:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 25
+      },
+      {
+        "at": "2027-01-02T15:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 22
+      },
+      {
+        "at": "2027-01-02T16:00:00+01:00",
+        "tempC": 5,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 19
+      },
+      {
+        "at": "2027-01-02T17:00:00+01:00",
+        "tempC": 4,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 16
+      },
+      {
+        "at": "2027-01-02T18:00:00+01:00",
+        "tempC": 4,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 14
+      },
+      {
+        "at": "2027-01-02T19:00:00+01:00",
+        "tempC": 3,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 13
+      },
+      {
+        "at": "2027-01-02T20:00:00+01:00",
+        "tempC": 3,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 12
+      },
+      {
+        "at": "2027-01-02T21:00:00+01:00",
+        "tempC": 2,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 11
+      },
+      {
+        "at": "2027-01-02T22:00:00+01:00",
+        "tempC": 2,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 11
+      },
+      {
+        "at": "2027-01-02T23:00:00+01:00",
+        "tempC": 1,
+        "condition": "cloudy",
+        "precipPct": null,
+        "windKmh": 11
+      }
+    ],
+    "tips": [
+      "К 05:00 по прогнозу +6 °C, ощущается +2 °C. Днём +5–6 °C; возможен слабый дождь утром и в первой половине дня.",
+      "Удачное световое окно для прогулки — 14:30–15:50: два прогноза не обещают дождя, около +5 °C, ветер ещё 22–29 км/ч. Порывы до 50–54 км/ч днём по Mam Pogodę.",
+      "Закат около 15:56; к 23:00 похолодание до +1 °C. Перед выходом проверь прогноз, пригодится ветрозащитная одежда."
+    ],
+    "refs": [
+      "hourly",
+      "met",
+      "wu"
+    ]
+  },
+  "greeting": "Доброе утро",
+  "brief": "Субботнее утро во Вроцлаве ветреное, днём около +5–6 °C. С начала года изменились городские парковочные абонементы. В практикуме разберём, почему на 3D-модели мерцают совпадающие поверхности, а вечером посмотрим на зимний мир Уэса Андерсона.",
+  "focus": "Вместо длинного списка дел выбери одно небольшое улучшение, которое действительно заметишь",
+  "calendar": {
+    "status": "unavailable",
+    "items": []
+  },
+  "plans": {
+    "status": "unavailable",
+    "items": []
+  },
+  "advice": [
+    {
+      "id": "one-small-improvement",
+      "title": "Один маленький тест вместо большого переделывания",
+      "why": "Выбери один повторяющийся недостаток, сделай небольшое исправление и сравни результат до и после. Так легче понять, что действительно работает.",
+      "minutes": 15,
+      "kind": "growth"
+    }
+  ],
+  "quote": {
+    "text": "Наша жизнь растрачивается на мелочи.",
+    "original": "Our life is frittered away by detail.",
+    "author": "Генри Дэвид Торо",
+    "work": "Уолден, или Жизнь в лесу",
+    "context": "Редакционный перевод. В главе о сознательном выборе образа жизни Торо противопоставляет простоту бесконечным мелким заботам.",
+    "refs": [
+      "walden"
+    ]
+  },
+  "highlights": [
+    {
+      "section": "news",
+      "id": "wroclaw-parking-2027",
+      "title": "Годовой парковочный абонемент: 297 zł в центре"
+    },
+    {
+      "section": "learn",
+      "id": "three-polygon-offset-decals",
+      "title": "Three.js: маркировка без мерцания"
+    },
+    {
+      "section": "evening",
+      "id": "grand-budapest-hotel-2014",
+      "title": "«Гранд Будапешт»: зимнее кино Уэса Андерсона"
+    }
+  ],
+  "v": 1,
+  "date": "2027-01-02",
+  "revision": "0514-af834bd9"
+}

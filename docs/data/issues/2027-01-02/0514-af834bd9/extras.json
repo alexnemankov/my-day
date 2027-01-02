@@ -1,0 +1,53 @@
+{
+  "sources": {
+    "museum-north": {
+      "title": "Północne horyzonty. Między obrazem a znaczkiem",
+      "publisher": "Muzeum Poczty i Telekomunikacji",
+      "url": "https://muzeum.wroclaw.pl/wpis/polnocne-horyzonty-miedzy-obrazem-a-znaczkiem-2/13586/",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:12:30+01:00"
+    },
+    "museum-hours": {
+      "title": "Godziny otwarcia i ceny biletów",
+      "publisher": "Muzeum Poczty i Telekomunikacji",
+      "url": "https://muzeum.wroclaw.pl/dla-zwiedzajacych/",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:12:30+01:00"
+    },
+    "mpk-january": {
+      "title": "Rozkład MPK na święta i Nowy Rok",
+      "publisher": "Wrocław.pl",
+      "url": "https://www.wroclaw.pl/komunikacja/rozklad-jazdy-mpk-wroclaw-swieta-bozego-narodzenia-2026-i-nowy-rok-2027-tramwaje-i-autobusy",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:12:30+01:00"
+    }
+  },
+  "items": [
+    {
+      "id": "northern-horizons-stamps",
+      "category": "city",
+      "title": "Северные пейзажи на картинах и марках",
+      "summary": "В музее почты и телекоммуникаций выставка живописи, графики и почтовых марок Дании, Швеции, Норвегии, Финляндии и Исландии. Сегодня открыто 10:00–16:00.",
+      "why": "Интересный источник идей для лаконичных пейзажей и небольших печатных композиций.",
+      "detail": "ul. Krasińskiego 1; обычный билет 25 zł, льготный 15 zł; последний вход 15:30. Выставка до 17 января. Музей отдельно подтвердил работу 2–3 января.",
+      "refs": [
+        "museum-north",
+        "museum-hours"
+      ]
+    },
+    {
+      "id": "wroclaw-weekend-mpk-20270102",
+      "category": "city",
+      "title": "MPK снова по обычному субботнему расписанию",
+      "summary": "2 января трамвайные и автобусные линии работают по субботним графикам, 3 января — по воскресным.",
+      "why": "После новогодних ограничений можно ориентироваться на обычный режим выходного дня.",
+      "detail": "4–5 января планируется будничное расписание, 6 января (Święto Trzech Króli) — воскресное.",
+      "refs": [
+        "mpk-january"
+      ]
+    }
+  ],
+  "v": 1,
+  "date": "2027-01-02",
+  "revision": "0514-af834bd9"
+}

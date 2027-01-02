@@ -1,0 +1,205 @@
+{
+  "v": 1,
+  "sources": {
+    "three-material-depth": {
+      "title": "Three.js Material — polygonOffset",
+      "publisher": "Three.js",
+      "url": "https://threejs.org/docs/pages/Material.html#polygonOffset",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:13:02+01:00"
+    },
+    "three-camera-depth": {
+      "title": "Three.js Manual — Cameras",
+      "publisher": "Three.js",
+      "url": "https://threejs.org/manual/pages/cameras.html",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:13:02+01:00"
+    },
+    "wsjp-bez-wzgledu": {
+      "title": "bez względu na",
+      "publisher": "Wielki słownik języka polskiego PAN",
+      "url": "https://wsjp.pl/haslo/podglad/74025/bez-wzgledu-na",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:13:02+01:00"
+    },
+    "bc-no-sooner": {
+      "title": "Inversion after negative adverbials",
+      "publisher": "British Council LearnEnglish",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-after-negative-adverbials?page=1",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:13:02+01:00"
+    },
+    "iro-kara-made": {
+      "title": "Irodori Starter L9 — grammar notes ②",
+      "publisher": "The Japan Foundation",
+      "url": "https://www.irodori.jpf.go.jp/assets/data/starter/pdf/X_L09.pdf#page=16",
+      "kind": "primary",
+      "checkedAt": "2027-01-02T05:13:02+01:00"
+    }
+  },
+  "course": {
+    "id": "three-polygon-offset-decals",
+    "category": "course",
+    "title": "Three.js: маркировка без мерцания на корпусе",
+    "summary": "Разбери z-fighting на двух совпадающих поверхностях и добавь стабильную маркировку, не отключая проверку глубины.",
+    "why": "При техническом 3D-рендере плоские панели, наклейки и акцентные маски иногда начинают мелькать при движении: исправление геометрии и смещения глубины полезнее усиления сглаживания.",
+    "refs": [
+      "three-material-depth",
+      "three-camera-depth"
+    ],
+    "url": "https://threejs.org/docs/pages/Material.html#polygonOffset",
+    "language": "Документация на английском, упражнение на русском",
+    "level": "Средний: Three.js / WebGL",
+    "minutes": 40,
+    "outcome": "Небольшой корпус с накладной цветной маркировкой, 6-секундный тест поворота камеры и стабильный порядок видимости; маркировка скрывается за передним объектом, а не просвечивает через него.",
+    "exercise": "В существующей WebGL-сцене создай белый корпус BoxGeometry(4, 1, 3) в (0,0,0). Цветную плоскость PlaneGeometry(1.7, 0.9) положи на верхнюю грань: position.y = 0.5; rotation.x = -Math.PI / 2. Сравни 6-секундный поворот камеры вокруг корпуса (30 fps, 180 кадров) с исходным материалом и с отдельным материалом маркировки:\nconst decalMat = new THREE.MeshBasicMaterial({\n  color: 0x2989A2,\n  polygonOffset: true,\n  polygonOffsetFactor: -1,\n  polygonOffsetUnits: -1,\n  depthTest: true\n});\nПроверь кадры 0, 45, 90, 135 и самое скользящее ракурсное положение; на некоторых GPU конфликт может выглядеть как исчезновение целых участков, а не полосы. Добавь небольшой белый куб перед маркировкой: он должен заслонять её. Если две поверхности являются случайным дублем, удали лишнюю вместо смещения; если нужна физическая деталь, разнеси её в модели. Для камер с обычной глубиной подбери near/far по границам сцены (без отсечения объектов), затем вызови updateProjectionMatrix(). Повтори сравнение.",
+    "detail": "polygonOffset изменяет значение глубины фрагментов перед проверкой глубины, но не реальное положение вершин. Отрицательные значения здесь — стартовая настройка для обычного WebGL depth buffer, их нужно проверить на конкретной сцене; слишком большой сдвиг создаёт ложные перекрытия. Это средство для намеренно наложенного полигона, не универсальная коррекция пересечений или контуров из линий. Не отключай depthTest для решения этой проблемы. Бесплатные документация и Three.js; отдельный платный курс не нужен.",
+    "image": {
+      "alt": "Схема сравнивает конфликт двух совпадающих плоскостей на корпусе и стабильную цветную маркировку после смещения глубины.",
+      "width": 960,
+      "height": 408,
+      "variants": [
+        {
+          "src": "assets/media/2abd57d478e96db1bc320e3165d706cd1d9213ae9396e710342ea169a05e8d03/480.webp",
+          "width": 480,
+          "type": "image/webp"
+        },
+        {
+          "src": "assets/media/2abd57d478e96db1bc320e3165d706cd1d9213ae9396e710342ea169a05e8d03/960.webp",
+          "width": 960,
+          "type": "image/webp"
+        }
+      ],
+      "credit": "Оригинальная редакционная схема принципа, не снимок реального рендера.",
+      "sourceUrl": "https://threejs.org/docs/pages/Material.html#polygonOffset"
+    }
+  },
+  "lessons": [
+    {
+      "id": "pl-bez-wzgledu-na",
+      "track": "pl",
+      "language": "Польский",
+      "level": "A2–B1",
+      "title": "Bez względu na — независимо от обстоятельств",
+      "story": "Объясни, что решение не изменится, даже если изменится ситуация.",
+      "words": [
+        {
+          "term": "bez względu na",
+          "translation": "независимо от, вне зависимости от"
+        },
+        {
+          "term": "pogoda",
+          "translation": "погода"
+        },
+        {
+          "term": "wynik",
+          "translation": "результат"
+        },
+        {
+          "term": "warunki",
+          "translation": "условия"
+        },
+        {
+          "term": "dotrzymać terminu",
+          "translation": "уложиться в срок"
+        }
+      ],
+      "rule": "После устойчивого предлога bez względu na ставь винительный падеж (biernik): bez względu na pogodę, bez względu na warunki. Не путай с niezależnie od, после которого нужен родительный падеж: niezależnie od pogody. Оба выражения означают, что действие не зависит от названного фактора.",
+      "dialogue": [
+        "Czy spotkanie się odbędzie, jeśli będzie padać? — Встреча состоится, если будет дождь?",
+        "Tak, spotkamy się bez względu na pogodę. — Да, встретимся независимо от погоды."
+      ],
+      "exercise": "Поставь словосочетание в нужную форму: Zakończymy test bez względu na (zmienna pogoda).",
+      "answer": "Zakończymy test bez względu na zmienną pogodę. — Закончим испытание независимо от переменчивой погоды.",
+      "refs": [
+        "wsjp-bez-wzgledu"
+      ]
+    },
+    {
+      "id": "en-no-sooner-hardly",
+      "track": "en",
+      "language": "Английский",
+      "level": "C1",
+      "title": "No sooner … than — одно событие сразу за другим",
+      "story": "Расскажи о непредвиденном событии, которое произошло сразу после другого.",
+      "words": [
+        {
+          "term": "no sooner … than",
+          "translation": "едва … как"
+        },
+        {
+          "term": "hardly … when",
+          "translation": "не успел … как"
+        },
+        {
+          "term": "to resume",
+          "translation": "возобновить"
+        },
+        {
+          "term": "outage",
+          "translation": "перебой, отключение"
+        },
+        {
+          "term": "to come up",
+          "translation": "возникнуть"
+        }
+      ],
+      "rule": "Когда No sooner или Hardly вынесены в начало, порядок слов становится инвертированным: had + подлежащее + причастие прошедшего времени. No sooner сочетай с than; hardly/scarcely с when. Во второй части обычно Past Simple. Это подчёркивает почти мгновенную последовательность событий; конструкция выразительнее нейтрального as soon as.",
+      "dialogue": [
+        "Was the session stable once the connection was restored? — Всё работало стабильно после восстановления связи?",
+        "No sooner had we resumed the session than another outage occurred. — Едва мы возобновили сессию, как снова произошёл сбой."
+      ],
+      "exercise": "Перестрой с Hardly: We had saved the draft when the editor closed.",
+      "answer": "Hardly had we saved the draft when the editor closed. — Мы едва успели сохранить черновик, как редактор закрылся.",
+      "refs": [
+        "bc-no-sooner"
+      ]
+    },
+    {
+      "id": "ja-kara-made-hours",
+      "track": "discovery",
+      "language": "Японский",
+      "level": "A0",
+      "title": "〜から〜まで — с какого по какое время",
+      "story": "Уточни часы работы музея или кафе.",
+      "words": [
+        {
+          "term": "何時 (nanji)",
+          "translation": "который час"
+        },
+        {
+          "term": "九時 (kuji)",
+          "translation": "девять часов"
+        },
+        {
+          "term": "五時 (goji)",
+          "translation": "пять часов"
+        },
+        {
+          "term": "午前 (gozen)",
+          "translation": "до полудня"
+        },
+        {
+          "term": "午後 (gogo)",
+          "translation": "после полудня"
+        },
+        {
+          "term": "美術館 (bijutsukan)",
+          "translation": "художественный музей"
+        }
+      ],
+      "rule": "Частица から указывает начало периода, まで — конец: [время]から [время]まで. Чтобы спросить интервальное время, используй 何時から何時までですか？. Для однозначности добавляй 午前 (до полудня) или 午後 (после полудня). Девять часов читается kuji, а не kyuuji.",
+      "dialogue": [
+        "美術館は何時から何時までですか？ (Bijutsukan wa nanji kara nanji made desu ka?) — С какого до какого часа работает художественный музей?",
+        "午前九時から午後五時までです。 (Gozen kuji kara gogo goji made desu.) — С девяти утра до пяти вечера."
+      ],
+      "exercise": "Скажи «с десяти утра до трёх дня», используя 午前十時 (gozen jūji) и 午後三時 (gogo sanji).",
+      "answer": "午前十時から午後三時までです。 (Gozen jūji kara gogo sanji made desu.)",
+      "refs": [
+        "iro-kara-made"
+      ]
+    }
+  ],
+  "date": "2027-01-02",
+  "revision": "0514-af834bd9"
+}
